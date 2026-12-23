@@ -1,0 +1,678 @@
+{
+  "status": "pass",
+  "scope": "패키지 안 원문 제거 행의 산술 재집계. 원문 의미 라벨의 타당성·문학성 검증 아님.",
+  "counts": {
+    "total": 95,
+    "passed": 95,
+    "failed": 0
+  },
+  "tests": [
+    {
+      "test": "sample K n",
+      "pass": true,
+      "actual": 60,
+      "expected": 60
+    },
+    {
+      "test": "sample K label_counts",
+      "pass": true,
+      "actual": {
+        "E": 22,
+        "I": 15,
+        "M": 3,
+        "D": 19,
+        "Q": 1
+      },
+      "expected": {
+        "E": 22,
+        "I": 15,
+        "M": 3,
+        "D": 19,
+        "Q": 1
+      }
+    },
+    {
+      "test": "sample K all_characters",
+      "pass": true,
+      "actual": 1640,
+      "expected": 1640
+    },
+    {
+      "test": "sample K inner_containing_pct",
+      "pass": true,
+      "actual": 30.0,
+      "expected": 30.0
+    },
+    {
+      "test": "sample K pure_I_context_chars_pct",
+      "pass": true,
+      "actual": 30.67,
+      "expected": 30.67
+    },
+    {
+      "test": "sample K I_M_context_chars_pct",
+      "pass": true,
+      "actual": 37.87,
+      "expected": 37.87
+    },
+    {
+      "test": "sample I n",
+      "pass": true,
+      "actual": 60,
+      "expected": 60
+    },
+    {
+      "test": "sample I label_counts",
+      "pass": true,
+      "actual": {
+        "E": 23,
+        "I": 21,
+        "D": 5,
+        "M": 2,
+        "O": 9
+      },
+      "expected": {
+        "E": 23,
+        "I": 21,
+        "D": 5,
+        "M": 2,
+        "O": 9
+      }
+    },
+    {
+      "test": "sample I all_characters",
+      "pass": true,
+      "actual": 2142,
+      "expected": 2142
+    },
+    {
+      "test": "sample I inner_containing_pct",
+      "pass": true,
+      "actual": 38.33,
+      "expected": 38.33
+    },
+    {
+      "test": "sample I pure_I_context_chars_pct",
+      "pass": true,
+      "actual": 23.39,
+      "expected": 23.39
+    },
+    {
+      "test": "sample I I_M_context_chars_pct",
+      "pass": true,
+      "actual": 28.24,
+      "expected": 28.24
+    },
+    {
+      "test": "sample P n",
+      "pass": true,
+      "actual": 60,
+      "expected": 60
+    },
+    {
+      "test": "sample P label_counts",
+      "pass": true,
+      "actual": {
+        "I": 20,
+        "M": 4,
+        "D": 4,
+        "Q": 4,
+        "E": 27,
+        "O": 1
+      },
+      "expected": {
+        "I": 20,
+        "M": 4,
+        "D": 4,
+        "Q": 4,
+        "E": 27,
+        "O": 1
+      }
+    },
+    {
+      "test": "sample P all_characters",
+      "pass": true,
+      "actual": 2655,
+      "expected": 2655
+    },
+    {
+      "test": "sample P inner_containing_pct",
+      "pass": true,
+      "actual": 40.0,
+      "expected": 40.0
+    },
+    {
+      "test": "sample P pure_I_context_chars_pct",
+      "pass": true,
+      "actual": 34.61,
+      "expected": 34.61
+    },
+    {
+      "test": "sample P I_M_context_chars_pct",
+      "pass": true,
+      "actual": 42.52,
+      "expected": 42.52
+    },
+    {
+      "test": "sample V n",
+      "pass": true,
+      "actual": 60,
+      "expected": 60
+    },
+    {
+      "test": "sample V label_counts",
+      "pass": true,
+      "actual": {
+        "E": 41,
+        "M": 2,
+        "D": 14,
+        "I": 2,
+        "O": 1
+      },
+      "expected": {
+        "E": 41,
+        "M": 2,
+        "D": 14,
+        "I": 2,
+        "O": 1
+      }
+    },
+    {
+      "test": "sample V all_characters",
+      "pass": true,
+      "actual": 2210,
+      "expected": 2210
+    },
+    {
+      "test": "sample V inner_containing_pct",
+      "pass": true,
+      "actual": 6.67,
+      "expected": 6.67
+    },
+    {
+      "test": "sample V pure_I_context_chars_pct",
+      "pass": true,
+      "actual": 2.17,
+      "expected": 2.17
+    },
+    {
+      "test": "sample V I_M_context_chars_pct",
+      "pass": true,
+      "actual": 6.52,
+      "expected": 6.52
+    },
+    {
+      "test": "paragraph K n",
+      "pass": true,
+      "actual": 262,
+      "expected": 262
+    },
+    {
+      "test": "paragraph K label_counts",
+      "pass": true,
+      "actual": {
+        "E": 92,
+        "D": 92,
+        "M": 57,
+        "I": 21
+      },
+      "expected": {
+        "E": 92,
+        "D": 92,
+        "M": 57,
+        "I": 21
+      }
+    },
+    {
+      "test": "paragraph K all_characters",
+      "pass": true,
+      "actual": 22232,
+      "expected": 22232
+    },
+    {
+      "test": "paragraph K inner_containing_n",
+      "pass": true,
+      "actual": 78,
+      "expected": 78
+    },
+    {
+      "test": "paragraph K inner_containing_pct",
+      "pass": true,
+      "actual": 29.77,
+      "expected": 29.77
+    },
+    {
+      "test": "paragraph K pure_I_context_chars_pct",
+      "pass": true,
+      "actual": 13.84,
+      "expected": 13.84
+    },
+    {
+      "test": "paragraph K I_M_context_chars_pct",
+      "pass": true,
+      "actual": 69.35,
+      "expected": 69.35
+    },
+    {
+      "test": "paragraph I n",
+      "pass": true,
+      "actual": 113,
+      "expected": 113
+    },
+    {
+      "test": "paragraph I label_counts",
+      "pass": true,
+      "actual": {
+        "E": 30,
+        "M": 36,
+        "D": 25,
+        "I": 20,
+        "O": 2
+      },
+      "expected": {
+        "E": 30,
+        "M": 36,
+        "D": 25,
+        "I": 20,
+        "O": 2
+      }
+    },
+    {
+      "test": "paragraph I all_characters",
+      "pass": true,
+      "actual": 16583,
+      "expected": 16583
+    },
+    {
+      "test": "paragraph I inner_containing_n",
+      "pass": true,
+      "actual": 56,
+      "expected": 56
+    },
+    {
+      "test": "paragraph I inner_containing_pct",
+      "pass": true,
+      "actual": 49.56,
+      "expected": 49.56
+    },
+    {
+      "test": "paragraph I pure_I_context_chars_pct",
+      "pass": true,
+      "actual": 16.88,
+      "expected": 16.88
+    },
+    {
+      "test": "paragraph I I_M_context_chars_pct",
+      "pass": true,
+      "actual": 68.11,
+      "expected": 68.11
+    },
+    {
+      "test": "paragraph V n",
+      "pass": true,
+      "actual": 201,
+      "expected": 201
+    },
+    {
+      "test": "paragraph V label_counts",
+      "pass": true,
+      "actual": {
+        "E": 75,
+        "D": 89,
+        "M": 32,
+        "O": 3,
+        "I": 2
+      },
+      "expected": {
+        "E": 75,
+        "D": 89,
+        "M": 32,
+        "O": 3,
+        "I": 2
+      }
+    },
+    {
+      "test": "paragraph V all_characters",
+      "pass": true,
+      "actual": 16353,
+      "expected": 16353
+    },
+    {
+      "test": "paragraph V inner_containing_n",
+      "pass": true,
+      "actual": 34,
+      "expected": 34
+    },
+    {
+      "test": "paragraph V inner_containing_pct",
+      "pass": true,
+      "actual": 16.92,
+      "expected": 16.92
+    },
+    {
+      "test": "paragraph V pure_I_context_chars_pct",
+      "pass": true,
+      "actual": 1.14,
+      "expected": 1.14
+    },
+    {
+      "test": "paragraph V I_M_context_chars_pct",
+      "pass": true,
+      "actual": 31.2,
+      "expected": 31.2
+    },
+    {
+      "test": "v40.7 n",
+      "pass": true,
+      "actual": 177,
+      "expected": 177
+    },
+    {
+      "test": "v40.7 label_counts",
+      "pass": true,
+      "actual": {
+        "E": 50,
+        "D": 74,
+        "M": 49,
+        "O": 2,
+        "I": 2
+      },
+      "expected": {
+        "E": 50,
+        "D": 74,
+        "M": 49,
+        "O": 2,
+        "I": 2
+      }
+    },
+    {
+      "test": "v40.7 all_characters",
+      "pass": true,
+      "actual": 15249,
+      "expected": 15249
+    },
+    {
+      "test": "v40.7 inner_containing_n",
+      "pass": true,
+      "actual": 51,
+      "expected": 51
+    },
+    {
+      "test": "v40.7 inner_containing_pct",
+      "pass": true,
+      "actual": 28.81,
+      "expected": 28.81
+    },
+    {
+      "test": "v40.7 pure_I_context_chars_pct",
+      "pass": true,
+      "actual": 2.32,
+      "expected": 2.32
+    },
+    {
+      "test": "v40.7 I_M_context_chars_pct",
+      "pass": true,
+      "actual": 51.29,
+      "expected": 51.29
+    },
+    {
+      "test": "v40.7 scene opening n",
+      "pass": true,
+      "actual": 18,
+      "expected": 18
+    },
+    {
+      "test": "v40.7 scene opening all_characters",
+      "pass": true,
+      "actual": 1240,
+      "expected": 1240
+    },
+    {
+      "test": "v40.7 scene opening inner_containing_n",
+      "pass": true,
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "test": "v40.7 scene opening inner_containing_pct",
+      "pass": true,
+      "actual": 22.22,
+      "expected": 22.22
+    },
+    {
+      "test": "v40.7 scene field_and_background n",
+      "pass": true,
+      "actual": 9,
+      "expected": 9
+    },
+    {
+      "test": "v40.7 scene field_and_background all_characters",
+      "pass": true,
+      "actual": 1823,
+      "expected": 1823
+    },
+    {
+      "test": "v40.7 scene field_and_background inner_containing_n",
+      "pass": true,
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "test": "v40.7 scene field_and_background inner_containing_pct",
+      "pass": true,
+      "actual": 33.33,
+      "expected": 33.33
+    },
+    {
+      "test": "v40.7 scene Isaac n",
+      "pass": true,
+      "actual": 47,
+      "expected": 47
+    },
+    {
+      "test": "v40.7 scene Isaac all_characters",
+      "pass": true,
+      "actual": 3510,
+      "expected": 3510
+    },
+    {
+      "test": "v40.7 scene Isaac inner_containing_n",
+      "pass": true,
+      "actual": 12,
+      "expected": 12
+    },
+    {
+      "test": "v40.7 scene Isaac inner_containing_pct",
+      "pass": true,
+      "actual": 25.53,
+      "expected": 25.53
+    },
+    {
+      "test": "v40.7 scene return_and_winter n",
+      "pass": true,
+      "actual": 10,
+      "expected": 10
+    },
+    {
+      "test": "v40.7 scene return_and_winter all_characters",
+      "pass": true,
+      "actual": 1139,
+      "expected": 1139
+    },
+    {
+      "test": "v40.7 scene return_and_winter inner_containing_n",
+      "pass": true,
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "test": "v40.7 scene return_and_winter inner_containing_pct",
+      "pass": true,
+      "actual": 30.0,
+      "expected": 30.0
+    },
+    {
+      "test": "v40.7 scene friends_arrive n",
+      "pass": true,
+      "actual": 9,
+      "expected": 9
+    },
+    {
+      "test": "v40.7 scene friends_arrive all_characters",
+      "pass": true,
+      "actual": 649,
+      "expected": 649
+    },
+    {
+      "test": "v40.7 scene friends_arrive inner_containing_n",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "test": "v40.7 scene friends_arrive inner_containing_pct",
+      "pass": true,
+      "actual": 11.11,
+      "expected": 11.11
+    },
+    {
+      "test": "v40.7 scene seizure_proposal n",
+      "pass": true,
+      "actual": 29,
+      "expected": 29
+    },
+    {
+      "test": "v40.7 scene seizure_proposal all_characters",
+      "pass": true,
+      "actual": 2009,
+      "expected": 2009
+    },
+    {
+      "test": "v40.7 scene seizure_proposal inner_containing_n",
+      "pass": true,
+      "actual": 9,
+      "expected": 9
+    },
+    {
+      "test": "v40.7 scene seizure_proposal inner_containing_pct",
+      "pass": true,
+      "actual": 31.03,
+      "expected": 31.03
+    },
+    {
+      "test": "v40.7 scene morning n",
+      "pass": true,
+      "actual": 8,
+      "expected": 8
+    },
+    {
+      "test": "v40.7 scene morning all_characters",
+      "pass": true,
+      "actual": 571,
+      "expected": 571
+    },
+    {
+      "test": "v40.7 scene morning inner_containing_n",
+      "pass": true,
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "test": "v40.7 scene morning inner_containing_pct",
+      "pass": true,
+      "actual": 37.5,
+      "expected": 37.5
+    },
+    {
+      "test": "v40.7 scene demo n",
+      "pass": true,
+      "actual": 10,
+      "expected": 10
+    },
+    {
+      "test": "v40.7 scene demo all_characters",
+      "pass": true,
+      "actual": 1264,
+      "expected": 1264
+    },
+    {
+      "test": "v40.7 scene demo inner_containing_n",
+      "pass": true,
+      "actual": 7,
+      "expected": 7
+    },
+    {
+      "test": "v40.7 scene demo inner_containing_pct",
+      "pass": true,
+      "actual": 70.0,
+      "expected": 70.0
+    },
+    {
+      "test": "v40.7 scene protest_and_fight n",
+      "pass": true,
+      "actual": 31,
+      "expected": 31
+    },
+    {
+      "test": "v40.7 scene protest_and_fight all_characters",
+      "pass": true,
+      "actual": 1924,
+      "expected": 1924
+    },
+    {
+      "test": "v40.7 scene protest_and_fight inner_containing_n",
+      "pass": true,
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "test": "v40.7 scene protest_and_fight inner_containing_pct",
+      "pass": true,
+      "actual": 12.9,
+      "expected": 12.9
+    },
+    {
+      "test": "v40.7 scene aftermath n",
+      "pass": true,
+      "actual": 6,
+      "expected": 6
+    },
+    {
+      "test": "v40.7 scene aftermath all_characters",
+      "pass": true,
+      "actual": 1120,
+      "expected": 1120
+    },
+    {
+      "test": "v40.7 scene aftermath inner_containing_n",
+      "pass": true,
+      "actual": 5,
+      "expected": 5
+    },
+    {
+      "test": "v40.7 scene aftermath inner_containing_pct",
+      "pass": true,
+      "actual": 83.33,
+      "expected": 83.33
+    },
+    {
+      "test": "no duplicate sample_sentence_units",
+      "pass": true,
+      "actual": 240,
+      "expected": 240
+    },
+    {
+      "test": "no duplicate historical_full_paragraphs",
+      "pass": true,
+      "actual": 576,
+      "expected": 576
+    },
+    {
+      "test": "no duplicate v40_7_full_paragraphs",
+      "pass": true,
+      "actual": 177,
+      "expected": 177
+    }
+  ],
+  "reproduce_command": "python 방법/인물과서사/주석집계.py --verify-reference"
+}

@@ -1,0 +1,97 @@
+{
+  "connector_counts_same_as_historical_all_per_work": [
+    {
+      "work": "W01",
+      "reaggregated_located_links": 56,
+      "historical_links": 56,
+      "equal": true
+    },
+    {
+      "work": "W02",
+      "reaggregated_located_links": 59,
+      "historical_links": 59,
+      "equal": true
+    },
+    {
+      "work": "W04",
+      "reaggregated_located_links": 49,
+      "historical_links": 49,
+      "equal": true
+    },
+    {
+      "work": "W05",
+      "reaggregated_located_links": 83,
+      "historical_links": 83,
+      "equal": true
+    },
+    {
+      "work": "W06",
+      "reaggregated_located_links": 91,
+      "historical_links": 91,
+      "equal": true
+    },
+    {
+      "work": "W07",
+      "reaggregated_located_links": 67,
+      "historical_links": 67,
+      "equal": true
+    },
+    {
+      "work": "W08",
+      "reaggregated_located_links": 66,
+      "historical_links": 66,
+      "equal": true
+    },
+    {
+      "work": "W09",
+      "reaggregated_located_links": 13,
+      "historical_links": 13,
+      "equal": true
+    },
+    {
+      "work": "W11",
+      "reaggregated_located_links": 52,
+      "historical_links": 52,
+      "equal": true
+    },
+    {
+      "work": "W12",
+      "reaggregated_located_links": 49,
+      "historical_links": 49,
+      "equal": true
+    },
+    {
+      "work": "W13",
+      "reaggregated_located_links": 29,
+      "historical_links": 29,
+      "equal": true
+    },
+    {
+      "work": "W14",
+      "reaggregated_located_links": 135,
+      "historical_links": 135,
+      "equal": true
+    }
+  ],
+  "detail_family_and_occurrence_counts_verified_for_works": 12,
+  "output_hashes_verified": [
+    "통계/접속과디테일/01_인간12편_문단역할과장르별_길이접속분포.json",
+    "통계/접속과디테일/02_인간12편_내용A_문단F_교차분포.json",
+    "방법/접속과디테일/01_길이접속_단위와분모.json",
+    "방법/접속과디테일/02_표층비교_적용범위.json",
+    "방법/접속과디테일/03_접속표현_문맥판정규칙.json",
+    "방법/접속과디테일/04_내용A와디테일_aUX_분류정의.json",
+    "방법/접속과디테일/05_장르축과중복소속.json",
+    "통계/접속과디테일/03_접속탐색표현_고정297.json",
+    "통계/접속과디테일/04_인간12편_표현별실제문맥분류수.json",
+    "통계/접속과디테일/05_선행작v40.7_최종접속실측.json",
+    "방법/접속과디테일/06_디테일전수계측_정의.json",
+    "방법/접속과디테일/07_디테일주석_빈양식.json",
+    "통계/접속과디테일/06_인간12편_디테일작품별분포.json",
+    "통계/접속과디테일/07_인간12편_디테일유형_위치_간격_활용_수치행.json",
+    "통계/접속과디테일/08_디테일_장르축별관찰범위.json",
+    "통계/접속과디테일/10_내용A별_디테일유형과활용_조건부존재율.json",
+    "통계/접속과디테일/09_선행작v40.7_선택8계열_연속성검수.json"
+  ],
+  "not_checked": "No fresh semantic recoding; preserved source definitions and judgments. Human literature not reread in this packaging task."
+}

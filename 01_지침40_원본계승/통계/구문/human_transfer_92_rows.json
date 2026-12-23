@@ -1,0 +1,2620 @@
+[
+  {
+    "id": "KI001",
+    "work": "기준단편_W01",
+    "author": "기준작가_B",
+    "source_line": 21,
+    "paragraph": 5,
+    "paragraph_sentence": 1,
+    "paragraph_n": 8,
+    "chars": 38,
+    "eojeol": 11,
+    "direct_speech": false,
+    "structure": "E",
+    "structure_subtypes": [
+      "a"
+    ],
+    "function_primary": "PE",
+    "function_secondary": [],
+    "manual_code": "E.a/PE",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a"
+    ],
+    "primary_function": "PE",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "KI002",
+    "work": "기준단편_W01",
+    "author": "기준작가_B",
+    "source_line": 21,
+    "paragraph": 5,
+    "paragraph_sentence": 2,
+    "paragraph_n": 8,
+    "chars": 46,
+    "eojeol": 11,
+    "direct_speech": false,
+    "structure": "M",
+    "structure_subtypes": [
+      "a",
+      "r",
+      "s"
+    ],
+    "function_primary": "EV",
+    "function_secondary": [
+      "PE"
+    ],
+    "manual_code": "M.ars/EV+PE",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "r",
+      "s"
+    ],
+    "primary_function": "EV",
+    "secondary_functions": [
+      "PE"
+    ],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "KI003",
+    "work": "기준단편_W01",
+    "author": "기준작가_B",
+    "source_line": 21,
+    "paragraph": 5,
+    "paragraph_sentence": 3,
+    "paragraph_n": 8,
+    "chars": 29,
+    "eojeol": 7,
+    "direct_speech": false,
+    "structure": "E",
+    "structure_subtypes": [
+      "a"
+    ],
+    "function_primary": "PE",
+    "function_secondary": [],
+    "manual_code": "E.a/PE",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a"
+    ],
+    "primary_function": "PE",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "KI004",
+    "work": "기준단편_W01",
+    "author": "기준작가_B",
+    "source_line": 21,
+    "paragraph": 5,
+    "paragraph_sentence": 4,
+    "paragraph_n": 8,
+    "chars": 30,
+    "eojeol": 8,
+    "direct_speech": false,
+    "structure": "J",
+    "structure_subtypes": [
+      "m"
+    ],
+    "function_primary": "PE",
+    "function_secondary": [],
+    "manual_code": "J.m/PE",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "m"
+    ],
+    "primary_function": "PE",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "KI005",
+    "work": "기준단편_W01",
+    "author": "기준작가_B",
+    "source_line": 21,
+    "paragraph": 5,
+    "paragraph_sentence": 5,
+    "paragraph_n": 8,
+    "chars": 28,
+    "eojeol": 7,
+    "direct_speech": false,
+    "structure": "S",
+    "structure_subtypes": [
+      "x"
+    ],
+    "function_primary": "PE",
+    "function_secondary": [],
+    "manual_code": "S.x/PE",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "x"
+    ],
+    "primary_function": "PE",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "KI006",
+    "work": "기준단편_W01",
+    "author": "기준작가_B",
+    "source_line": 21,
+    "paragraph": 5,
+    "paragraph_sentence": 6,
+    "paragraph_n": 8,
+    "chars": 42,
+    "eojeol": 13,
+    "direct_speech": false,
+    "structure": "E",
+    "structure_subtypes": [
+      "a"
+    ],
+    "function_primary": "IN",
+    "function_secondary": [
+      "PE"
+    ],
+    "manual_code": "E.a/IN+PE",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a"
+    ],
+    "primary_function": "IN",
+    "secondary_functions": [
+      "PE"
+    ],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "KI007",
+    "work": "기준단편_W01",
+    "author": "기준작가_B",
+    "source_line": 21,
+    "paragraph": 5,
+    "paragraph_sentence": 7,
+    "paragraph_n": 8,
+    "chars": 10,
+    "eojeol": 2,
+    "direct_speech": false,
+    "structure": "S",
+    "structure_subtypes": [
+      "x"
+    ],
+    "function_primary": "IN",
+    "function_secondary": [],
+    "manual_code": "S.x/IN",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "x"
+    ],
+    "primary_function": "IN",
+    "secondary_functions": [],
+    "length_bin": "<=25"
+  },
+  {
+    "id": "KI008",
+    "work": "기준단편_W01",
+    "author": "기준작가_B",
+    "source_line": 21,
+    "paragraph": 5,
+    "paragraph_sentence": 8,
+    "paragraph_n": 8,
+    "chars": 61,
+    "eojeol": 16,
+    "direct_speech": false,
+    "structure": "E",
+    "structure_subtypes": [
+      "a",
+      "r"
+    ],
+    "function_primary": "IN",
+    "function_secondary": [
+      "PE"
+    ],
+    "manual_code": "E.ar/IN+PE",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "r"
+    ],
+    "primary_function": "IN",
+    "secondary_functions": [
+      "PE"
+    ],
+    "length_bin": "51-80"
+  },
+  {
+    "id": "KI009",
+    "work": "기준단편_W01",
+    "author": "기준작가_B",
+    "source_line": 23,
+    "paragraph": 6,
+    "paragraph_sentence": 1,
+    "paragraph_n": 1,
+    "chars": 11,
+    "eojeol": 2,
+    "direct_speech": true,
+    "structure": "F",
+    "structure_subtypes": [
+      "z"
+    ],
+    "function_primary": "DI",
+    "function_secondary": [],
+    "manual_code": "F.z/DI",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "z"
+    ],
+    "primary_function": "DI",
+    "secondary_functions": [],
+    "length_bin": "<=25"
+  },
+  {
+    "id": "KI010",
+    "work": "기준단편_W01",
+    "author": "기준작가_B",
+    "source_line": 25,
+    "paragraph": 7,
+    "paragraph_sentence": 1,
+    "paragraph_n": 7,
+    "chars": 30,
+    "eojeol": 8,
+    "direct_speech": false,
+    "structure": "E",
+    "structure_subtypes": [
+      "a",
+      "s"
+    ],
+    "function_primary": "EV",
+    "function_secondary": [],
+    "manual_code": "E.as/EV",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "s"
+    ],
+    "primary_function": "EV",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "KI011",
+    "work": "기준단편_W01",
+    "author": "기준작가_B",
+    "source_line": 25,
+    "paragraph": 7,
+    "paragraph_sentence": 2,
+    "paragraph_n": 7,
+    "chars": 29,
+    "eojeol": 6,
+    "direct_speech": false,
+    "structure": "S",
+    "structure_subtypes": [
+      "x"
+    ],
+    "function_primary": "AF",
+    "function_secondary": [],
+    "manual_code": "S.x/AF",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "x"
+    ],
+    "primary_function": "AF",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "KI012",
+    "work": "기준단편_W01",
+    "author": "기준작가_B",
+    "source_line": 25,
+    "paragraph": 7,
+    "paragraph_sentence": 3,
+    "paragraph_n": 7,
+    "chars": 9,
+    "eojeol": 3,
+    "direct_speech": false,
+    "structure": "E",
+    "structure_subtypes": [
+      "n"
+    ],
+    "function_primary": "IN",
+    "function_secondary": [],
+    "manual_code": "E.n/IN",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "n"
+    ],
+    "primary_function": "IN",
+    "secondary_functions": [],
+    "length_bin": "<=25"
+  },
+  {
+    "id": "KI013",
+    "work": "기준단편_W01",
+    "author": "기준작가_B",
+    "source_line": 25,
+    "paragraph": 7,
+    "paragraph_sentence": 4,
+    "paragraph_n": 7,
+    "chars": 29,
+    "eojeol": 7,
+    "direct_speech": false,
+    "structure": "E",
+    "structure_subtypes": [
+      "n",
+      "q"
+    ],
+    "function_primary": "IN",
+    "function_secondary": [],
+    "manual_code": "E.nq/IN",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "n",
+      "q"
+    ],
+    "primary_function": "IN",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "KI014",
+    "work": "기준단편_W01",
+    "author": "기준작가_B",
+    "source_line": 25,
+    "paragraph": 7,
+    "paragraph_sentence": 5,
+    "paragraph_n": 7,
+    "chars": 32,
+    "eojeol": 8,
+    "direct_speech": false,
+    "structure": "E",
+    "structure_subtypes": [
+      "n",
+      "q"
+    ],
+    "function_primary": "IN",
+    "function_secondary": [],
+    "manual_code": "E.nq/IN",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "n",
+      "q"
+    ],
+    "primary_function": "IN",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "KI015",
+    "work": "기준단편_W01",
+    "author": "기준작가_B",
+    "source_line": 25,
+    "paragraph": 7,
+    "paragraph_sentence": 6,
+    "paragraph_n": 7,
+    "chars": 24,
+    "eojeol": 5,
+    "direct_speech": false,
+    "structure": "E",
+    "structure_subtypes": [
+      "n"
+    ],
+    "function_primary": "IN",
+    "function_secondary": [],
+    "manual_code": "E.n/IN",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "n"
+    ],
+    "primary_function": "IN",
+    "secondary_functions": [],
+    "length_bin": "<=25"
+  },
+  {
+    "id": "KI016",
+    "work": "기준단편_W01",
+    "author": "기준작가_B",
+    "source_line": 25,
+    "paragraph": 7,
+    "paragraph_sentence": 7,
+    "paragraph_n": 7,
+    "chars": 16,
+    "eojeol": 4,
+    "direct_speech": false,
+    "structure": "F",
+    "structure_subtypes": [
+      "z"
+    ],
+    "function_primary": "DI",
+    "function_secondary": [],
+    "manual_code": "F.z/DI",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "z"
+    ],
+    "primary_function": "DI",
+    "secondary_functions": [],
+    "length_bin": "<=25"
+  },
+  {
+    "id": "KI017",
+    "work": "기준단편_W01",
+    "author": "기준작가_B",
+    "source_line": 27,
+    "paragraph": 8,
+    "paragraph_sentence": 1,
+    "paragraph_n": 7,
+    "chars": 10,
+    "eojeol": 3,
+    "direct_speech": false,
+    "structure": "E",
+    "structure_subtypes": [
+      "a"
+    ],
+    "function_primary": "VO",
+    "function_secondary": [],
+    "manual_code": "E.a/VO",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a"
+    ],
+    "primary_function": "VO",
+    "secondary_functions": [],
+    "length_bin": "<=25"
+  },
+  {
+    "id": "KI018",
+    "work": "기준단편_W01",
+    "author": "기준작가_B",
+    "source_line": 27,
+    "paragraph": 8,
+    "paragraph_sentence": 2,
+    "paragraph_n": 7,
+    "chars": 29,
+    "eojeol": 8,
+    "direct_speech": false,
+    "structure": "F",
+    "structure_subtypes": [
+      "a",
+      "n",
+      "q",
+      "z"
+    ],
+    "function_primary": "VO",
+    "function_secondary": [],
+    "manual_code": "F.anqz/VO",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "n",
+      "q",
+      "z"
+    ],
+    "primary_function": "VO",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "KI019",
+    "work": "기준단편_W01",
+    "author": "기준작가_B",
+    "source_line": 27,
+    "paragraph": 8,
+    "paragraph_sentence": 3,
+    "paragraph_n": 7,
+    "chars": 30,
+    "eojeol": 8,
+    "direct_speech": false,
+    "structure": "F",
+    "structure_subtypes": [
+      "a",
+      "n",
+      "q",
+      "z"
+    ],
+    "function_primary": "VO",
+    "function_secondary": [],
+    "manual_code": "F.anqz/VO",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "n",
+      "q",
+      "z"
+    ],
+    "primary_function": "VO",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "KI020",
+    "work": "기준단편_W01",
+    "author": "기준작가_B",
+    "source_line": 27,
+    "paragraph": 8,
+    "paragraph_sentence": 4,
+    "paragraph_n": 7,
+    "chars": 16,
+    "eojeol": 4,
+    "direct_speech": false,
+    "structure": "S",
+    "structure_subtypes": [
+      "x"
+    ],
+    "function_primary": "AF",
+    "function_secondary": [],
+    "manual_code": "S.x/AF",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "x"
+    ],
+    "primary_function": "AF",
+    "secondary_functions": [],
+    "length_bin": "<=25"
+  },
+  {
+    "id": "KI021",
+    "work": "기준단편_W01",
+    "author": "기준작가_B",
+    "source_line": 27,
+    "paragraph": 8,
+    "paragraph_sentence": 5,
+    "paragraph_n": 7,
+    "chars": 34,
+    "eojeol": 8,
+    "direct_speech": false,
+    "structure": "E",
+    "structure_subtypes": [
+      "a"
+    ],
+    "function_primary": "AF",
+    "function_secondary": [],
+    "manual_code": "E.a/AF",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a"
+    ],
+    "primary_function": "AF",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "KI022",
+    "work": "기준단편_W01",
+    "author": "기준작가_B",
+    "source_line": 27,
+    "paragraph": 8,
+    "paragraph_sentence": 6,
+    "paragraph_n": 7,
+    "chars": 25,
+    "eojeol": 7,
+    "direct_speech": false,
+    "structure": "J",
+    "structure_subtypes": [
+      "p",
+      "k"
+    ],
+    "function_primary": "HY",
+    "function_secondary": [
+      "AF"
+    ],
+    "manual_code": "J.pk/HY+AF",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "p",
+      "k"
+    ],
+    "primary_function": "HY",
+    "secondary_functions": [
+      "AF"
+    ],
+    "length_bin": "<=25"
+  },
+  {
+    "id": "KI023",
+    "work": "기준단편_W01",
+    "author": "기준작가_B",
+    "source_line": 27,
+    "paragraph": 8,
+    "paragraph_sentence": 7,
+    "paragraph_n": 7,
+    "chars": 26,
+    "eojeol": 7,
+    "direct_speech": false,
+    "structure": "S",
+    "structure_subtypes": [
+      "x"
+    ],
+    "function_primary": "EV",
+    "function_secondary": [],
+    "manual_code": "S.x/EV",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "x"
+    ],
+    "primary_function": "EV",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "KI024",
+    "work": "기준단편_W01",
+    "author": "기준작가_B",
+    "source_line": 29,
+    "paragraph": 9,
+    "paragraph_sentence": 1,
+    "paragraph_n": 7,
+    "chars": 28,
+    "eojeol": 8,
+    "direct_speech": false,
+    "structure": "S",
+    "structure_subtypes": [
+      "x"
+    ],
+    "function_primary": "EV",
+    "function_secondary": [],
+    "manual_code": "S.x/EV",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "x"
+    ],
+    "primary_function": "EV",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "KI025",
+    "work": "기준단편_W01",
+    "author": "기준작가_B",
+    "source_line": 29,
+    "paragraph": 9,
+    "paragraph_sentence": 2,
+    "paragraph_n": 7,
+    "chars": 43,
+    "eojeol": 12,
+    "direct_speech": false,
+    "structure": "M",
+    "structure_subtypes": [
+      "a",
+      "s",
+      "m"
+    ],
+    "function_primary": "PE",
+    "function_secondary": [],
+    "manual_code": "M.asm/PE",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "s",
+      "m"
+    ],
+    "primary_function": "PE",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "KI026",
+    "work": "기준단편_W01",
+    "author": "기준작가_B",
+    "source_line": 29,
+    "paragraph": 9,
+    "paragraph_sentence": 3,
+    "paragraph_n": 7,
+    "chars": 22,
+    "eojeol": 5,
+    "direct_speech": false,
+    "structure": "E",
+    "structure_subtypes": [
+      "a"
+    ],
+    "function_primary": "PE",
+    "function_secondary": [],
+    "manual_code": "E.a/PE",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a"
+    ],
+    "primary_function": "PE",
+    "secondary_functions": [],
+    "length_bin": "<=25"
+  },
+  {
+    "id": "KI027",
+    "work": "기준단편_W01",
+    "author": "기준작가_B",
+    "source_line": 29,
+    "paragraph": 9,
+    "paragraph_sentence": 4,
+    "paragraph_n": 7,
+    "chars": 23,
+    "eojeol": 6,
+    "direct_speech": false,
+    "structure": "E",
+    "structure_subtypes": [
+      "a",
+      "n",
+      "q"
+    ],
+    "function_primary": "IN",
+    "function_secondary": [],
+    "manual_code": "E.anq/IN",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "n",
+      "q"
+    ],
+    "primary_function": "IN",
+    "secondary_functions": [],
+    "length_bin": "<=25"
+  },
+  {
+    "id": "KI028",
+    "work": "기준단편_W01",
+    "author": "기준작가_B",
+    "source_line": 29,
+    "paragraph": 9,
+    "paragraph_sentence": 5,
+    "paragraph_n": 7,
+    "chars": 35,
+    "eojeol": 10,
+    "direct_speech": false,
+    "structure": "F",
+    "structure_subtypes": [
+      "a",
+      "z"
+    ],
+    "function_primary": "PE",
+    "function_secondary": [
+      "AF"
+    ],
+    "manual_code": "F.az/PE+AF",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "z"
+    ],
+    "primary_function": "PE",
+    "secondary_functions": [
+      "AF"
+    ],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "KI029",
+    "work": "기준단편_W01",
+    "author": "기준작가_B",
+    "source_line": 29,
+    "paragraph": 9,
+    "paragraph_sentence": 6,
+    "paragraph_n": 7,
+    "chars": 34,
+    "eojeol": 10,
+    "direct_speech": false,
+    "structure": "J",
+    "structure_subtypes": [
+      "s",
+      "m"
+    ],
+    "function_primary": "EV",
+    "function_secondary": [],
+    "manual_code": "J.sm/EV",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "s",
+      "m"
+    ],
+    "primary_function": "EV",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "KI030",
+    "work": "기준단편_W01",
+    "author": "기준작가_B",
+    "source_line": 29,
+    "paragraph": 9,
+    "paragraph_sentence": 7,
+    "paragraph_n": 7,
+    "chars": 9,
+    "eojeol": 3,
+    "direct_speech": false,
+    "structure": "S",
+    "structure_subtypes": [
+      "x"
+    ],
+    "function_primary": "DI",
+    "function_secondary": [],
+    "manual_code": "S.x/DI",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "x"
+    ],
+    "primary_function": "DI",
+    "secondary_functions": [],
+    "length_bin": "<=25"
+  },
+  {
+    "id": "PH001",
+    "work": "기준단편_W06",
+    "author": "기준작가_C",
+    "source_line": 61,
+    "paragraph": 25,
+    "paragraph_sentence": 1,
+    "paragraph_n": 9,
+    "chars": 28,
+    "eojeol": 6,
+    "direct_speech": false,
+    "structure": "E",
+    "structure_subtypes": [
+      "a"
+    ],
+    "function_primary": "BG",
+    "function_secondary": [],
+    "manual_code": "E.a/BG",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a"
+    ],
+    "primary_function": "BG",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "PH002",
+    "work": "기준단편_W06",
+    "author": "기준작가_C",
+    "source_line": 61,
+    "paragraph": 25,
+    "paragraph_sentence": 2,
+    "paragraph_n": 9,
+    "chars": 33,
+    "eojeol": 7,
+    "direct_speech": false,
+    "structure": "E",
+    "structure_subtypes": [
+      "a"
+    ],
+    "function_primary": "BG",
+    "function_secondary": [
+      "KN"
+    ],
+    "manual_code": "E.a/BG+KN",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a"
+    ],
+    "primary_function": "BG",
+    "secondary_functions": [
+      "KN"
+    ],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "PH003",
+    "work": "기준단편_W06",
+    "author": "기준작가_C",
+    "source_line": 61,
+    "paragraph": 25,
+    "paragraph_sentence": 3,
+    "paragraph_n": 9,
+    "chars": 73,
+    "eojeol": 19,
+    "direct_speech": false,
+    "structure": "M",
+    "structure_subtypes": [
+      "a",
+      "s",
+      "t"
+    ],
+    "function_primary": "BG",
+    "function_secondary": [],
+    "manual_code": "M.ast/BG",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "s",
+      "t"
+    ],
+    "primary_function": "BG",
+    "secondary_functions": [],
+    "length_bin": "51-80"
+  },
+  {
+    "id": "PH004",
+    "work": "기준단편_W06",
+    "author": "기준작가_C",
+    "source_line": 61,
+    "paragraph": 25,
+    "paragraph_sentence": 4,
+    "paragraph_n": 9,
+    "chars": 32,
+    "eojeol": 7,
+    "direct_speech": false,
+    "structure": "J",
+    "structure_subtypes": [
+      "t"
+    ],
+    "function_primary": "BG",
+    "function_secondary": [],
+    "manual_code": "J.t/BG",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "t"
+    ],
+    "primary_function": "BG",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "PH005",
+    "work": "기준단편_W06",
+    "author": "기준작가_C",
+    "source_line": 61,
+    "paragraph": 25,
+    "paragraph_sentence": 5,
+    "paragraph_n": 9,
+    "chars": 52,
+    "eojeol": 13,
+    "direct_speech": false,
+    "structure": "E",
+    "structure_subtypes": [
+      "a",
+      "n",
+      "w"
+    ],
+    "function_primary": "IN",
+    "function_secondary": [
+      "KN"
+    ],
+    "manual_code": "E.anw/IN+KN",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "n",
+      "w"
+    ],
+    "primary_function": "IN",
+    "secondary_functions": [
+      "KN"
+    ],
+    "length_bin": "51-80"
+  },
+  {
+    "id": "PH006",
+    "work": "기준단편_W06",
+    "author": "기준작가_C",
+    "source_line": 61,
+    "paragraph": 25,
+    "paragraph_sentence": 6,
+    "paragraph_n": 9,
+    "chars": 45,
+    "eojeol": 11,
+    "direct_speech": false,
+    "structure": "E",
+    "structure_subtypes": [
+      "a"
+    ],
+    "function_primary": "BG",
+    "function_secondary": [],
+    "manual_code": "E.a/BG",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a"
+    ],
+    "primary_function": "BG",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "PH007",
+    "work": "기준단편_W06",
+    "author": "기준작가_C",
+    "source_line": 61,
+    "paragraph": 25,
+    "paragraph_sentence": 7,
+    "paragraph_n": 9,
+    "chars": 26,
+    "eojeol": 7,
+    "direct_speech": false,
+    "structure": "J",
+    "structure_subtypes": [
+      "s"
+    ],
+    "function_primary": "BG",
+    "function_secondary": [],
+    "manual_code": "J.s/BG",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "s"
+    ],
+    "primary_function": "BG",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "PH008",
+    "work": "기준단편_W06",
+    "author": "기준작가_C",
+    "source_line": 61,
+    "paragraph": 25,
+    "paragraph_sentence": 8,
+    "paragraph_n": 9,
+    "chars": 46,
+    "eojeol": 12,
+    "direct_speech": false,
+    "structure": "E",
+    "structure_subtypes": [
+      "a"
+    ],
+    "function_primary": "BG",
+    "function_secondary": [],
+    "manual_code": "E.aa/BG",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a"
+    ],
+    "primary_function": "BG",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "PH009",
+    "work": "기준단편_W06",
+    "author": "기준작가_C",
+    "source_line": 61,
+    "paragraph": 25,
+    "paragraph_sentence": 9,
+    "paragraph_n": 9,
+    "chars": 85,
+    "eojeol": 18,
+    "direct_speech": false,
+    "structure": "M",
+    "structure_subtypes": [
+      "a",
+      "s",
+      "c"
+    ],
+    "function_primary": "BG",
+    "function_secondary": [],
+    "manual_code": "M.asc/BG",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "s",
+      "c"
+    ],
+    "primary_function": "BG",
+    "secondary_functions": [],
+    "length_bin": ">80"
+  },
+  {
+    "id": "PH010",
+    "work": "기준단편_W06",
+    "author": "기준작가_C",
+    "source_line": 63,
+    "paragraph": 26,
+    "paragraph_sentence": 1,
+    "paragraph_n": 13,
+    "chars": 19,
+    "eojeol": 5,
+    "direct_speech": false,
+    "structure": "S",
+    "structure_subtypes": [
+      "x"
+    ],
+    "function_primary": "BG",
+    "function_secondary": [],
+    "manual_code": "S.x/BG",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "x"
+    ],
+    "primary_function": "BG",
+    "secondary_functions": [],
+    "length_bin": "<=25"
+  },
+  {
+    "id": "PH011",
+    "work": "기준단편_W06",
+    "author": "기준작가_C",
+    "source_line": 63,
+    "paragraph": 26,
+    "paragraph_sentence": 2,
+    "paragraph_n": 13,
+    "chars": 48,
+    "eojeol": 12,
+    "direct_speech": false,
+    "structure": "E",
+    "structure_subtypes": [
+      "a"
+    ],
+    "function_primary": "BG",
+    "function_secondary": [],
+    "manual_code": "E.a/BG",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a"
+    ],
+    "primary_function": "BG",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "PH012",
+    "work": "기준단편_W06",
+    "author": "기준작가_C",
+    "source_line": 63,
+    "paragraph": 26,
+    "paragraph_sentence": 3,
+    "paragraph_n": 13,
+    "chars": 46,
+    "eojeol": 11,
+    "direct_speech": false,
+    "structure": "E",
+    "structure_subtypes": [
+      "a"
+    ],
+    "function_primary": "IN",
+    "function_secondary": [
+      "BG"
+    ],
+    "manual_code": "E.aa/IN+BG",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a"
+    ],
+    "primary_function": "IN",
+    "secondary_functions": [
+      "BG"
+    ],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "PH013",
+    "work": "기준단편_W06",
+    "author": "기준작가_C",
+    "source_line": 63,
+    "paragraph": 26,
+    "paragraph_sentence": 4,
+    "paragraph_n": 13,
+    "chars": 28,
+    "eojeol": 7,
+    "direct_speech": false,
+    "structure": "E",
+    "structure_subtypes": [
+      "a",
+      "k"
+    ],
+    "function_primary": "KN",
+    "function_secondary": [],
+    "manual_code": "E.ak/KN",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "k"
+    ],
+    "primary_function": "KN",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "PH014",
+    "work": "기준단편_W06",
+    "author": "기준작가_C",
+    "source_line": 63,
+    "paragraph": 26,
+    "paragraph_sentence": 5,
+    "paragraph_n": 13,
+    "chars": 125,
+    "eojeol": 29,
+    "direct_speech": false,
+    "structure": "M",
+    "structure_subtypes": [
+      "a",
+      "n",
+      "s",
+      "m"
+    ],
+    "function_primary": "BG",
+    "function_secondary": [],
+    "manual_code": "M.ansm/BG",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "n",
+      "s",
+      "m"
+    ],
+    "primary_function": "BG",
+    "secondary_functions": [],
+    "length_bin": ">80"
+  },
+  {
+    "id": "PH015",
+    "work": "기준단편_W06",
+    "author": "기준작가_C",
+    "source_line": 63,
+    "paragraph": 26,
+    "paragraph_sentence": 6,
+    "paragraph_n": 13,
+    "chars": 56,
+    "eojeol": 15,
+    "direct_speech": false,
+    "structure": "J",
+    "structure_subtypes": [
+      "s"
+    ],
+    "function_primary": "EV",
+    "function_secondary": [],
+    "manual_code": "J.s/EV",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "s"
+    ],
+    "primary_function": "EV",
+    "secondary_functions": [],
+    "length_bin": "51-80"
+  },
+  {
+    "id": "PH016",
+    "work": "기준단편_W06",
+    "author": "기준작가_C",
+    "source_line": 63,
+    "paragraph": 26,
+    "paragraph_sentence": 7,
+    "paragraph_n": 13,
+    "chars": 36,
+    "eojeol": 10,
+    "direct_speech": false,
+    "structure": "M",
+    "structure_subtypes": [
+      "a",
+      "s"
+    ],
+    "function_primary": "EV",
+    "function_secondary": [],
+    "manual_code": "M.as/EV",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "s"
+    ],
+    "primary_function": "EV",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "PH017",
+    "work": "기준단편_W06",
+    "author": "기준작가_C",
+    "source_line": 63,
+    "paragraph": 26,
+    "paragraph_sentence": 8,
+    "paragraph_n": 13,
+    "chars": 20,
+    "eojeol": 4,
+    "direct_speech": false,
+    "structure": "E",
+    "structure_subtypes": [
+      "a"
+    ],
+    "function_primary": "DI",
+    "function_secondary": [],
+    "manual_code": "E.a/DI",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a"
+    ],
+    "primary_function": "DI",
+    "secondary_functions": [],
+    "length_bin": "<=25"
+  },
+  {
+    "id": "PH018",
+    "work": "기준단편_W06",
+    "author": "기준작가_C",
+    "source_line": 63,
+    "paragraph": 26,
+    "paragraph_sentence": 9,
+    "paragraph_n": 13,
+    "chars": 13,
+    "eojeol": 4,
+    "direct_speech": false,
+    "structure": "S",
+    "structure_subtypes": [
+      "x"
+    ],
+    "function_primary": "EV",
+    "function_secondary": [],
+    "manual_code": "S.x/EV",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "x"
+    ],
+    "primary_function": "EV",
+    "secondary_functions": [],
+    "length_bin": "<=25"
+  },
+  {
+    "id": "PH019",
+    "work": "기준단편_W06",
+    "author": "기준작가_C",
+    "source_line": 63,
+    "paragraph": 26,
+    "paragraph_sentence": 10,
+    "paragraph_n": 13,
+    "chars": 14,
+    "eojeol": 3,
+    "direct_speech": false,
+    "structure": "S",
+    "structure_subtypes": [
+      "x"
+    ],
+    "function_primary": "DI",
+    "function_secondary": [],
+    "manual_code": "S.x/DI",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "x"
+    ],
+    "primary_function": "DI",
+    "secondary_functions": [],
+    "length_bin": "<=25"
+  },
+  {
+    "id": "PH020",
+    "work": "기준단편_W06",
+    "author": "기준작가_C",
+    "source_line": 63,
+    "paragraph": 26,
+    "paragraph_sentence": 11,
+    "paragraph_n": 13,
+    "chars": 14,
+    "eojeol": 3,
+    "direct_speech": false,
+    "structure": "S",
+    "structure_subtypes": [
+      "x"
+    ],
+    "function_primary": "EV",
+    "function_secondary": [],
+    "manual_code": "S.x/EV",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "x"
+    ],
+    "primary_function": "EV",
+    "secondary_functions": [],
+    "length_bin": "<=25"
+  },
+  {
+    "id": "PH021",
+    "work": "기준단편_W06",
+    "author": "기준작가_C",
+    "source_line": 63,
+    "paragraph": 26,
+    "paragraph_sentence": 12,
+    "paragraph_n": 13,
+    "chars": 54,
+    "eojeol": 13,
+    "direct_speech": false,
+    "structure": "M",
+    "structure_subtypes": [
+      "a",
+      "s"
+    ],
+    "function_primary": "EV",
+    "function_secondary": [],
+    "manual_code": "M.ass/EV",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "s"
+    ],
+    "primary_function": "EV",
+    "secondary_functions": [],
+    "length_bin": "51-80"
+  },
+  {
+    "id": "PH022",
+    "work": "기준단편_W06",
+    "author": "기준작가_C",
+    "source_line": 63,
+    "paragraph": 26,
+    "paragraph_sentence": 13,
+    "paragraph_n": 13,
+    "chars": 62,
+    "eojeol": 13,
+    "direct_speech": false,
+    "structure": "E",
+    "structure_subtypes": [
+      "a",
+      "s"
+    ],
+    "function_primary": "BG",
+    "function_secondary": [],
+    "manual_code": "E.as/BG",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "s"
+    ],
+    "primary_function": "BG",
+    "secondary_functions": [],
+    "length_bin": "51-80"
+  },
+  {
+    "id": "PH023",
+    "work": "기준단편_W06",
+    "author": "기준작가_C",
+    "source_line": 65,
+    "paragraph": 27,
+    "paragraph_sentence": 1,
+    "paragraph_n": 8,
+    "chars": 53,
+    "eojeol": 12,
+    "direct_speech": false,
+    "structure": "M",
+    "structure_subtypes": [
+      "a",
+      "s"
+    ],
+    "function_primary": "BG",
+    "function_secondary": [],
+    "manual_code": "M.as/BG",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "s"
+    ],
+    "primary_function": "BG",
+    "secondary_functions": [],
+    "length_bin": "51-80"
+  },
+  {
+    "id": "PH024",
+    "work": "기준단편_W06",
+    "author": "기준작가_C",
+    "source_line": 65,
+    "paragraph": 27,
+    "paragraph_sentence": 2,
+    "paragraph_n": 8,
+    "chars": 48,
+    "eojeol": 12,
+    "direct_speech": false,
+    "structure": "E",
+    "structure_subtypes": [
+      "a",
+      "n"
+    ],
+    "function_primary": "KN",
+    "function_secondary": [],
+    "manual_code": "E.an/KN",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "n"
+    ],
+    "primary_function": "KN",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "PH025",
+    "work": "기준단편_W06",
+    "author": "기준작가_C",
+    "source_line": 65,
+    "paragraph": 27,
+    "paragraph_sentence": 3,
+    "paragraph_n": 8,
+    "chars": 27,
+    "eojeol": 7,
+    "direct_speech": false,
+    "structure": "J",
+    "structure_subtypes": [
+      "r"
+    ],
+    "function_primary": "KN",
+    "function_secondary": [],
+    "manual_code": "J.r/KN",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "r"
+    ],
+    "primary_function": "KN",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "PH026",
+    "work": "기준단편_W06",
+    "author": "기준작가_C",
+    "source_line": 65,
+    "paragraph": 27,
+    "paragraph_sentence": 4,
+    "paragraph_n": 8,
+    "chars": 153,
+    "eojeol": 36,
+    "direct_speech": false,
+    "structure": "M",
+    "structure_subtypes": [
+      "a",
+      "n",
+      "q",
+      "c",
+      "t"
+    ],
+    "function_primary": "IN",
+    "function_secondary": [
+      "KN"
+    ],
+    "manual_code": "M.anqct/IN+KN",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "n",
+      "q",
+      "c",
+      "t"
+    ],
+    "primary_function": "IN",
+    "secondary_functions": [
+      "KN"
+    ],
+    "length_bin": ">80"
+  },
+  {
+    "id": "PH027",
+    "work": "기준단편_W06",
+    "author": "기준작가_C",
+    "source_line": 65,
+    "paragraph": 27,
+    "paragraph_sentence": 5,
+    "paragraph_n": 8,
+    "chars": 50,
+    "eojeol": 11,
+    "direct_speech": false,
+    "structure": "M",
+    "structure_subtypes": [
+      "a",
+      "n",
+      "k"
+    ],
+    "function_primary": "IN",
+    "function_secondary": [],
+    "manual_code": "M.ank/IN",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "n",
+      "k"
+    ],
+    "primary_function": "IN",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "PH028",
+    "work": "기준단편_W06",
+    "author": "기준작가_C",
+    "source_line": 65,
+    "paragraph": 27,
+    "paragraph_sentence": 6,
+    "paragraph_n": 8,
+    "chars": 154,
+    "eojeol": 36,
+    "direct_speech": false,
+    "structure": "M",
+    "structure_subtypes": [
+      "a",
+      "s",
+      "m"
+    ],
+    "function_primary": "BG",
+    "function_secondary": [
+      "KN"
+    ],
+    "manual_code": "M.aaasm/BG+KN",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "s",
+      "m"
+    ],
+    "primary_function": "BG",
+    "secondary_functions": [
+      "KN"
+    ],
+    "length_bin": ">80"
+  },
+  {
+    "id": "PH029",
+    "work": "기준단편_W06",
+    "author": "기준작가_C",
+    "source_line": 65,
+    "paragraph": 27,
+    "paragraph_sentence": 7,
+    "paragraph_n": 8,
+    "chars": 35,
+    "eojeol": 9,
+    "direct_speech": false,
+    "structure": "S",
+    "structure_subtypes": [
+      "x"
+    ],
+    "function_primary": "IN",
+    "function_secondary": [
+      "KN"
+    ],
+    "manual_code": "S.x/IN+KN",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "x"
+    ],
+    "primary_function": "IN",
+    "secondary_functions": [
+      "KN"
+    ],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "PH030",
+    "work": "기준단편_W06",
+    "author": "기준작가_C",
+    "source_line": 65,
+    "paragraph": 27,
+    "paragraph_sentence": 8,
+    "paragraph_n": 8,
+    "chars": 46,
+    "eojeol": 11,
+    "direct_speech": false,
+    "structure": "E",
+    "structure_subtypes": [
+      "a"
+    ],
+    "function_primary": "KN",
+    "function_secondary": [],
+    "manual_code": "E.a/KN",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a"
+    ],
+    "primary_function": "KN",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "PS001",
+    "work": "전이표본_T04",
+    "author": "기준작가_D",
+    "paragraph": null,
+    "paragraph_sentence": null,
+    "paragraph_n": null,
+    "chars": 14,
+    "eojeol": 4,
+    "source_start": 0,
+    "source_end": 14,
+    "direct_speech": null,
+    "structure": "S",
+    "structure_subtypes": [
+      "x"
+    ],
+    "function_primary": "KN",
+    "function_secondary": [],
+    "manual_code": "S.x/KN",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "x"
+    ],
+    "primary_function": "KN",
+    "secondary_functions": [],
+    "length_bin": "<=25"
+  },
+  {
+    "id": "PS002",
+    "work": "전이표본_T04",
+    "author": "기준작가_D",
+    "paragraph": null,
+    "paragraph_sentence": null,
+    "paragraph_n": null,
+    "chars": 55,
+    "eojeol": 15,
+    "source_start": 15,
+    "source_end": 70,
+    "direct_speech": null,
+    "structure": "M",
+    "structure_subtypes": [
+      "w",
+      "k",
+      "v"
+    ],
+    "function_primary": "KN",
+    "function_secondary": [],
+    "manual_code": "M.wkv/KN",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "w",
+      "k",
+      "v"
+    ],
+    "primary_function": "KN",
+    "secondary_functions": [],
+    "length_bin": "51-80"
+  },
+  {
+    "id": "PS003",
+    "work": "전이표본_T04",
+    "author": "기준작가_D",
+    "paragraph": null,
+    "paragraph_sentence": null,
+    "paragraph_n": null,
+    "chars": 28,
+    "eojeol": 7,
+    "source_start": 71,
+    "source_end": 99,
+    "direct_speech": null,
+    "structure": "J",
+    "structure_subtypes": [
+      "c"
+    ],
+    "function_primary": "PE",
+    "function_secondary": [],
+    "manual_code": "J.c/PE",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "c"
+    ],
+    "primary_function": "PE",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "PS004",
+    "work": "전이표본_T04",
+    "author": "기준작가_D",
+    "paragraph": null,
+    "paragraph_sentence": null,
+    "paragraph_n": null,
+    "chars": 51,
+    "eojeol": 14,
+    "source_start": 100,
+    "source_end": 151,
+    "direct_speech": null,
+    "structure": "M",
+    "structure_subtypes": [
+      "a",
+      "p"
+    ],
+    "function_primary": "EV",
+    "function_secondary": [],
+    "manual_code": "M.ap/EV",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "p"
+    ],
+    "primary_function": "EV",
+    "secondary_functions": [],
+    "length_bin": "51-80"
+  },
+  {
+    "id": "PS005",
+    "work": "전이표본_T04",
+    "author": "기준작가_D",
+    "paragraph": null,
+    "paragraph_sentence": null,
+    "paragraph_n": null,
+    "chars": 51,
+    "eojeol": 13,
+    "source_start": 152,
+    "source_end": 203,
+    "direct_speech": null,
+    "structure": "M",
+    "structure_subtypes": [
+      "a",
+      "s",
+      "m"
+    ],
+    "function_primary": "PE",
+    "function_secondary": [],
+    "manual_code": "M.asm/PE",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "s",
+      "m"
+    ],
+    "primary_function": "PE",
+    "secondary_functions": [],
+    "length_bin": "51-80"
+  },
+  {
+    "id": "PS006",
+    "work": "전이표본_T04",
+    "author": "기준작가_D",
+    "paragraph": null,
+    "paragraph_sentence": null,
+    "paragraph_n": null,
+    "chars": 18,
+    "eojeol": 4,
+    "source_start": 204,
+    "source_end": 222,
+    "direct_speech": null,
+    "structure": "S",
+    "structure_subtypes": [
+      "x"
+    ],
+    "function_primary": "EV",
+    "function_secondary": [],
+    "manual_code": "S.x/EV",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "x"
+    ],
+    "primary_function": "EV",
+    "secondary_functions": [],
+    "length_bin": "<=25"
+  },
+  {
+    "id": "PS007",
+    "work": "전이표본_T04",
+    "author": "기준작가_D",
+    "paragraph": null,
+    "paragraph_sentence": null,
+    "paragraph_n": null,
+    "chars": 36,
+    "eojeol": 9,
+    "source_start": 223,
+    "source_end": 259,
+    "direct_speech": null,
+    "structure": "F",
+    "structure_subtypes": [
+      "a",
+      "k",
+      "z"
+    ],
+    "function_primary": "PE",
+    "function_secondary": [],
+    "manual_code": "F.akz/PE",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "k",
+      "z"
+    ],
+    "primary_function": "PE",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "PS008",
+    "work": "전이표본_T04",
+    "author": "기준작가_D",
+    "paragraph": null,
+    "paragraph_sentence": null,
+    "paragraph_n": null,
+    "chars": 12,
+    "eojeol": 4,
+    "source_start": 260,
+    "source_end": 272,
+    "direct_speech": null,
+    "structure": "F",
+    "structure_subtypes": [
+      "n",
+      "z"
+    ],
+    "function_primary": "PE",
+    "function_secondary": [],
+    "manual_code": "F.nz/PE",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "n",
+      "z"
+    ],
+    "primary_function": "PE",
+    "secondary_functions": [],
+    "length_bin": "<=25"
+  },
+  {
+    "id": "PS009",
+    "work": "전이표본_T04",
+    "author": "기준작가_D",
+    "paragraph": null,
+    "paragraph_sentence": null,
+    "paragraph_n": null,
+    "chars": 14,
+    "eojeol": 4,
+    "source_start": 273,
+    "source_end": 287,
+    "direct_speech": null,
+    "structure": "S",
+    "structure_subtypes": [
+      "x"
+    ],
+    "function_primary": "EV",
+    "function_secondary": [],
+    "manual_code": "S.x/EV",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "x"
+    ],
+    "primary_function": "EV",
+    "secondary_functions": [],
+    "length_bin": "<=25"
+  },
+  {
+    "id": "PS010",
+    "work": "전이표본_T04",
+    "author": "기준작가_D",
+    "paragraph": null,
+    "paragraph_sentence": null,
+    "paragraph_n": null,
+    "chars": 16,
+    "eojeol": 4,
+    "source_start": 288,
+    "source_end": 304,
+    "direct_speech": null,
+    "structure": "S",
+    "structure_subtypes": [
+      "x"
+    ],
+    "function_primary": "EV",
+    "function_secondary": [],
+    "manual_code": "S.x/EV",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "x"
+    ],
+    "primary_function": "EV",
+    "secondary_functions": [],
+    "length_bin": "<=25"
+  },
+  {
+    "id": "PS011",
+    "work": "전이표본_T04",
+    "author": "기준작가_D",
+    "paragraph": null,
+    "paragraph_sentence": null,
+    "paragraph_n": null,
+    "chars": 32,
+    "eojeol": 10,
+    "source_start": 305,
+    "source_end": 337,
+    "direct_speech": null,
+    "structure": "F",
+    "structure_subtypes": [
+      "a",
+      "z"
+    ],
+    "function_primary": "VO",
+    "function_secondary": [],
+    "manual_code": "F.az/VO",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "z"
+    ],
+    "primary_function": "VO",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "PS012",
+    "work": "전이표본_T04",
+    "author": "기준작가_D",
+    "paragraph": null,
+    "paragraph_sentence": null,
+    "paragraph_n": null,
+    "chars": 46,
+    "eojeol": 14,
+    "source_start": 338,
+    "source_end": 384,
+    "direct_speech": null,
+    "structure": "E",
+    "structure_subtypes": [
+      "a",
+      "n"
+    ],
+    "function_primary": "BG",
+    "function_secondary": [],
+    "manual_code": "E.aan/BG",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "n"
+    ],
+    "primary_function": "BG",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "PS013",
+    "work": "전이표본_T04",
+    "author": "기준작가_D",
+    "paragraph": null,
+    "paragraph_sentence": null,
+    "paragraph_n": null,
+    "chars": 51,
+    "eojeol": 10,
+    "source_start": 385,
+    "source_end": 436,
+    "direct_speech": null,
+    "structure": "M",
+    "structure_subtypes": [
+      "a",
+      "n",
+      "t",
+      "k"
+    ],
+    "function_primary": "KN",
+    "function_secondary": [],
+    "manual_code": "M.antk/KN",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "n",
+      "t",
+      "k"
+    ],
+    "primary_function": "KN",
+    "secondary_functions": [],
+    "length_bin": "51-80"
+  },
+  {
+    "id": "PS014",
+    "work": "전이표본_T04",
+    "author": "기준작가_D",
+    "paragraph": null,
+    "paragraph_sentence": null,
+    "paragraph_n": null,
+    "chars": 8,
+    "eojeol": 2,
+    "source_start": 437,
+    "source_end": 445,
+    "direct_speech": null,
+    "structure": "F",
+    "structure_subtypes": [
+      "z"
+    ],
+    "function_primary": "KN",
+    "function_secondary": [],
+    "manual_code": "F.z/KN",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "z"
+    ],
+    "primary_function": "KN",
+    "secondary_functions": [],
+    "length_bin": "<=25"
+  },
+  {
+    "id": "PS015",
+    "work": "전이표본_T04",
+    "author": "기준작가_D",
+    "paragraph": null,
+    "paragraph_sentence": null,
+    "paragraph_n": null,
+    "chars": 35,
+    "eojeol": 11,
+    "source_start": 446,
+    "source_end": 481,
+    "direct_speech": null,
+    "structure": "E",
+    "structure_subtypes": [
+      "n"
+    ],
+    "function_primary": "KN",
+    "function_secondary": [
+      "AF"
+    ],
+    "manual_code": "E.nn/KN+AF",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "n"
+    ],
+    "primary_function": "KN",
+    "secondary_functions": [
+      "AF"
+    ],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "PS016",
+    "work": "전이표본_T04",
+    "author": "기준작가_D",
+    "paragraph": null,
+    "paragraph_sentence": null,
+    "paragraph_n": null,
+    "chars": 25,
+    "eojeol": 6,
+    "source_start": 482,
+    "source_end": 507,
+    "direct_speech": null,
+    "structure": "F",
+    "structure_subtypes": [
+      "w",
+      "z"
+    ],
+    "function_primary": "AF",
+    "function_secondary": [],
+    "manual_code": "F.wz/AF",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "w",
+      "z"
+    ],
+    "primary_function": "AF",
+    "secondary_functions": [],
+    "length_bin": "<=25"
+  },
+  {
+    "id": "PS017",
+    "work": "전이표본_T04",
+    "author": "기준작가_D",
+    "paragraph": null,
+    "paragraph_sentence": null,
+    "paragraph_n": null,
+    "chars": 40,
+    "eojeol": 9,
+    "source_start": 508,
+    "source_end": 548,
+    "direct_speech": null,
+    "structure": "F",
+    "structure_subtypes": [
+      "a",
+      "w",
+      "z"
+    ],
+    "function_primary": "AF",
+    "function_secondary": [],
+    "manual_code": "F.awz/AF",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "w",
+      "z"
+    ],
+    "primary_function": "AF",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "PS018",
+    "work": "전이표본_T04",
+    "author": "기준작가_D",
+    "paragraph": null,
+    "paragraph_sentence": null,
+    "paragraph_n": null,
+    "chars": 23,
+    "eojeol": 7,
+    "source_start": 549,
+    "source_end": 572,
+    "direct_speech": null,
+    "structure": "E",
+    "structure_subtypes": [
+      "a",
+      "n"
+    ],
+    "function_primary": "KN",
+    "function_secondary": [
+      "AF"
+    ],
+    "manual_code": "E.an/KN+AF",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "n"
+    ],
+    "primary_function": "KN",
+    "secondary_functions": [
+      "AF"
+    ],
+    "length_bin": "<=25"
+  },
+  {
+    "id": "PS019",
+    "work": "전이표본_T04",
+    "author": "기준작가_D",
+    "paragraph": null,
+    "paragraph_sentence": null,
+    "paragraph_n": null,
+    "chars": 59,
+    "eojeol": 17,
+    "source_start": 573,
+    "source_end": 632,
+    "direct_speech": null,
+    "structure": "F",
+    "structure_subtypes": [
+      "a",
+      "n",
+      "p",
+      "z"
+    ],
+    "function_primary": "FR",
+    "function_secondary": [],
+    "manual_code": "F.anpz/FR",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "n",
+      "p",
+      "z"
+    ],
+    "primary_function": "FR",
+    "secondary_functions": [],
+    "length_bin": "51-80"
+  },
+  {
+    "id": "PS020",
+    "work": "전이표본_T04",
+    "author": "기준작가_D",
+    "paragraph": null,
+    "paragraph_sentence": null,
+    "paragraph_n": null,
+    "chars": 11,
+    "eojeol": 3,
+    "source_start": 633,
+    "source_end": 644,
+    "direct_speech": null,
+    "structure": "S",
+    "structure_subtypes": [
+      "x"
+    ],
+    "function_primary": "DI",
+    "function_secondary": [],
+    "manual_code": "S.x/DI",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "x"
+    ],
+    "primary_function": "DI",
+    "secondary_functions": [],
+    "length_bin": "<=25"
+  },
+  {
+    "id": "PS021",
+    "work": "전이표본_T04",
+    "author": "기준작가_D",
+    "paragraph": null,
+    "paragraph_sentence": null,
+    "paragraph_n": null,
+    "chars": 12,
+    "eojeol": 2,
+    "source_start": 645,
+    "source_end": 657,
+    "direct_speech": null,
+    "structure": "S",
+    "structure_subtypes": [
+      "x"
+    ],
+    "function_primary": "DI",
+    "function_secondary": [],
+    "manual_code": "S.x/DI",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "x"
+    ],
+    "primary_function": "DI",
+    "secondary_functions": [],
+    "length_bin": "<=25"
+  },
+  {
+    "id": "PS022",
+    "work": "전이표본_T04",
+    "author": "기준작가_D",
+    "paragraph": null,
+    "paragraph_sentence": null,
+    "paragraph_n": null,
+    "chars": 43,
+    "eojeol": 12,
+    "source_start": 658,
+    "source_end": 701,
+    "direct_speech": null,
+    "structure": "F",
+    "structure_subtypes": [
+      "a",
+      "c",
+      "z"
+    ],
+    "function_primary": "FR",
+    "function_secondary": [],
+    "manual_code": "F.aacz/FR",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "c",
+      "z"
+    ],
+    "primary_function": "FR",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "PS023",
+    "work": "전이표본_T04",
+    "author": "기준작가_D",
+    "paragraph": null,
+    "paragraph_sentence": null,
+    "paragraph_n": null,
+    "chars": 41,
+    "eojeol": 9,
+    "source_start": 702,
+    "source_end": 743,
+    "direct_speech": null,
+    "structure": "E",
+    "structure_subtypes": [
+      "a"
+    ],
+    "function_primary": "EV",
+    "function_secondary": [],
+    "manual_code": "E.a/EV",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a"
+    ],
+    "primary_function": "EV",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "PS024",
+    "work": "전이표본_T04",
+    "author": "기준작가_D",
+    "paragraph": null,
+    "paragraph_sentence": null,
+    "paragraph_n": null,
+    "chars": 60,
+    "eojeol": 13,
+    "source_start": 744,
+    "source_end": 804,
+    "direct_speech": null,
+    "structure": "E",
+    "structure_subtypes": [
+      "a",
+      "s"
+    ],
+    "function_primary": "BG",
+    "function_secondary": [],
+    "manual_code": "E.as/BG",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "s"
+    ],
+    "primary_function": "BG",
+    "secondary_functions": [],
+    "length_bin": "51-80"
+  },
+  {
+    "id": "PS025",
+    "work": "전이표본_T04",
+    "author": "기준작가_D",
+    "paragraph": null,
+    "paragraph_sentence": null,
+    "paragraph_n": null,
+    "chars": 79,
+    "eojeol": 21,
+    "source_start": 805,
+    "source_end": 884,
+    "direct_speech": null,
+    "structure": "F",
+    "structure_subtypes": [
+      "a",
+      "z"
+    ],
+    "function_primary": "PE",
+    "function_secondary": [],
+    "manual_code": "F.aaz/PE",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "z"
+    ],
+    "primary_function": "PE",
+    "secondary_functions": [],
+    "length_bin": "51-80"
+  },
+  {
+    "id": "PS026",
+    "work": "전이표본_T04",
+    "author": "기준작가_D",
+    "paragraph": null,
+    "paragraph_sentence": null,
+    "paragraph_n": null,
+    "chars": 28,
+    "eojeol": 8,
+    "source_start": 885,
+    "source_end": 913,
+    "direct_speech": null,
+    "structure": "S",
+    "structure_subtypes": [
+      "x"
+    ],
+    "function_primary": "KN",
+    "function_secondary": [],
+    "manual_code": "S.x/KN",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "x"
+    ],
+    "primary_function": "KN",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "PS027",
+    "work": "전이표본_T04",
+    "author": "기준작가_D",
+    "paragraph": null,
+    "paragraph_sentence": null,
+    "paragraph_n": null,
+    "chars": 32,
+    "eojeol": 8,
+    "source_start": 914,
+    "source_end": 946,
+    "direct_speech": null,
+    "structure": "F",
+    "structure_subtypes": [
+      "a",
+      "z"
+    ],
+    "function_primary": "KN",
+    "function_secondary": [],
+    "manual_code": "F.aaz/KN",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "z"
+    ],
+    "primary_function": "KN",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "PS028",
+    "work": "전이표본_T04",
+    "author": "기준작가_D",
+    "paragraph": null,
+    "paragraph_sentence": null,
+    "paragraph_n": null,
+    "chars": 54,
+    "eojeol": 17,
+    "source_start": 947,
+    "source_end": 1001,
+    "direct_speech": null,
+    "structure": "E",
+    "structure_subtypes": [
+      "a",
+      "s"
+    ],
+    "function_primary": "BG",
+    "function_secondary": [],
+    "manual_code": "E.as/BG",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "s"
+    ],
+    "primary_function": "BG",
+    "secondary_functions": [],
+    "length_bin": "51-80"
+  },
+  {
+    "id": "PS029",
+    "work": "전이표본_T04",
+    "author": "기준작가_D",
+    "paragraph": null,
+    "paragraph_sentence": null,
+    "paragraph_n": null,
+    "chars": 104,
+    "eojeol": 29,
+    "source_start": 1002,
+    "source_end": 1106,
+    "direct_speech": null,
+    "structure": "M",
+    "structure_subtypes": [
+      "a",
+      "s"
+    ],
+    "function_primary": "BG",
+    "function_secondary": [],
+    "manual_code": "M.aas/BG",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "s"
+    ],
+    "primary_function": "BG",
+    "secondary_functions": [],
+    "length_bin": ">80"
+  },
+  {
+    "id": "PS030",
+    "work": "전이표본_T04",
+    "author": "기준작가_D",
+    "paragraph": null,
+    "paragraph_sentence": null,
+    "paragraph_n": null,
+    "chars": 23,
+    "eojeol": 7,
+    "source_start": 1107,
+    "source_end": 1130,
+    "direct_speech": null,
+    "structure": "E",
+    "structure_subtypes": [
+      "a"
+    ],
+    "function_primary": "DI",
+    "function_secondary": [],
+    "manual_code": "E.a/DI",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a"
+    ],
+    "primary_function": "DI",
+    "secondary_functions": [],
+    "length_bin": "<=25"
+  },
+  {
+    "id": "PS031",
+    "work": "전이표본_T04",
+    "author": "기준작가_D",
+    "paragraph": null,
+    "paragraph_sentence": null,
+    "paragraph_n": null,
+    "chars": 39,
+    "eojeol": 10,
+    "source_start": 1131,
+    "source_end": 1170,
+    "direct_speech": null,
+    "structure": "F",
+    "structure_subtypes": [
+      "a",
+      "m",
+      "z"
+    ],
+    "function_primary": "EV",
+    "function_secondary": [],
+    "manual_code": "F.amaz/EV",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "a",
+      "m",
+      "z"
+    ],
+    "primary_function": "EV",
+    "secondary_functions": [],
+    "length_bin": "26-50"
+  },
+  {
+    "id": "PS032",
+    "work": "전이표본_T04",
+    "author": "기준작가_D",
+    "paragraph": null,
+    "paragraph_sentence": null,
+    "paragraph_n": null,
+    "chars": 10,
+    "eojeol": 3,
+    "source_start": 1171,
+    "source_end": 1181,
+    "direct_speech": null,
+    "structure": "S",
+    "structure_subtypes": [
+      "x"
+    ],
+    "function_primary": "DI",
+    "function_secondary": [],
+    "manual_code": "S.x/DI",
+    "syntax_confidence": "provisional_single_coder",
+    "subtypes": [
+      "x"
+    ],
+    "primary_function": "DI",
+    "secondary_functions": [],
+    "length_bin": "<=25"
+  }
+]

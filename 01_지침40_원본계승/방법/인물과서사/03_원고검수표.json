@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "template_only": true,
+  "work": {
+    "title": null,
+    "genre_labels": [],
+    "point_of_view": null,
+    "focal_characters": [],
+    "manuscript_sha256": null,
+    "body_inclusion_rule": null,
+    "paragraph_n": null,
+    "character_count_definition": "각 본문 문단 text의 len 합산, 공백·문장부호 포함, 문단 구분문자 제외"
+  },
+  "annotation_rows": [
+    {
+      "paragraph_id": null,
+      "scene_id": null,
+      "characters": null,
+      "label": null,
+      "labels_allowed": [
+        "E",
+        "I",
+        "M",
+        "D",
+        "O",
+        "Q"
+      ],
+      "reason": null,
+      "ambiguous_alternative": null,
+      "information_functions": [],
+      "function_codes": [
+        "N: 새 정보",
+        "P: 의도 우선순위 변경",
+        "T: 자기 해석 변경",
+        "S: 같은 뜻 요약"
+      ],
+      "function_frequency_warning": "N/P/T/S 전편 비교분포는 동결 연구에 없음. 자기원고 기능 점검용."
+    }
+  ],
+  "character_points": [
+    {
+      "character": null,
+      "story_order": null,
+      "discourse_order": null,
+      "target_axis": null,
+      "direction": null,
+      "certainty": null,
+      "public_speech_summary": null,
+      "action_summary": null,
+      "competing_desires": [],
+      "trigger_information": null,
+      "reader_access": null,
+      "change_kind": null,
+      "next_action_cost": null
+    }
+  ],
+  "relation_audit": [
+    {
+      "paragraph_ids": [],
+      "relation": null,
+      "evidence_already_in_story": null,
+      "explicit_or_implicit_signal": null,
+      "signal_missing": null,
+      "split_or_join_reason": null,
+      "reader_can_identify_actor_time_referent": null
+    }
+  ],
+  "statistical_review": {
+    "annotation_coverage": null,
+    "all_counts": null,
+    "scene_counts": null,
+    "comparison_unit_compatible": null,
+    "observed_reference_difference": null,
+    "genre_reference_applicable": null,
+    "inapplicable_reason": null,
+    "claim_allowed": null
+  },
+  "quality_review": {
+    "psychology_changes_action": null,
+    "late_explanation_replaces_missing_preparation": null,
+    "redundant_summary_test": null,
+    "naturalness_issues": [],
+    "reader_effect_evidence": null,
+    "uncertainties": []
+  },
+  "release": {
+    "all_required_rows_annotated": null,
+    "new_draft_recount_done": null,
+    "statistics_claim_scope": null,
+    "human_feedback_pending": true
+  }
+}

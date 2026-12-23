@@ -1,0 +1,309 @@
+{
+  "independent_before_consultation": true,
+  "n": 30,
+  "structure_agreement": 25,
+  "primary_function_agreement": 27,
+  "not_claimed": "These are two model readers sharing schema/context, not human inter-rater reliability or chance-corrected evidence over 710 sentences. No edits erase first pass.",
+  "rows": [
+    {
+      "id": "K007",
+      "agent_structure": "S",
+      "root_structure": "E",
+      "structure_agrees": false,
+      "agent_function": "KN",
+      "root_function": "BG",
+      "function_agrees": false,
+      "root_uncertain": true
+    },
+    {
+      "id": "K031",
+      "agent_structure": "S",
+      "root_structure": "S",
+      "structure_agrees": true,
+      "agent_function": "KN",
+      "root_function": "KN",
+      "function_agrees": true,
+      "root_uncertain": false
+    },
+    {
+      "id": "K055",
+      "agent_structure": "M",
+      "root_structure": "M",
+      "structure_agrees": true,
+      "agent_function": "PE",
+      "root_function": "EV",
+      "function_agrees": false,
+      "root_uncertain": false
+    },
+    {
+      "id": "K079",
+      "agent_structure": "F",
+      "root_structure": "F",
+      "structure_agrees": true,
+      "agent_function": "PE",
+      "root_function": "PE",
+      "function_agrees": true,
+      "root_uncertain": false
+    },
+    {
+      "id": "K103",
+      "agent_structure": "J",
+      "root_structure": "J",
+      "structure_agrees": true,
+      "agent_function": "EV",
+      "root_function": "EV",
+      "function_agrees": true,
+      "root_uncertain": false
+    },
+    {
+      "id": "K127",
+      "agent_structure": "J",
+      "root_structure": "S",
+      "structure_agrees": false,
+      "agent_function": "DI",
+      "root_function": "DI",
+      "function_agrees": true,
+      "root_uncertain": true
+    },
+    {
+      "id": "K151",
+      "agent_structure": "M",
+      "root_structure": "M",
+      "structure_agrees": true,
+      "agent_function": "EV",
+      "root_function": "EV",
+      "function_agrees": true,
+      "root_uncertain": false
+    },
+    {
+      "id": "K175",
+      "agent_structure": "S",
+      "root_structure": "S",
+      "structure_agrees": true,
+      "agent_function": "DI",
+      "root_function": "DI",
+      "function_agrees": true,
+      "root_uncertain": false
+    },
+    {
+      "id": "K199",
+      "agent_structure": "E",
+      "root_structure": "E",
+      "structure_agrees": true,
+      "agent_function": "BG",
+      "root_function": "BG",
+      "function_agrees": true,
+      "root_uncertain": false
+    },
+    {
+      "id": "K223",
+      "agent_structure": "M",
+      "root_structure": "M",
+      "structure_agrees": true,
+      "agent_function": "PE",
+      "root_function": "EV",
+      "function_agrees": false,
+      "root_uncertain": false
+    },
+    {
+      "id": "K247",
+      "agent_structure": "E",
+      "root_structure": "E",
+      "structure_agrees": true,
+      "agent_function": "DI",
+      "root_function": "DI",
+      "function_agrees": true,
+      "root_uncertain": false
+    },
+    {
+      "id": "K271",
+      "agent_structure": "S",
+      "root_structure": "S",
+      "structure_agrees": true,
+      "agent_function": "DI",
+      "root_function": "DI",
+      "function_agrees": true,
+      "root_uncertain": false
+    },
+    {
+      "id": "K295",
+      "agent_structure": "M",
+      "root_structure": "M",
+      "structure_agrees": true,
+      "agent_function": "DI",
+      "root_function": "DI",
+      "function_agrees": true,
+      "root_uncertain": false
+    },
+    {
+      "id": "K319",
+      "agent_structure": "J",
+      "root_structure": "J",
+      "structure_agrees": true,
+      "agent_function": "DI",
+      "root_function": "DI",
+      "function_agrees": true,
+      "root_uncertain": false
+    },
+    {
+      "id": "K343",
+      "agent_structure": "S",
+      "root_structure": "S",
+      "structure_agrees": true,
+      "agent_function": "DI",
+      "root_function": "DI",
+      "function_agrees": true,
+      "root_uncertain": false
+    },
+    {
+      "id": "K367",
+      "agent_structure": "S",
+      "root_structure": "S",
+      "structure_agrees": true,
+      "agent_function": "DI",
+      "root_function": "DI",
+      "function_agrees": true,
+      "root_uncertain": false
+    },
+    {
+      "id": "K391",
+      "agent_structure": "S",
+      "root_structure": "S",
+      "structure_agrees": true,
+      "agent_function": "EV",
+      "root_function": "EV",
+      "function_agrees": true,
+      "root_uncertain": true
+    },
+    {
+      "id": "K415",
+      "agent_structure": "J",
+      "root_structure": "M",
+      "structure_agrees": false,
+      "agent_function": "BG",
+      "root_function": "BG",
+      "function_agrees": true,
+      "root_uncertain": true
+    },
+    {
+      "id": "K439",
+      "agent_structure": "S",
+      "root_structure": "S",
+      "structure_agrees": true,
+      "agent_function": "DI",
+      "root_function": "DI",
+      "function_agrees": true,
+      "root_uncertain": false
+    },
+    {
+      "id": "K463",
+      "agent_structure": "E",
+      "root_structure": "M",
+      "structure_agrees": false,
+      "agent_function": "IN",
+      "root_function": "IN",
+      "function_agrees": true,
+      "root_uncertain": true
+    },
+    {
+      "id": "K487",
+      "agent_structure": "M",
+      "root_structure": "M",
+      "structure_agrees": true,
+      "agent_function": "DI",
+      "root_function": "DI",
+      "function_agrees": true,
+      "root_uncertain": false
+    },
+    {
+      "id": "K511",
+      "agent_structure": "F",
+      "root_structure": "F",
+      "structure_agrees": true,
+      "agent_function": "DI",
+      "root_function": "DI",
+      "function_agrees": true,
+      "root_uncertain": false
+    },
+    {
+      "id": "K535",
+      "agent_structure": "E",
+      "root_structure": "E",
+      "structure_agrees": true,
+      "agent_function": "DI",
+      "root_function": "DI",
+      "function_agrees": true,
+      "root_uncertain": false
+    },
+    {
+      "id": "K559",
+      "agent_structure": "E",
+      "root_structure": "E",
+      "structure_agrees": true,
+      "agent_function": "IN",
+      "root_function": "IN",
+      "function_agrees": true,
+      "root_uncertain": false
+    },
+    {
+      "id": "K583",
+      "agent_structure": "J",
+      "root_structure": "J",
+      "structure_agrees": true,
+      "agent_function": "DI",
+      "root_function": "DI",
+      "function_agrees": true,
+      "root_uncertain": false
+    },
+    {
+      "id": "K607",
+      "agent_structure": "M",
+      "root_structure": "M",
+      "structure_agrees": true,
+      "agent_function": "HY",
+      "root_function": "HY",
+      "function_agrees": true,
+      "root_uncertain": true
+    },
+    {
+      "id": "K631",
+      "agent_structure": "J",
+      "root_structure": "J",
+      "structure_agrees": true,
+      "agent_function": "EV",
+      "root_function": "EV",
+      "function_agrees": true,
+      "root_uncertain": false
+    },
+    {
+      "id": "K655",
+      "agent_structure": "E",
+      "root_structure": "S",
+      "structure_agrees": false,
+      "agent_function": "DI",
+      "root_function": "DI",
+      "function_agrees": true,
+      "root_uncertain": false
+    },
+    {
+      "id": "K679",
+      "agent_structure": "E",
+      "root_structure": "E",
+      "structure_agrees": true,
+      "agent_function": "IN",
+      "root_function": "IN",
+      "function_agrees": true,
+      "root_uncertain": false
+    },
+    {
+      "id": "K703",
+      "agent_structure": "M",
+      "root_structure": "M",
+      "structure_agrees": true,
+      "agent_function": "EV",
+      "root_function": "EV",
+      "function_agrees": true,
+      "root_uncertain": false
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "status": "post-lock sensitivity audit; never replaces first-pass labels",
+  "revised_rule": "Focus2 requires changed perception/modality/agent/certainty/time scope. Mere foregrounding, moving a background clause to a main clause, or rhetorical presentation change is1 or rhythm-only. Rhythm alone cannot be core.",
+  "rows": [
+    {
+      "sid": 56,
+      "old_category": "core_loss",
+      "old_without_scores": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "old_with_scores": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "new_scores": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "axes": [
+        "information",
+        "relation",
+        "focalization",
+        "rhythm"
+      ],
+      "new_category": "boundary"
+    },
+    {
+      "sid": 59,
+      "old_category": "core_loss",
+      "old_without_scores": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "old_with_scores": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "new_scores": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "axes": [
+        "information",
+        "relation",
+        "focalization",
+        "rhythm"
+      ],
+      "new_category": "boundary"
+    },
+    {
+      "sid": 62,
+      "old_category": "core_loss",
+      "old_without_scores": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "old_with_scores": [
+        0,
+        0,
+        2,
+        1
+      ],
+      "new_scores": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "axes": [
+        "information",
+        "relation",
+        "focalization",
+        "rhythm"
+      ],
+      "new_category": "boundary"
+    },
+    {
+      "sid": 151,
+      "old_category": "core_loss",
+      "old_without_scores": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "old_with_scores": [
+        0,
+        0,
+        2,
+        1
+      ],
+      "new_scores": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "axes": [
+        "information",
+        "relation",
+        "focalization",
+        "rhythm"
+      ],
+      "new_category": "boundary"
+    },
+    {
+      "sid": 508,
+      "old_category": "core_loss",
+      "old_without_scores": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "old_with_scores": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "new_scores": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "axes": [
+        "information",
+        "relation",
+        "focalization",
+        "rhythm"
+      ],
+      "new_category": "boundary"
+    }
+  ],
+  "count_sensitivity": {
+    "denominator_long_sentences": 58,
+    "locked_original": {
+      "easy": 32,
+      "boundary": 21,
+      "core_loss": 5
+    },
+    "revised_five_only": {
+      "easy": 32,
+      "boundary": 26,
+      "core_loss": 0
+    }
+  },
+  "limits": [
+    "Only the5 core cases rejudged; all58 not newly recoded.",
+    "A finite set of offered rewrites, not proof that no better or worse rewrite exists.",
+    "A long sentence may be preferable even if a split can preserve truth conditions.",
+    "This intervention followed observed labels and is sensitivity analysis, not a preregistered primary measure.",
+    "No instruction to replace final prose with these experimental alternatives or to insert rhetorical questions by quota."
+  ]
+}

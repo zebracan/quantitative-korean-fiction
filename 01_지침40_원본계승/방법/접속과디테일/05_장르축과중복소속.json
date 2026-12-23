@@ -1,0 +1,100 @@
+{
+  "status": "frozen_before_new_distribution_measurement_and_candidate",
+  "basis": "14편 전편을 실제 읽은 팀의 work_map·발견 기록에 따른 복수 내용 분류. 표본수 확보를 위해 합치는 장르가 아니라 비교 축을 구분함.",
+  "groups": {
+    "world_realist": {
+      "works": [
+        "W01",
+        "W02",
+        "W03",
+        "W04",
+        "W07",
+        "W08",
+        "W10",
+        "W11",
+        "W12",
+        "W13",
+        "W14"
+      ],
+      "axis": "world",
+      "label": "현실의 원리"
+    },
+    "world_speculative": {
+      "works": [
+        "W05",
+        "W06",
+        "W09"
+      ],
+      "axis": "world",
+      "label": "현실과 다른 원리를 전제로 한 세계",
+      "limit": "이 축의 세 편은 세부 장르가 서로 다름. 세 편으로 SF 전체 적정분포를 주장하지 않음"
+    },
+    "engine_epistemic": {
+      "works": [
+        "W01",
+        "W02",
+        "W04",
+        "W05",
+        "W09",
+        "W10",
+        "W13"
+      ],
+      "axis": "engine",
+      "label": "앎·추정·설명의 갱신"
+    },
+    "engine_relationship": {
+      "works": [
+        "W01",
+        "W02",
+        "W03",
+        "W04",
+        "W07",
+        "W08",
+        "W09",
+        "W10",
+        "W11",
+        "W12",
+        "W14"
+      ],
+      "axis": "engine",
+      "label": "친밀·돌봄·권한의 관계 변화"
+    },
+    "engine_professional": {
+      "works": [
+        "W05",
+        "W06",
+        "W07",
+        "W10",
+        "W12",
+        "W13",
+        "W14"
+      ],
+      "axis": "engine",
+      "label": "전문 노동·제도·공적 표현의 작동"
+    },
+    "engine_loss_memory": {
+      "works": [
+        "W01",
+        "W02",
+        "W03",
+        "W04",
+        "W06",
+        "W07",
+        "W09",
+        "W10",
+        "W11",
+        "W13"
+      ],
+      "axis": "engine",
+      "label": "상실 이후의 기억과 해석"
+    }
+  },
+  "not_singular_genres": "각 작품의 고유 관습/소재 세부 분류는 작품별 genre_labels를 그대로 보존. 이 비교축을 하나의 장르라고 부르지 않음.",
+  "sik_conditions": [
+    "world_speculative",
+    "engine_epistemic",
+    "engine_relationship",
+    "engine_professional"
+  ],
+  "sik_use": "전체SF평균은참고만. 장면역할에맞는인접조건별값을따로보고원문사례를대조; 네그룹을중복표본으로합산금지."
+}

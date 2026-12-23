@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "work_id": "Wxx",
+  "source_sha256": "from units/source verified",
+  "body_chars": "same normalized total excluding ledger paratext",
+  "main_plot": "one sentence",
+  "read_receipt": {
+    "reader": "agent",
+    "actual_read_ranges": [],
+    "tool_receipts": []
+  },
+  "families": [
+    {
+      "id": "Wxx-C001",
+      "property": "specific attribute + owner",
+      "a_types": [
+        "O"
+      ],
+      "identity_basis": "why these usages are same attribute, no same-object shortcut",
+      "main_plot_relation": {
+        "category": "인과고리|정보갱신|관계조건|주변병행|무연결확인|불명",
+        "reason": "actual causal/relational path"
+      },
+      "related_family_ids": [],
+      "alternatives": [],
+      "occurrences": [
+        {
+          "id": "Wxx-C001-O01",
+          "episode_id": "Wxx-C001-E01",
+          "modality": "current|past|habitual|hypothetical|imagined|reported or own precise value",
+          "observed_joint": [
+            {
+              "a": "O",
+              "U": "LIFE",
+              "X": "first"
+            }
+          ],
+          "attention_spans": [
+            {
+              "p": 1,
+              "start": 0,
+              "end": 10,
+              "quote": "exact full clause not noun-anchor"
+            }
+          ],
+          "reason": "actual use/return meaning; episode_id changes when another meaningful progression interrupts"
+        }
+      ]
+    }
+  ],
+  "para_audit": [
+    {
+      "p": 1,
+      "family_ids": [
+        "Wxx-C001"
+      ],
+      "none_reason": null
+    }
+  ],
+  "excluded_paratext": [],
+  "uncertainties": [],
+  "complete": false,
+  "limitations": [
+    "operational manual census, not human ground-truth complete certification",
+    "attention characters are textual allocation, not mental dwell time"
+  ]
+}

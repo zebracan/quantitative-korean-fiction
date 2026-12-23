@@ -1,0 +1,475 @@
+{
+  "stage": "v40.1/v40.5를 본 이후 수행한 사후 민감도 감사. 새로운 독립·맹검 검증이 아님.",
+  "issue": "원래 초점2 범위가 전경화·미학적 리듬·사실의 확실도 변경을 혼합했다. 후보에서는 양태/주어/접속 복원을 더 관대하게 허용해 기준이 비대칭이었다.",
+  "clarification": "인식 주체/확실도/시간/조건 범위가 복원되면 정보 전경화나 직접질문화만으로 초점2를 주지 않는다. 읽는 리듬/미적 힘은 별도 축에 둔다. 원문 사실을 새로 추가하거나 확정하면 여전히 정보손실을 표기한다.",
+  "all_original_core_covered": true,
+  "rows": [
+    {
+      "id": "K011",
+      "work": "기준단편_W11",
+      "function_primary": "HY",
+      "old_class": "core_loss",
+      "old_selected_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "sensitivity_class": "boundary",
+      "new_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 1,
+        "rhythm": 2
+      }
+    },
+    {
+      "id": "K029",
+      "work": "기준단편_W11",
+      "function_primary": "IN",
+      "old_class": "core_loss",
+      "old_selected_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "sensitivity_class": "boundary",
+      "new_loss": {
+        "information": 1,
+        "relation": 0,
+        "focalization": 1,
+        "rhythm": 1
+      }
+    },
+    {
+      "id": "K044",
+      "work": "기준단편_W11",
+      "function_primary": "EV",
+      "old_class": "core_loss",
+      "old_selected_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "sensitivity_class": "boundary",
+      "new_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 1,
+        "rhythm": 1
+      }
+    },
+    {
+      "id": "K055",
+      "work": "기준단편_W11",
+      "function_primary": "PE",
+      "old_class": "core_loss",
+      "old_selected_loss": {
+        "information": 0,
+        "relation": 1,
+        "focalization": 2,
+        "rhythm": 1
+      },
+      "sensitivity_class": "easy",
+      "new_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 0,
+        "rhythm": 1
+      }
+    },
+    {
+      "id": "K155",
+      "work": "기준단편_W11",
+      "function_primary": "EV",
+      "old_class": "core_loss",
+      "old_selected_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "sensitivity_class": "boundary",
+      "new_loss": {
+        "information": 0,
+        "relation": 1,
+        "focalization": 1,
+        "rhythm": 1
+      }
+    },
+    {
+      "id": "K194",
+      "work": "기준단편_W11",
+      "function_primary": "IN",
+      "old_class": "core_loss",
+      "old_selected_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "sensitivity_class": "boundary",
+      "new_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 1,
+        "rhythm": 1
+      }
+    },
+    {
+      "id": "K210",
+      "work": "기준단편_W11",
+      "function_primary": "IN",
+      "old_class": "core_loss",
+      "old_selected_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "sensitivity_class": "boundary",
+      "new_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 1,
+        "rhythm": 1
+      }
+    },
+    {
+      "id": "K234",
+      "work": "기준단편_W11",
+      "function_primary": "IN",
+      "old_class": "core_loss",
+      "old_selected_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "sensitivity_class": "boundary",
+      "new_loss": {
+        "information": 0,
+        "relation": 1,
+        "focalization": 1,
+        "rhythm": 2
+      }
+    },
+    {
+      "id": "K241",
+      "work": "기준단편_W11",
+      "function_primary": "PE",
+      "old_class": "core_loss",
+      "old_selected_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "sensitivity_class": "boundary",
+      "new_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 1,
+        "rhythm": 1
+      }
+    },
+    {
+      "id": "K269",
+      "work": "기준단편_W11",
+      "function_primary": "IN",
+      "old_class": "core_loss",
+      "old_selected_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "sensitivity_class": "boundary",
+      "new_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 1,
+        "rhythm": 1
+      }
+    },
+    {
+      "id": "K400",
+      "work": "기준단편_W11",
+      "function_primary": "IN",
+      "old_class": "core_loss",
+      "old_selected_loss": {
+        "information": 1,
+        "relation": 0,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "sensitivity_class": "boundary",
+      "new_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 1,
+        "rhythm": 1
+      }
+    },
+    {
+      "id": "K422",
+      "work": "기준단편_W11",
+      "function_primary": "DI",
+      "old_class": "core_loss",
+      "old_selected_loss": {
+        "information": 0,
+        "relation": 1,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "sensitivity_class": "boundary",
+      "new_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 1,
+        "rhythm": 2
+      }
+    },
+    {
+      "id": "K463",
+      "work": "기준단편_W11",
+      "function_primary": "IN",
+      "old_class": "core_loss",
+      "old_selected_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "sensitivity_class": "boundary",
+      "new_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 1,
+        "rhythm": 1
+      }
+    },
+    {
+      "id": "K575",
+      "work": "기준단편_W11",
+      "function_primary": "VO",
+      "old_class": "core_loss",
+      "old_selected_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "sensitivity_class": "boundary",
+      "new_loss": {
+        "information": 0,
+        "relation": 1,
+        "focalization": 1,
+        "rhythm": 1
+      }
+    },
+    {
+      "id": "K590",
+      "work": "기준단편_W11",
+      "function_primary": "BG",
+      "old_class": "core_loss",
+      "old_selected_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "sensitivity_class": "boundary",
+      "new_loss": {
+        "information": 1,
+        "relation": 0,
+        "focalization": 1,
+        "rhythm": 1
+      }
+    },
+    {
+      "id": "K607",
+      "work": "기준단편_W11",
+      "function_primary": "HY",
+      "old_class": "core_loss",
+      "old_selected_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "sensitivity_class": "boundary",
+      "new_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 1,
+        "rhythm": 1
+      }
+    },
+    {
+      "id": "K627",
+      "work": "기준단편_W11",
+      "function_primary": "HY",
+      "old_class": "core_loss",
+      "old_selected_loss": {
+        "information": 1,
+        "relation": 0,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "sensitivity_class": "boundary",
+      "new_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 1,
+        "rhythm": 1
+      }
+    },
+    {
+      "id": "K645",
+      "work": "기준단편_W11",
+      "function_primary": "EV",
+      "old_class": "core_loss",
+      "old_selected_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "sensitivity_class": "boundary",
+      "new_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 1,
+        "rhythm": 2
+      }
+    },
+    {
+      "id": "K662",
+      "work": "기준단편_W11",
+      "function_primary": "PE",
+      "old_class": "core_loss",
+      "old_selected_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "sensitivity_class": "boundary",
+      "new_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 1,
+        "rhythm": 1
+      }
+    },
+    {
+      "id": "K691",
+      "work": "기준단편_W11",
+      "function_primary": "VO",
+      "old_class": "core_loss",
+      "old_selected_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "sensitivity_class": "boundary",
+      "new_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 1,
+        "rhythm": 1
+      }
+    },
+    {
+      "id": "K692",
+      "work": "기준단편_W11",
+      "function_primary": "IN",
+      "old_class": "core_loss",
+      "old_selected_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "sensitivity_class": "boundary",
+      "new_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 1,
+        "rhythm": 1
+      }
+    },
+    {
+      "id": "K705",
+      "work": "기준단편_W11",
+      "function_primary": "HY",
+      "old_class": "core_loss",
+      "old_selected_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "sensitivity_class": "boundary",
+      "new_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 1,
+        "rhythm": 1
+      }
+    },
+    {
+      "id": "PH005",
+      "work": "기준단편_W06",
+      "function_primary": "IN",
+      "old_class": "core_loss",
+      "old_selected_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "sensitivity_class": "boundary",
+      "new_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 1,
+        "rhythm": 1
+      }
+    },
+    {
+      "id": "PS019",
+      "work": "전이표본_T04",
+      "function_primary": "FR",
+      "old_class": "core_loss",
+      "old_selected_loss": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "sensitivity_class": "boundary",
+      "new_loss": {
+        "information": 0,
+        "relation": 1,
+        "focalization": 1,
+        "rhythm": 1
+      }
+    }
+  ],
+  "author_a_adjusted_counts": {
+    "denominator": 86,
+    "easy": 26,
+    "boundary": 60,
+    "core_loss": 0
+  },
+  "other_changes": {
+    "PH005": "core_loss→boundary",
+    "PS019": "core_loss→boundary"
+  },
+  "conclusion": "0 대 22라는 후보/인간 core 비교는 안정적 결과로 사용할 수 없다. 사후 엄격화 결과 둘 다0. 분할가능 여부는 단독 문장력 척도가 아니며 원문의 우수함을 부정하지도 않는다. 각 실제 분할안의 차이와 easy/boundary 기능별 차이는 탐색자료로 남긴다."
+}

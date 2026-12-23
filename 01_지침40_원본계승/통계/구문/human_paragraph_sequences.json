@@ -1,0 +1,6041 @@
+[
+  {
+    "paragraph": 1,
+    "n": 4,
+    "chars": 137,
+    "dominant_function_by_char_mass": "IN",
+    "function_mass": {
+      "IN": 54,
+      "VO": 29,
+      "BG": 54
+    },
+    "structure_sequence": [
+      "E",
+      "M",
+      "E",
+      "S"
+    ],
+    "length_sequence": [
+      54,
+      29,
+      33,
+      21
+    ]
+  },
+  {
+    "paragraph": 2,
+    "n": 5,
+    "chars": 138,
+    "dominant_function_by_char_mass": "KN",
+    "function_mass": {
+      "HY": 32,
+      "EV": 33,
+      "KN": 73
+    },
+    "structure_sequence": [
+      "J",
+      "E",
+      "S",
+      "E",
+      "E"
+    ],
+    "length_sequence": [
+      32,
+      33,
+      15,
+      32,
+      26
+    ]
+  },
+  {
+    "paragraph": 3,
+    "n": 3,
+    "chars": 169,
+    "dominant_function_by_char_mass": "HY",
+    "function_mass": {
+      "PE": 21,
+      "HY": 101,
+      "VO": 47
+    },
+    "structure_sequence": [
+      "E",
+      "M",
+      "M"
+    ],
+    "length_sequence": [
+      21,
+      101,
+      47
+    ]
+  },
+  {
+    "paragraph": 4,
+    "n": 6,
+    "chars": 185,
+    "dominant_function_by_char_mass": "PE",
+    "function_mass": {
+      "BG": 44,
+      "PE": 124,
+      "EV": 17
+    },
+    "structure_sequence": [
+      "S",
+      "E",
+      "J",
+      "E",
+      "E",
+      "M"
+    ],
+    "length_sequence": [
+      20,
+      24,
+      39,
+      17,
+      35,
+      50
+    ]
+  },
+  {
+    "paragraph": 5,
+    "n": 6,
+    "chars": 316,
+    "dominant_function_by_char_mass": "AF",
+    "function_mass": {
+      "AF": 124,
+      "EV": 100,
+      "FR": 14,
+      "PE": 78
+    },
+    "structure_sequence": [
+      "E",
+      "M",
+      "E",
+      "E",
+      "M",
+      "M"
+    ],
+    "length_sequence": [
+      25,
+      66,
+      14,
+      34,
+      78,
+      99
+    ]
+  },
+  {
+    "paragraph": 6,
+    "n": 8,
+    "chars": 292,
+    "dominant_function_by_char_mass": "IN",
+    "function_mass": {
+      "IN": 110,
+      "BG": 80,
+      "AF": 42,
+      "KN": 13,
+      "HY": 47
+    },
+    "structure_sequence": [
+      "J",
+      "M",
+      "S",
+      "M",
+      "E",
+      "E",
+      "S",
+      "M"
+    ],
+    "length_sequence": [
+      16,
+      52,
+      28,
+      41,
+      53,
+      42,
+      13,
+      47
+    ]
+  },
+  {
+    "paragraph": 7,
+    "n": 6,
+    "chars": 271,
+    "dominant_function_by_char_mass": "PE",
+    "function_mass": {
+      "FR": 13,
+      "PE": 88,
+      "EV": 35,
+      "IN": 82,
+      "AF": 53
+    },
+    "structure_sequence": [
+      "E",
+      "M",
+      "E",
+      "E",
+      "E",
+      "E"
+    ],
+    "length_sequence": [
+      13,
+      88,
+      35,
+      37,
+      53,
+      45
+    ]
+  },
+  {
+    "paragraph": 8,
+    "n": 1,
+    "chars": 17,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 17
+    },
+    "structure_sequence": [
+      "J"
+    ],
+    "length_sequence": [
+      17
+    ]
+  },
+  {
+    "paragraph": 9,
+    "n": 1,
+    "chars": 11,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 11
+    },
+    "structure_sequence": [
+      "E"
+    ],
+    "length_sequence": [
+      11
+    ]
+  },
+  {
+    "paragraph": 10,
+    "n": 2,
+    "chars": 45,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 23,
+      "AF": 22
+    },
+    "structure_sequence": [
+      "S",
+      "E"
+    ],
+    "length_sequence": [
+      23,
+      22
+    ]
+  },
+  {
+    "paragraph": 11,
+    "n": 1,
+    "chars": 45,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 45
+    },
+    "structure_sequence": [
+      "M"
+    ],
+    "length_sequence": [
+      45
+    ]
+  },
+  {
+    "paragraph": 12,
+    "n": 2,
+    "chars": 132,
+    "dominant_function_by_char_mass": "PE",
+    "function_mass": {
+      "EV": 60,
+      "PE": 72
+    },
+    "structure_sequence": [
+      "M",
+      "M"
+    ],
+    "length_sequence": [
+      60,
+      72
+    ]
+  },
+  {
+    "paragraph": 13,
+    "n": 1,
+    "chars": 14,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 14
+    },
+    "structure_sequence": [
+      "J"
+    ],
+    "length_sequence": [
+      14
+    ]
+  },
+  {
+    "paragraph": 14,
+    "n": 1,
+    "chars": 29,
+    "dominant_function_by_char_mass": "IN",
+    "function_mass": {
+      "IN": 29
+    },
+    "structure_sequence": [
+      "E"
+    ],
+    "length_sequence": [
+      29
+    ]
+  },
+  {
+    "paragraph": 15,
+    "n": 1,
+    "chars": 7,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 7
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      7
+    ]
+  },
+  {
+    "paragraph": 16,
+    "n": 1,
+    "chars": 7,
+    "dominant_function_by_char_mass": "IN",
+    "function_mass": {
+      "IN": 7
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      7
+    ]
+  },
+  {
+    "paragraph": 17,
+    "n": 2,
+    "chars": 22,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 22
+    },
+    "structure_sequence": [
+      "S",
+      "S"
+    ],
+    "length_sequence": [
+      8,
+      14
+    ]
+  },
+  {
+    "paragraph": 18,
+    "n": 3,
+    "chars": 15,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 15
+    },
+    "structure_sequence": [
+      "F",
+      "F",
+      "F"
+    ],
+    "length_sequence": [
+      3,
+      6,
+      6
+    ]
+  },
+  {
+    "paragraph": 19,
+    "n": 1,
+    "chars": 84,
+    "dominant_function_by_char_mass": "PE",
+    "function_mass": {
+      "PE": 84
+    },
+    "structure_sequence": [
+      "M"
+    ],
+    "length_sequence": [
+      84
+    ]
+  },
+  {
+    "paragraph": 20,
+    "n": 1,
+    "chars": 8,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 8
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      8
+    ]
+  },
+  {
+    "paragraph": 21,
+    "n": 4,
+    "chars": 157,
+    "dominant_function_by_char_mass": "IN",
+    "function_mass": {
+      "IN": 103,
+      "PE": 27,
+      "EV": 27
+    },
+    "structure_sequence": [
+      "J",
+      "E",
+      "M",
+      "S"
+    ],
+    "length_sequence": [
+      16,
+      27,
+      87,
+      27
+    ]
+  },
+  {
+    "paragraph": 22,
+    "n": 1,
+    "chars": 10,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 10
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      10
+    ]
+  },
+  {
+    "paragraph": 23,
+    "n": 1,
+    "chars": 5,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 5
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      5
+    ]
+  },
+  {
+    "paragraph": 24,
+    "n": 1,
+    "chars": 50,
+    "dominant_function_by_char_mass": "IN",
+    "function_mass": {
+      "IN": 50
+    },
+    "structure_sequence": [
+      "M"
+    ],
+    "length_sequence": [
+      50
+    ]
+  },
+  {
+    "paragraph": 25,
+    "n": 1,
+    "chars": 17,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 17
+    },
+    "structure_sequence": [
+      "J"
+    ],
+    "length_sequence": [
+      17
+    ]
+  },
+  {
+    "paragraph": 26,
+    "n": 1,
+    "chars": 22,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 22
+    },
+    "structure_sequence": [
+      "J"
+    ],
+    "length_sequence": [
+      22
+    ]
+  },
+  {
+    "paragraph": 27,
+    "n": 1,
+    "chars": 22,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 22
+    },
+    "structure_sequence": [
+      "F"
+    ],
+    "length_sequence": [
+      22
+    ]
+  },
+  {
+    "paragraph": 28,
+    "n": 1,
+    "chars": 8,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 8
+    },
+    "structure_sequence": [
+      "F"
+    ],
+    "length_sequence": [
+      8
+    ]
+  },
+  {
+    "paragraph": 29,
+    "n": 1,
+    "chars": 16,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 16
+    },
+    "structure_sequence": [
+      "J"
+    ],
+    "length_sequence": [
+      16
+    ]
+  },
+  {
+    "paragraph": 30,
+    "n": 1,
+    "chars": 18,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 18
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      18
+    ]
+  },
+  {
+    "paragraph": 31,
+    "n": 1,
+    "chars": 45,
+    "dominant_function_by_char_mass": "AF",
+    "function_mass": {
+      "AF": 45
+    },
+    "structure_sequence": [
+      "E"
+    ],
+    "length_sequence": [
+      45
+    ]
+  },
+  {
+    "paragraph": 32,
+    "n": 1,
+    "chars": 11,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 11
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      11
+    ]
+  },
+  {
+    "paragraph": 33,
+    "n": 7,
+    "chars": 288,
+    "dominant_function_by_char_mass": "KN",
+    "function_mass": {
+      "FR": 24,
+      "IN": 74,
+      "EV": 42,
+      "HY": 71,
+      "KN": 77
+    },
+    "structure_sequence": [
+      "S",
+      "J",
+      "E",
+      "M",
+      "M",
+      "E",
+      "M"
+    ],
+    "length_sequence": [
+      9,
+      15,
+      37,
+      42,
+      71,
+      37,
+      77
+    ]
+  },
+  {
+    "paragraph": 34,
+    "n": 1,
+    "chars": 2,
+    "dominant_function_by_char_mass": "PE",
+    "function_mass": {
+      "PE": 2
+    },
+    "structure_sequence": [
+      "F"
+    ],
+    "length_sequence": [
+      2
+    ]
+  },
+  {
+    "paragraph": 35,
+    "n": 2,
+    "chars": 94,
+    "dominant_function_by_char_mass": "PE",
+    "function_mass": {
+      "AF": 29,
+      "PE": 65
+    },
+    "structure_sequence": [
+      "E",
+      "M"
+    ],
+    "length_sequence": [
+      29,
+      65
+    ]
+  },
+  {
+    "paragraph": 36,
+    "n": 1,
+    "chars": 19,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 19
+    },
+    "structure_sequence": [
+      "J"
+    ],
+    "length_sequence": [
+      19
+    ]
+  },
+  {
+    "paragraph": 37,
+    "n": 1,
+    "chars": 37,
+    "dominant_function_by_char_mass": "PE",
+    "function_mass": {
+      "PE": 37
+    },
+    "structure_sequence": [
+      "E"
+    ],
+    "length_sequence": [
+      37
+    ]
+  },
+  {
+    "paragraph": 38,
+    "n": 2,
+    "chars": 14,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 14
+    },
+    "structure_sequence": [
+      "S",
+      "S"
+    ],
+    "length_sequence": [
+      6,
+      8
+    ]
+  },
+  {
+    "paragraph": 39,
+    "n": 2,
+    "chars": 92,
+    "dominant_function_by_char_mass": "PE",
+    "function_mass": {
+      "PE": 92
+    },
+    "structure_sequence": [
+      "E",
+      "M"
+    ],
+    "length_sequence": [
+      34,
+      58
+    ]
+  },
+  {
+    "paragraph": 40,
+    "n": 2,
+    "chars": 26,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 26
+    },
+    "structure_sequence": [
+      "S",
+      "J"
+    ],
+    "length_sequence": [
+      7,
+      19
+    ]
+  },
+  {
+    "paragraph": 41,
+    "n": 1,
+    "chars": 22,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 22
+    },
+    "structure_sequence": [
+      "J"
+    ],
+    "length_sequence": [
+      22
+    ]
+  },
+  {
+    "paragraph": 42,
+    "n": 3,
+    "chars": 116,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 116
+    },
+    "structure_sequence": [
+      "S",
+      "E",
+      "M"
+    ],
+    "length_sequence": [
+      14,
+      34,
+      68
+    ]
+  },
+  {
+    "paragraph": 43,
+    "n": 1,
+    "chars": 8,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 8
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      8
+    ]
+  },
+  {
+    "paragraph": 44,
+    "n": 1,
+    "chars": 25,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 25
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      25
+    ]
+  },
+  {
+    "paragraph": 45,
+    "n": 1,
+    "chars": 11,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 11
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      11
+    ]
+  },
+  {
+    "paragraph": 46,
+    "n": 1,
+    "chars": 30,
+    "dominant_function_by_char_mass": "PE",
+    "function_mass": {
+      "PE": 30
+    },
+    "structure_sequence": [
+      "E"
+    ],
+    "length_sequence": [
+      30
+    ]
+  },
+  {
+    "paragraph": 47,
+    "n": 1,
+    "chars": 21,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 21
+    },
+    "structure_sequence": [
+      "J"
+    ],
+    "length_sequence": [
+      21
+    ]
+  },
+  {
+    "paragraph": 48,
+    "n": 3,
+    "chars": 151,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 115,
+      "IN": 36
+    },
+    "structure_sequence": [
+      "M",
+      "E",
+      "M"
+    ],
+    "length_sequence": [
+      53,
+      36,
+      62
+    ]
+  },
+  {
+    "paragraph": 49,
+    "n": 1,
+    "chars": 30,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 30
+    },
+    "structure_sequence": [
+      "J"
+    ],
+    "length_sequence": [
+      30
+    ]
+  },
+  {
+    "paragraph": 50,
+    "n": 2,
+    "chars": 56,
+    "dominant_function_by_char_mass": "PE",
+    "function_mass": {
+      "EV": 22,
+      "PE": 34
+    },
+    "structure_sequence": [
+      "J",
+      "E"
+    ],
+    "length_sequence": [
+      22,
+      34
+    ]
+  },
+  {
+    "paragraph": 51,
+    "n": 2,
+    "chars": 10,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 10
+    },
+    "structure_sequence": [
+      "F",
+      "F"
+    ],
+    "length_sequence": [
+      5,
+      5
+    ]
+  },
+  {
+    "paragraph": 52,
+    "n": 1,
+    "chars": 32,
+    "dominant_function_by_char_mass": "PE",
+    "function_mass": {
+      "PE": 32
+    },
+    "structure_sequence": [
+      "E"
+    ],
+    "length_sequence": [
+      32
+    ]
+  },
+  {
+    "paragraph": 53,
+    "n": 2,
+    "chars": 30,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 30
+    },
+    "structure_sequence": [
+      "S",
+      "S"
+    ],
+    "length_sequence": [
+      20,
+      10
+    ]
+  },
+  {
+    "paragraph": 54,
+    "n": 2,
+    "chars": 79,
+    "dominant_function_by_char_mass": "AF",
+    "function_mass": {
+      "EV": 31,
+      "AF": 48
+    },
+    "structure_sequence": [
+      "E",
+      "M"
+    ],
+    "length_sequence": [
+      31,
+      48
+    ]
+  },
+  {
+    "paragraph": 55,
+    "n": 1,
+    "chars": 6,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 6
+    },
+    "structure_sequence": [
+      "F"
+    ],
+    "length_sequence": [
+      6
+    ]
+  },
+  {
+    "paragraph": 56,
+    "n": 1,
+    "chars": 30,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 30
+    },
+    "structure_sequence": [
+      "M"
+    ],
+    "length_sequence": [
+      30
+    ]
+  },
+  {
+    "paragraph": 57,
+    "n": 2,
+    "chars": 30,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 30
+    },
+    "structure_sequence": [
+      "S",
+      "F"
+    ],
+    "length_sequence": [
+      25,
+      5
+    ]
+  },
+  {
+    "paragraph": 58,
+    "n": 1,
+    "chars": 22,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 22
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      22
+    ]
+  },
+  {
+    "paragraph": 59,
+    "n": 1,
+    "chars": 49,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 49
+    },
+    "structure_sequence": [
+      "M"
+    ],
+    "length_sequence": [
+      49
+    ]
+  },
+  {
+    "paragraph": 60,
+    "n": 1,
+    "chars": 16,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 16
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      16
+    ]
+  },
+  {
+    "paragraph": 61,
+    "n": 1,
+    "chars": 18,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 18
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      18
+    ]
+  },
+  {
+    "paragraph": 62,
+    "n": 1,
+    "chars": 40,
+    "dominant_function_by_char_mass": "PE",
+    "function_mass": {
+      "PE": 40
+    },
+    "structure_sequence": [
+      "E"
+    ],
+    "length_sequence": [
+      40
+    ]
+  },
+  {
+    "paragraph": 63,
+    "n": 1,
+    "chars": 12,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 12
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      12
+    ]
+  },
+  {
+    "paragraph": 64,
+    "n": 2,
+    "chars": 67,
+    "dominant_function_by_char_mass": "PE",
+    "function_mass": {
+      "IN": 16,
+      "PE": 51
+    },
+    "structure_sequence": [
+      "E",
+      "M"
+    ],
+    "length_sequence": [
+      16,
+      51
+    ]
+  },
+  {
+    "paragraph": 65,
+    "n": 1,
+    "chars": 11,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 11
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      11
+    ]
+  },
+  {
+    "paragraph": 66,
+    "n": 3,
+    "chars": 60,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 60
+    },
+    "structure_sequence": [
+      "J",
+      "S",
+      "S"
+    ],
+    "length_sequence": [
+      30,
+      16,
+      14
+    ]
+  },
+  {
+    "paragraph": 67,
+    "n": 3,
+    "chars": 132,
+    "dominant_function_by_char_mass": "IN",
+    "function_mass": {
+      "IN": 132
+    },
+    "structure_sequence": [
+      "E",
+      "F",
+      "J"
+    ],
+    "length_sequence": [
+      52,
+      26,
+      54
+    ]
+  },
+  {
+    "paragraph": 68,
+    "n": 1,
+    "chars": 10,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 10
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      10
+    ]
+  },
+  {
+    "paragraph": 69,
+    "n": 1,
+    "chars": 17,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 17
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      17
+    ]
+  },
+  {
+    "paragraph": 70,
+    "n": 1,
+    "chars": 24,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 24
+    },
+    "structure_sequence": [
+      "J"
+    ],
+    "length_sequence": [
+      24
+    ]
+  },
+  {
+    "paragraph": 71,
+    "n": 2,
+    "chars": 34,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 34
+    },
+    "structure_sequence": [
+      "J",
+      "S"
+    ],
+    "length_sequence": [
+      19,
+      15
+    ]
+  },
+  {
+    "paragraph": 72,
+    "n": 2,
+    "chars": 54,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 29,
+      "IN": 25
+    },
+    "structure_sequence": [
+      "E",
+      "E"
+    ],
+    "length_sequence": [
+      29,
+      25
+    ]
+  },
+  {
+    "paragraph": 73,
+    "n": 1,
+    "chars": 27,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 27
+    },
+    "structure_sequence": [
+      "E"
+    ],
+    "length_sequence": [
+      27
+    ]
+  },
+  {
+    "paragraph": 74,
+    "n": 1,
+    "chars": 15,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 15
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      15
+    ]
+  },
+  {
+    "paragraph": 75,
+    "n": 2,
+    "chars": 8,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 8
+    },
+    "structure_sequence": [
+      "F",
+      "F"
+    ],
+    "length_sequence": [
+      3,
+      5
+    ]
+  },
+  {
+    "paragraph": 76,
+    "n": 1,
+    "chars": 40,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 40
+    },
+    "structure_sequence": [
+      "J"
+    ],
+    "length_sequence": [
+      40
+    ]
+  },
+  {
+    "paragraph": 77,
+    "n": 1,
+    "chars": 13,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 13
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      13
+    ]
+  },
+  {
+    "paragraph": 78,
+    "n": 5,
+    "chars": 211,
+    "dominant_function_by_char_mass": "BG",
+    "function_mass": {
+      "EV": 25,
+      "IN": 74,
+      "BG": 80,
+      "PE": 32
+    },
+    "structure_sequence": [
+      "E",
+      "M",
+      "J",
+      "E",
+      "E"
+    ],
+    "length_sequence": [
+      25,
+      74,
+      34,
+      32,
+      46
+    ]
+  },
+  {
+    "paragraph": 79,
+    "n": 1,
+    "chars": 19,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 19
+    },
+    "structure_sequence": [
+      "M"
+    ],
+    "length_sequence": [
+      19
+    ]
+  },
+  {
+    "paragraph": 80,
+    "n": 1,
+    "chars": 25,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 25
+    },
+    "structure_sequence": [
+      "E"
+    ],
+    "length_sequence": [
+      25
+    ]
+  },
+  {
+    "paragraph": 81,
+    "n": 1,
+    "chars": 33,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 33
+    },
+    "structure_sequence": [
+      "M"
+    ],
+    "length_sequence": [
+      33
+    ]
+  },
+  {
+    "paragraph": 82,
+    "n": 1,
+    "chars": 17,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 17
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      17
+    ]
+  },
+  {
+    "paragraph": 83,
+    "n": 3,
+    "chars": 176,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 110,
+      "IN": 66
+    },
+    "structure_sequence": [
+      "J",
+      "M",
+      "M"
+    ],
+    "length_sequence": [
+      37,
+      66,
+      73
+    ]
+  },
+  {
+    "paragraph": 84,
+    "n": 1,
+    "chars": 21,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 21
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      21
+    ]
+  },
+  {
+    "paragraph": 85,
+    "n": 2,
+    "chars": 43,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 43
+    },
+    "structure_sequence": [
+      "S",
+      "J"
+    ],
+    "length_sequence": [
+      12,
+      31
+    ]
+  },
+  {
+    "paragraph": 86,
+    "n": 1,
+    "chars": 12,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 12
+    },
+    "structure_sequence": [
+      "J"
+    ],
+    "length_sequence": [
+      12
+    ]
+  },
+  {
+    "paragraph": 87,
+    "n": 1,
+    "chars": 15,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 15
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      15
+    ]
+  },
+  {
+    "paragraph": 88,
+    "n": 1,
+    "chars": 16,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 16
+    },
+    "structure_sequence": [
+      "E"
+    ],
+    "length_sequence": [
+      16
+    ]
+  },
+  {
+    "paragraph": 89,
+    "n": 2,
+    "chars": 99,
+    "dominant_function_by_char_mass": "PE",
+    "function_mass": {
+      "PE": 61,
+      "EV": 38
+    },
+    "structure_sequence": [
+      "E",
+      "M"
+    ],
+    "length_sequence": [
+      61,
+      38
+    ]
+  },
+  {
+    "paragraph": 90,
+    "n": 2,
+    "chars": 99,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 99
+    },
+    "structure_sequence": [
+      "E",
+      "M"
+    ],
+    "length_sequence": [
+      19,
+      80
+    ]
+  },
+  {
+    "paragraph": 91,
+    "n": 1,
+    "chars": 25,
+    "dominant_function_by_char_mass": "AF",
+    "function_mass": {
+      "AF": 25
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      25
+    ]
+  },
+  {
+    "paragraph": 92,
+    "n": 1,
+    "chars": 42,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 42
+    },
+    "structure_sequence": [
+      "M"
+    ],
+    "length_sequence": [
+      42
+    ]
+  },
+  {
+    "paragraph": 93,
+    "n": 1,
+    "chars": 23,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 23
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      23
+    ]
+  },
+  {
+    "paragraph": 94,
+    "n": 1,
+    "chars": 5,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 5
+    },
+    "structure_sequence": [
+      "F"
+    ],
+    "length_sequence": [
+      5
+    ]
+  },
+  {
+    "paragraph": 95,
+    "n": 1,
+    "chars": 12,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 12
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      12
+    ]
+  },
+  {
+    "paragraph": 96,
+    "n": 3,
+    "chars": 63,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 63
+    },
+    "structure_sequence": [
+      "E",
+      "E",
+      "M"
+    ],
+    "length_sequence": [
+      27,
+      14,
+      22
+    ]
+  },
+  {
+    "paragraph": 97,
+    "n": 2,
+    "chars": 16,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 16
+    },
+    "structure_sequence": [
+      "S",
+      "S"
+    ],
+    "length_sequence": [
+      6,
+      10
+    ]
+  },
+  {
+    "paragraph": 98,
+    "n": 1,
+    "chars": 33,
+    "dominant_function_by_char_mass": "AF",
+    "function_mass": {
+      "AF": 33
+    },
+    "structure_sequence": [
+      "J"
+    ],
+    "length_sequence": [
+      33
+    ]
+  },
+  {
+    "paragraph": 99,
+    "n": 2,
+    "chars": 41,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 41
+    },
+    "structure_sequence": [
+      "S",
+      "S"
+    ],
+    "length_sequence": [
+      18,
+      23
+    ]
+  },
+  {
+    "paragraph": 100,
+    "n": 9,
+    "chars": 354,
+    "dominant_function_by_char_mass": "BG",
+    "function_mass": {
+      "VO": 22,
+      "BG": 332
+    },
+    "structure_sequence": [
+      "E",
+      "E",
+      "M",
+      "M",
+      "M",
+      "S",
+      "S",
+      "M",
+      "F"
+    ],
+    "length_sequence": [
+      22,
+      27,
+      37,
+      65,
+      60,
+      11,
+      27,
+      79,
+      26
+    ]
+  },
+  {
+    "paragraph": 101,
+    "n": 1,
+    "chars": 14,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 14
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      14
+    ]
+  },
+  {
+    "paragraph": 102,
+    "n": 1,
+    "chars": 25,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 25
+    },
+    "structure_sequence": [
+      "E"
+    ],
+    "length_sequence": [
+      25
+    ]
+  },
+  {
+    "paragraph": 103,
+    "n": 1,
+    "chars": 10,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 10
+    },
+    "structure_sequence": [
+      "F"
+    ],
+    "length_sequence": [
+      10
+    ]
+  },
+  {
+    "paragraph": 104,
+    "n": 1,
+    "chars": 21,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 21
+    },
+    "structure_sequence": [
+      "J"
+    ],
+    "length_sequence": [
+      21
+    ]
+  },
+  {
+    "paragraph": 105,
+    "n": 9,
+    "chars": 332,
+    "dominant_function_by_char_mass": "BG",
+    "function_mass": {
+      "PE": 53,
+      "IN": 124,
+      "BG": 155
+    },
+    "structure_sequence": [
+      "S",
+      "J",
+      "E",
+      "E",
+      "E",
+      "E",
+      "F",
+      "E",
+      "S"
+    ],
+    "length_sequence": [
+      16,
+      37,
+      55,
+      41,
+      33,
+      71,
+      25,
+      26,
+      28
+    ]
+  },
+  {
+    "paragraph": 106,
+    "n": 1,
+    "chars": 16,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 16
+    },
+    "structure_sequence": [
+      "F"
+    ],
+    "length_sequence": [
+      16
+    ]
+  },
+  {
+    "paragraph": 107,
+    "n": 3,
+    "chars": 106,
+    "dominant_function_by_char_mass": "PE",
+    "function_mass": {
+      "EV": 18,
+      "DI": 25,
+      "PE": 63
+    },
+    "structure_sequence": [
+      "S",
+      "E",
+      "J"
+    ],
+    "length_sequence": [
+      18,
+      25,
+      63
+    ]
+  },
+  {
+    "paragraph": 108,
+    "n": 1,
+    "chars": 23,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 23
+    },
+    "structure_sequence": [
+      "E"
+    ],
+    "length_sequence": [
+      23
+    ]
+  },
+  {
+    "paragraph": 109,
+    "n": 2,
+    "chars": 30,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 30
+    },
+    "structure_sequence": [
+      "S",
+      "J"
+    ],
+    "length_sequence": [
+      5,
+      25
+    ]
+  },
+  {
+    "paragraph": 110,
+    "n": 6,
+    "chars": 284,
+    "dominant_function_by_char_mass": "IN",
+    "function_mass": {
+      "AF": 105,
+      "IN": 179
+    },
+    "structure_sequence": [
+      "E",
+      "E",
+      "M",
+      "M",
+      "S",
+      "E"
+    ],
+    "length_sequence": [
+      28,
+      45,
+      67,
+      77,
+      19,
+      48
+    ]
+  },
+  {
+    "paragraph": 111,
+    "n": 1,
+    "chars": 9,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 9
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      9
+    ]
+  },
+  {
+    "paragraph": 112,
+    "n": 9,
+    "chars": 289,
+    "dominant_function_by_char_mass": "PE",
+    "function_mass": {
+      "EV": 86,
+      "PE": 154,
+      "AF": 8,
+      "IN": 41
+    },
+    "structure_sequence": [
+      "S",
+      "J",
+      "J",
+      "M",
+      "J",
+      "E",
+      "S",
+      "M",
+      "M"
+    ],
+    "length_sequence": [
+      15,
+      43,
+      28,
+      48,
+      20,
+      28,
+      8,
+      41,
+      58
+    ]
+  },
+  {
+    "paragraph": 113,
+    "n": 2,
+    "chars": 14,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 14
+    },
+    "structure_sequence": [
+      "F",
+      "S"
+    ],
+    "length_sequence": [
+      4,
+      10
+    ]
+  },
+  {
+    "paragraph": 114,
+    "n": 2,
+    "chars": 62,
+    "dominant_function_by_char_mass": "PE",
+    "function_mass": {
+      "EV": 23,
+      "PE": 39
+    },
+    "structure_sequence": [
+      "J",
+      "M"
+    ],
+    "length_sequence": [
+      23,
+      39
+    ]
+  },
+  {
+    "paragraph": 115,
+    "n": 1,
+    "chars": 12,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 12
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      12
+    ]
+  },
+  {
+    "paragraph": 116,
+    "n": 7,
+    "chars": 303,
+    "dominant_function_by_char_mass": "IN",
+    "function_mass": {
+      "EV": 34,
+      "IN": 195,
+      "BG": 74
+    },
+    "structure_sequence": [
+      "J",
+      "E",
+      "E",
+      "E",
+      "E",
+      "E",
+      "E"
+    ],
+    "length_sequence": [
+      34,
+      41,
+      31,
+      49,
+      25,
+      98,
+      25
+    ]
+  },
+  {
+    "paragraph": 117,
+    "n": 1,
+    "chars": 23,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 23
+    },
+    "structure_sequence": [
+      "M"
+    ],
+    "length_sequence": [
+      23
+    ]
+  },
+  {
+    "paragraph": 118,
+    "n": 5,
+    "chars": 283,
+    "dominant_function_by_char_mass": "PE",
+    "function_mass": {
+      "IN": 75,
+      "PE": 133,
+      "EV": 75
+    },
+    "structure_sequence": [
+      "J",
+      "E",
+      "E",
+      "E",
+      "M"
+    ],
+    "length_sequence": [
+      33,
+      42,
+      50,
+      75,
+      83
+    ]
+  },
+  {
+    "paragraph": 119,
+    "n": 1,
+    "chars": 13,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 13
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      13
+    ]
+  },
+  {
+    "paragraph": 120,
+    "n": 1,
+    "chars": 55,
+    "dominant_function_by_char_mass": "PE",
+    "function_mass": {
+      "PE": 55
+    },
+    "structure_sequence": [
+      "M"
+    ],
+    "length_sequence": [
+      55
+    ]
+  },
+  {
+    "paragraph": 121,
+    "n": 2,
+    "chars": 22,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 22
+    },
+    "structure_sequence": [
+      "E",
+      "S"
+    ],
+    "length_sequence": [
+      16,
+      6
+    ]
+  },
+  {
+    "paragraph": 122,
+    "n": 1,
+    "chars": 26,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 26
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      26
+    ]
+  },
+  {
+    "paragraph": 123,
+    "n": 2,
+    "chars": 46,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 46
+    },
+    "structure_sequence": [
+      "E",
+      "J"
+    ],
+    "length_sequence": [
+      11,
+      35
+    ]
+  },
+  {
+    "paragraph": 124,
+    "n": 2,
+    "chars": 30,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 30
+    },
+    "structure_sequence": [
+      "S",
+      "J"
+    ],
+    "length_sequence": [
+      12,
+      18
+    ]
+  },
+  {
+    "paragraph": 125,
+    "n": 1,
+    "chars": 15,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 15
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      15
+    ]
+  },
+  {
+    "paragraph": 126,
+    "n": 1,
+    "chars": 13,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 13
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      13
+    ]
+  },
+  {
+    "paragraph": 127,
+    "n": 1,
+    "chars": 10,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 10
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      10
+    ]
+  },
+  {
+    "paragraph": 128,
+    "n": 1,
+    "chars": 44,
+    "dominant_function_by_char_mass": "PE",
+    "function_mass": {
+      "PE": 44
+    },
+    "structure_sequence": [
+      "E"
+    ],
+    "length_sequence": [
+      44
+    ]
+  },
+  {
+    "paragraph": 129,
+    "n": 1,
+    "chars": 9,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 9
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      9
+    ]
+  },
+  {
+    "paragraph": 130,
+    "n": 1,
+    "chars": 40,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 40
+    },
+    "structure_sequence": [
+      "J"
+    ],
+    "length_sequence": [
+      40
+    ]
+  },
+  {
+    "paragraph": 131,
+    "n": 4,
+    "chars": 42,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 42
+    },
+    "structure_sequence": [
+      "S",
+      "S",
+      "S",
+      "F"
+    ],
+    "length_sequence": [
+      15,
+      14,
+      10,
+      3
+    ]
+  },
+  {
+    "paragraph": 132,
+    "n": 1,
+    "chars": 52,
+    "dominant_function_by_char_mass": "VO",
+    "function_mass": {
+      "VO": 52
+    },
+    "structure_sequence": [
+      "M"
+    ],
+    "length_sequence": [
+      52
+    ]
+  },
+  {
+    "paragraph": 133,
+    "n": 2,
+    "chars": 25,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 25
+    },
+    "structure_sequence": [
+      "J",
+      "S"
+    ],
+    "length_sequence": [
+      18,
+      7
+    ]
+  },
+  {
+    "paragraph": 134,
+    "n": 2,
+    "chars": 33,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 33
+    },
+    "structure_sequence": [
+      "E",
+      "S"
+    ],
+    "length_sequence": [
+      27,
+      6
+    ]
+  },
+  {
+    "paragraph": 135,
+    "n": 1,
+    "chars": 28,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 28
+    },
+    "structure_sequence": [
+      "J"
+    ],
+    "length_sequence": [
+      28
+    ]
+  },
+  {
+    "paragraph": 136,
+    "n": 2,
+    "chars": 130,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 130
+    },
+    "structure_sequence": [
+      "M",
+      "J"
+    ],
+    "length_sequence": [
+      71,
+      59
+    ]
+  },
+  {
+    "paragraph": 137,
+    "n": 2,
+    "chars": 74,
+    "dominant_function_by_char_mass": "IN",
+    "function_mass": {
+      "IN": 59,
+      "EV": 15
+    },
+    "structure_sequence": [
+      "E",
+      "S"
+    ],
+    "length_sequence": [
+      59,
+      15
+    ]
+  },
+  {
+    "paragraph": 138,
+    "n": 1,
+    "chars": 13,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 13
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      13
+    ]
+  },
+  {
+    "paragraph": 139,
+    "n": 2,
+    "chars": 37,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 19,
+      "AF": 18
+    },
+    "structure_sequence": [
+      "S",
+      "S"
+    ],
+    "length_sequence": [
+      19,
+      18
+    ]
+  },
+  {
+    "paragraph": 140,
+    "n": 1,
+    "chars": 12,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 12
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      12
+    ]
+  },
+  {
+    "paragraph": 141,
+    "n": 2,
+    "chars": 33,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 33
+    },
+    "structure_sequence": [
+      "S",
+      "S"
+    ],
+    "length_sequence": [
+      15,
+      18
+    ]
+  },
+  {
+    "paragraph": 142,
+    "n": 4,
+    "chars": 146,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 146
+    },
+    "structure_sequence": [
+      "E",
+      "S",
+      "M",
+      "E"
+    ],
+    "length_sequence": [
+      39,
+      9,
+      55,
+      43
+    ]
+  },
+  {
+    "paragraph": 143,
+    "n": 1,
+    "chars": 24,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 24
+    },
+    "structure_sequence": [
+      "E"
+    ],
+    "length_sequence": [
+      24
+    ]
+  },
+  {
+    "paragraph": 144,
+    "n": 3,
+    "chars": 40,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 40
+    },
+    "structure_sequence": [
+      "S",
+      "M",
+      "S"
+    ],
+    "length_sequence": [
+      8,
+      24,
+      8
+    ]
+  },
+  {
+    "paragraph": 145,
+    "n": 2,
+    "chars": 56,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 56
+    },
+    "structure_sequence": [
+      "S",
+      "J"
+    ],
+    "length_sequence": [
+      12,
+      44
+    ]
+  },
+  {
+    "paragraph": 146,
+    "n": 1,
+    "chars": 20,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 20
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      20
+    ]
+  },
+  {
+    "paragraph": 147,
+    "n": 1,
+    "chars": 22,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 22
+    },
+    "structure_sequence": [
+      "E"
+    ],
+    "length_sequence": [
+      22
+    ]
+  },
+  {
+    "paragraph": 148,
+    "n": 1,
+    "chars": 40,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 40
+    },
+    "structure_sequence": [
+      "M"
+    ],
+    "length_sequence": [
+      40
+    ]
+  },
+  {
+    "paragraph": 149,
+    "n": 1,
+    "chars": 54,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 54
+    },
+    "structure_sequence": [
+      "J"
+    ],
+    "length_sequence": [
+      54
+    ]
+  },
+  {
+    "paragraph": 150,
+    "n": 2,
+    "chars": 91,
+    "dominant_function_by_char_mass": "AF",
+    "function_mass": {
+      "AF": 62,
+      "EV": 29
+    },
+    "structure_sequence": [
+      "M",
+      "J"
+    ],
+    "length_sequence": [
+      62,
+      29
+    ]
+  },
+  {
+    "paragraph": 151,
+    "n": 3,
+    "chars": 108,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 108
+    },
+    "structure_sequence": [
+      "J",
+      "J",
+      "M"
+    ],
+    "length_sequence": [
+      40,
+      12,
+      56
+    ]
+  },
+  {
+    "paragraph": 152,
+    "n": 2,
+    "chars": 126,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "PE": 36,
+      "EV": 90
+    },
+    "structure_sequence": [
+      "E",
+      "M"
+    ],
+    "length_sequence": [
+      36,
+      90
+    ]
+  },
+  {
+    "paragraph": 153,
+    "n": 5,
+    "chars": 181,
+    "dominant_function_by_char_mass": "KN",
+    "function_mass": {
+      "BG": 44,
+      "AF": 47,
+      "IN": 24,
+      "KN": 66
+    },
+    "structure_sequence": [
+      "E",
+      "M",
+      "E",
+      "E",
+      "F"
+    ],
+    "length_sequence": [
+      44,
+      47,
+      24,
+      35,
+      31
+    ]
+  },
+  {
+    "paragraph": 154,
+    "n": 6,
+    "chars": 215,
+    "dominant_function_by_char_mass": "BG",
+    "function_mass": {
+      "BG": 113,
+      "PE": 58,
+      "AF": 44
+    },
+    "structure_sequence": [
+      "E",
+      "J",
+      "S",
+      "E",
+      "J",
+      "E"
+    ],
+    "length_sequence": [
+      34,
+      38,
+      21,
+      58,
+      44,
+      20
+    ]
+  },
+  {
+    "paragraph": 155,
+    "n": 1,
+    "chars": 27,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 27
+    },
+    "structure_sequence": [
+      "M"
+    ],
+    "length_sequence": [
+      27
+    ]
+  },
+  {
+    "paragraph": 156,
+    "n": 1,
+    "chars": 14,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 14
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      14
+    ]
+  },
+  {
+    "paragraph": 157,
+    "n": 1,
+    "chars": 30,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 30
+    },
+    "structure_sequence": [
+      "E"
+    ],
+    "length_sequence": [
+      30
+    ]
+  },
+  {
+    "paragraph": 158,
+    "n": 3,
+    "chars": 38,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 38
+    },
+    "structure_sequence": [
+      "S",
+      "E",
+      "S"
+    ],
+    "length_sequence": [
+      6,
+      20,
+      12
+    ]
+  },
+  {
+    "paragraph": 159,
+    "n": 1,
+    "chars": 7,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 7
+    },
+    "structure_sequence": [
+      "F"
+    ],
+    "length_sequence": [
+      7
+    ]
+  },
+  {
+    "paragraph": 160,
+    "n": 2,
+    "chars": 64,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 64
+    },
+    "structure_sequence": [
+      "F",
+      "M"
+    ],
+    "length_sequence": [
+      37,
+      27
+    ]
+  },
+  {
+    "paragraph": 161,
+    "n": 1,
+    "chars": 16,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 16
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      16
+    ]
+  },
+  {
+    "paragraph": 162,
+    "n": 1,
+    "chars": 26,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 26
+    },
+    "structure_sequence": [
+      "J"
+    ],
+    "length_sequence": [
+      26
+    ]
+  },
+  {
+    "paragraph": 163,
+    "n": 2,
+    "chars": 15,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 15
+    },
+    "structure_sequence": [
+      "F",
+      "S"
+    ],
+    "length_sequence": [
+      3,
+      12
+    ]
+  },
+  {
+    "paragraph": 164,
+    "n": 4,
+    "chars": 168,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 120,
+      "PE": 48
+    },
+    "structure_sequence": [
+      "M",
+      "M",
+      "M",
+      "E"
+    ],
+    "length_sequence": [
+      34,
+      48,
+      41,
+      45
+    ]
+  },
+  {
+    "paragraph": 165,
+    "n": 1,
+    "chars": 8,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 8
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      8
+    ]
+  },
+  {
+    "paragraph": 166,
+    "n": 1,
+    "chars": 29,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 29
+    },
+    "structure_sequence": [
+      "E"
+    ],
+    "length_sequence": [
+      29
+    ]
+  },
+  {
+    "paragraph": 167,
+    "n": 1,
+    "chars": 15,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 15
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      15
+    ]
+  },
+  {
+    "paragraph": 168,
+    "n": 2,
+    "chars": 28,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 28
+    },
+    "structure_sequence": [
+      "S",
+      "E"
+    ],
+    "length_sequence": [
+      11,
+      17
+    ]
+  },
+  {
+    "paragraph": 169,
+    "n": 4,
+    "chars": 112,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "PE": 51,
+      "EV": 61
+    },
+    "structure_sequence": [
+      "S",
+      "S",
+      "M",
+      "M"
+    ],
+    "length_sequence": [
+      13,
+      18,
+      38,
+      43
+    ]
+  },
+  {
+    "paragraph": 170,
+    "n": 1,
+    "chars": 16,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 16
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      16
+    ]
+  },
+  {
+    "paragraph": 171,
+    "n": 1,
+    "chars": 31,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 31
+    },
+    "structure_sequence": [
+      "J"
+    ],
+    "length_sequence": [
+      31
+    ]
+  },
+  {
+    "paragraph": 172,
+    "n": 2,
+    "chars": 36,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 36
+    },
+    "structure_sequence": [
+      "S",
+      "J"
+    ],
+    "length_sequence": [
+      9,
+      27
+    ]
+  },
+  {
+    "paragraph": 173,
+    "n": 4,
+    "chars": 182,
+    "dominant_function_by_char_mass": "BG",
+    "function_mass": {
+      "PE": 42,
+      "BG": 140
+    },
+    "structure_sequence": [
+      "E",
+      "M",
+      "S",
+      "M"
+    ],
+    "length_sequence": [
+      42,
+      56,
+      33,
+      51
+    ]
+  },
+  {
+    "paragraph": 174,
+    "n": 1,
+    "chars": 13,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 13
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      13
+    ]
+  },
+  {
+    "paragraph": 175,
+    "n": 2,
+    "chars": 37,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 37
+    },
+    "structure_sequence": [
+      "S",
+      "E"
+    ],
+    "length_sequence": [
+      15,
+      22
+    ]
+  },
+  {
+    "paragraph": 176,
+    "n": 1,
+    "chars": 30,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 30
+    },
+    "structure_sequence": [
+      "E"
+    ],
+    "length_sequence": [
+      30
+    ]
+  },
+  {
+    "paragraph": 177,
+    "n": 1,
+    "chars": 27,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 27
+    },
+    "structure_sequence": [
+      "J"
+    ],
+    "length_sequence": [
+      27
+    ]
+  },
+  {
+    "paragraph": 178,
+    "n": 1,
+    "chars": 4,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 4
+    },
+    "structure_sequence": [
+      "F"
+    ],
+    "length_sequence": [
+      4
+    ]
+  },
+  {
+    "paragraph": 179,
+    "n": 1,
+    "chars": 56,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 56
+    },
+    "structure_sequence": [
+      "M"
+    ],
+    "length_sequence": [
+      56
+    ]
+  },
+  {
+    "paragraph": 180,
+    "n": 1,
+    "chars": 4,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 4
+    },
+    "structure_sequence": [
+      "F"
+    ],
+    "length_sequence": [
+      4
+    ]
+  },
+  {
+    "paragraph": 181,
+    "n": 1,
+    "chars": 19,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 19
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      19
+    ]
+  },
+  {
+    "paragraph": 182,
+    "n": 1,
+    "chars": 4,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 4
+    },
+    "structure_sequence": [
+      "F"
+    ],
+    "length_sequence": [
+      4
+    ]
+  },
+  {
+    "paragraph": 183,
+    "n": 1,
+    "chars": 11,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 11
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      11
+    ]
+  },
+  {
+    "paragraph": 184,
+    "n": 1,
+    "chars": 4,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 4
+    },
+    "structure_sequence": [
+      "F"
+    ],
+    "length_sequence": [
+      4
+    ]
+  },
+  {
+    "paragraph": 185,
+    "n": 1,
+    "chars": 36,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 36
+    },
+    "structure_sequence": [
+      "M"
+    ],
+    "length_sequence": [
+      36
+    ]
+  },
+  {
+    "paragraph": 186,
+    "n": 1,
+    "chars": 15,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 15
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      15
+    ]
+  },
+  {
+    "paragraph": 187,
+    "n": 1,
+    "chars": 4,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 4
+    },
+    "structure_sequence": [
+      "F"
+    ],
+    "length_sequence": [
+      4
+    ]
+  },
+  {
+    "paragraph": 188,
+    "n": 4,
+    "chars": 114,
+    "dominant_function_by_char_mass": "PE",
+    "function_mass": {
+      "EV": 32,
+      "IN": 35,
+      "PE": 47
+    },
+    "structure_sequence": [
+      "J",
+      "E",
+      "S",
+      "S"
+    ],
+    "length_sequence": [
+      32,
+      35,
+      18,
+      29
+    ]
+  },
+  {
+    "paragraph": 189,
+    "n": 1,
+    "chars": 17,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 17
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      17
+    ]
+  },
+  {
+    "paragraph": 190,
+    "n": 4,
+    "chars": 50,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 50
+    },
+    "structure_sequence": [
+      "S",
+      "S",
+      "E",
+      "S"
+    ],
+    "length_sequence": [
+      11,
+      7,
+      23,
+      9
+    ]
+  },
+  {
+    "paragraph": 191,
+    "n": 2,
+    "chars": 14,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 14
+    },
+    "structure_sequence": [
+      "S",
+      "S"
+    ],
+    "length_sequence": [
+      7,
+      7
+    ]
+  },
+  {
+    "paragraph": 192,
+    "n": 4,
+    "chars": 39,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 39
+    },
+    "structure_sequence": [
+      "S",
+      "S",
+      "S",
+      "S"
+    ],
+    "length_sequence": [
+      4,
+      6,
+      9,
+      20
+    ]
+  },
+  {
+    "paragraph": 193,
+    "n": 4,
+    "chars": 121,
+    "dominant_function_by_char_mass": "IN",
+    "function_mass": {
+      "VO": 29,
+      "IN": 77,
+      "EV": 15
+    },
+    "structure_sequence": [
+      "E",
+      "E",
+      "E",
+      "J"
+    ],
+    "length_sequence": [
+      29,
+      51,
+      26,
+      15
+    ]
+  },
+  {
+    "paragraph": 194,
+    "n": 1,
+    "chars": 10,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 10
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      10
+    ]
+  },
+  {
+    "paragraph": 195,
+    "n": 9,
+    "chars": 391,
+    "dominant_function_by_char_mass": "BG",
+    "function_mass": {
+      "EV": 30,
+      "PE": 45,
+      "BG": 282,
+      "FR": 14,
+      "AF": 20
+    },
+    "structure_sequence": [
+      "J",
+      "J",
+      "E",
+      "S",
+      "E",
+      "E",
+      "J",
+      "E",
+      "S"
+    ],
+    "length_sequence": [
+      30,
+      45,
+      45,
+      14,
+      39,
+      46,
+      33,
+      119,
+      20
+    ]
+  },
+  {
+    "paragraph": 196,
+    "n": 2,
+    "chars": 52,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 52
+    },
+    "structure_sequence": [
+      "S",
+      "M"
+    ],
+    "length_sequence": [
+      7,
+      45
+    ]
+  },
+  {
+    "paragraph": 197,
+    "n": 2,
+    "chars": 61,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 61
+    },
+    "structure_sequence": [
+      "M",
+      "M"
+    ],
+    "length_sequence": [
+      26,
+      35
+    ]
+  },
+  {
+    "paragraph": 198,
+    "n": 6,
+    "chars": 173,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 121,
+      "PE": 52
+    },
+    "structure_sequence": [
+      "S",
+      "J",
+      "S",
+      "J",
+      "E",
+      "E"
+    ],
+    "length_sequence": [
+      23,
+      29,
+      52,
+      20,
+      25,
+      24
+    ]
+  },
+  {
+    "paragraph": 199,
+    "n": 1,
+    "chars": 9,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 9
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      9
+    ]
+  },
+  {
+    "paragraph": 200,
+    "n": 3,
+    "chars": 98,
+    "dominant_function_by_char_mass": "IN",
+    "function_mass": {
+      "IN": 98
+    },
+    "structure_sequence": [
+      "E",
+      "E",
+      "M"
+    ],
+    "length_sequence": [
+      25,
+      12,
+      61
+    ]
+  },
+  {
+    "paragraph": 201,
+    "n": 1,
+    "chars": 24,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 24
+    },
+    "structure_sequence": [
+      "M"
+    ],
+    "length_sequence": [
+      24
+    ]
+  },
+  {
+    "paragraph": 202,
+    "n": 1,
+    "chars": 5,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 5
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      5
+    ]
+  },
+  {
+    "paragraph": 203,
+    "n": 1,
+    "chars": 30,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 30
+    },
+    "structure_sequence": [
+      "J"
+    ],
+    "length_sequence": [
+      30
+    ]
+  },
+  {
+    "paragraph": 204,
+    "n": 2,
+    "chars": 44,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 44
+    },
+    "structure_sequence": [
+      "E",
+      "M"
+    ],
+    "length_sequence": [
+      18,
+      26
+    ]
+  },
+  {
+    "paragraph": 205,
+    "n": 1,
+    "chars": 15,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 15
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      15
+    ]
+  },
+  {
+    "paragraph": 206,
+    "n": 2,
+    "chars": 16,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 16
+    },
+    "structure_sequence": [
+      "F",
+      "S"
+    ],
+    "length_sequence": [
+      4,
+      12
+    ]
+  },
+  {
+    "paragraph": 207,
+    "n": 1,
+    "chars": 37,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 37
+    },
+    "structure_sequence": [
+      "M"
+    ],
+    "length_sequence": [
+      37
+    ]
+  },
+  {
+    "paragraph": 208,
+    "n": 1,
+    "chars": 20,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 20
+    },
+    "structure_sequence": [
+      "E"
+    ],
+    "length_sequence": [
+      20
+    ]
+  },
+  {
+    "paragraph": 209,
+    "n": 1,
+    "chars": 18,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 18
+    },
+    "structure_sequence": [
+      "E"
+    ],
+    "length_sequence": [
+      18
+    ]
+  },
+  {
+    "paragraph": 210,
+    "n": 3,
+    "chars": 52,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 52
+    },
+    "structure_sequence": [
+      "S",
+      "M",
+      "M"
+    ],
+    "length_sequence": [
+      7,
+      23,
+      22
+    ]
+  },
+  {
+    "paragraph": 211,
+    "n": 3,
+    "chars": 120,
+    "dominant_function_by_char_mass": "BG",
+    "function_mass": {
+      "BG": 120
+    },
+    "structure_sequence": [
+      "J",
+      "M",
+      "E"
+    ],
+    "length_sequence": [
+      43,
+      47,
+      30
+    ]
+  },
+  {
+    "paragraph": 212,
+    "n": 3,
+    "chars": 49,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 49
+    },
+    "structure_sequence": [
+      "J",
+      "S",
+      "S"
+    ],
+    "length_sequence": [
+      17,
+      17,
+      15
+    ]
+  },
+  {
+    "paragraph": 213,
+    "n": 2,
+    "chars": 118,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 118
+    },
+    "structure_sequence": [
+      "E",
+      "M"
+    ],
+    "length_sequence": [
+      14,
+      104
+    ]
+  },
+  {
+    "paragraph": 214,
+    "n": 3,
+    "chars": 127,
+    "dominant_function_by_char_mass": "HY",
+    "function_mass": {
+      "BG": 60,
+      "HY": 67
+    },
+    "structure_sequence": [
+      "E",
+      "J",
+      "E"
+    ],
+    "length_sequence": [
+      30,
+      30,
+      67
+    ]
+  },
+  {
+    "paragraph": 215,
+    "n": 2,
+    "chars": 43,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 43
+    },
+    "structure_sequence": [
+      "E",
+      "E"
+    ],
+    "length_sequence": [
+      18,
+      25
+    ]
+  },
+  {
+    "paragraph": 216,
+    "n": 2,
+    "chars": 18,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 18
+    },
+    "structure_sequence": [
+      "F",
+      "F"
+    ],
+    "length_sequence": [
+      4,
+      14
+    ]
+  },
+  {
+    "paragraph": 217,
+    "n": 2,
+    "chars": 21,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 21
+    },
+    "structure_sequence": [
+      "E",
+      "S"
+    ],
+    "length_sequence": [
+      10,
+      11
+    ]
+  },
+  {
+    "paragraph": 218,
+    "n": 3,
+    "chars": 77,
+    "dominant_function_by_char_mass": "VO",
+    "function_mass": {
+      "IN": 19,
+      "VO": 32,
+      "AF": 26
+    },
+    "structure_sequence": [
+      "S",
+      "E",
+      "S"
+    ],
+    "length_sequence": [
+      19,
+      32,
+      26
+    ]
+  },
+  {
+    "paragraph": 219,
+    "n": 3,
+    "chars": 31,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 31
+    },
+    "structure_sequence": [
+      "S",
+      "S",
+      "S"
+    ],
+    "length_sequence": [
+      9,
+      6,
+      16
+    ]
+  },
+  {
+    "paragraph": 220,
+    "n": 1,
+    "chars": 25,
+    "dominant_function_by_char_mass": "PE",
+    "function_mass": {
+      "PE": 25
+    },
+    "structure_sequence": [
+      "E"
+    ],
+    "length_sequence": [
+      25
+    ]
+  },
+  {
+    "paragraph": 221,
+    "n": 2,
+    "chars": 35,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 35
+    },
+    "structure_sequence": [
+      "S",
+      "J"
+    ],
+    "length_sequence": [
+      11,
+      24
+    ]
+  },
+  {
+    "paragraph": 222,
+    "n": 2,
+    "chars": 37,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 37
+    },
+    "structure_sequence": [
+      "S",
+      "E"
+    ],
+    "length_sequence": [
+      16,
+      21
+    ]
+  },
+  {
+    "paragraph": 223,
+    "n": 3,
+    "chars": 60,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 60
+    },
+    "structure_sequence": [
+      "E",
+      "E",
+      "J"
+    ],
+    "length_sequence": [
+      18,
+      20,
+      22
+    ]
+  },
+  {
+    "paragraph": 224,
+    "n": 1,
+    "chars": 8,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 8
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      8
+    ]
+  },
+  {
+    "paragraph": 225,
+    "n": 3,
+    "chars": 45,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 45
+    },
+    "structure_sequence": [
+      "S",
+      "M",
+      "S"
+    ],
+    "length_sequence": [
+      4,
+      34,
+      7
+    ]
+  },
+  {
+    "paragraph": 226,
+    "n": 2,
+    "chars": 67,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "PE": 27,
+      "EV": 40
+    },
+    "structure_sequence": [
+      "E",
+      "M"
+    ],
+    "length_sequence": [
+      27,
+      40
+    ]
+  },
+  {
+    "paragraph": 227,
+    "n": 2,
+    "chars": 73,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 73
+    },
+    "structure_sequence": [
+      "E",
+      "M"
+    ],
+    "length_sequence": [
+      32,
+      41
+    ]
+  },
+  {
+    "paragraph": 228,
+    "n": 3,
+    "chars": 111,
+    "dominant_function_by_char_mass": "BG",
+    "function_mass": {
+      "EV": 29,
+      "BG": 47,
+      "IN": 35
+    },
+    "structure_sequence": [
+      "J",
+      "J",
+      "E"
+    ],
+    "length_sequence": [
+      29,
+      47,
+      35
+    ]
+  },
+  {
+    "paragraph": 229,
+    "n": 2,
+    "chars": 62,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 62
+    },
+    "structure_sequence": [
+      "M",
+      "S"
+    ],
+    "length_sequence": [
+      46,
+      16
+    ]
+  },
+  {
+    "paragraph": 230,
+    "n": 1,
+    "chars": 24,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 24
+    },
+    "structure_sequence": [
+      "J"
+    ],
+    "length_sequence": [
+      24
+    ]
+  },
+  {
+    "paragraph": 231,
+    "n": 3,
+    "chars": 35,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 35
+    },
+    "structure_sequence": [
+      "S",
+      "S",
+      "J"
+    ],
+    "length_sequence": [
+      8,
+      10,
+      17
+    ]
+  },
+  {
+    "paragraph": 232,
+    "n": 4,
+    "chars": 149,
+    "dominant_function_by_char_mass": "IN",
+    "function_mass": {
+      "IN": 99,
+      "VO": 15,
+      "HY": 35
+    },
+    "structure_sequence": [
+      "M",
+      "S",
+      "F",
+      "S"
+    ],
+    "length_sequence": [
+      76,
+      15,
+      35,
+      23
+    ]
+  },
+  {
+    "paragraph": 233,
+    "n": 1,
+    "chars": 16,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 16
+    },
+    "structure_sequence": [
+      "J"
+    ],
+    "length_sequence": [
+      16
+    ]
+  },
+  {
+    "paragraph": 234,
+    "n": 1,
+    "chars": 14,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 14
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      14
+    ]
+  },
+  {
+    "paragraph": 235,
+    "n": 1,
+    "chars": 24,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 24
+    },
+    "structure_sequence": [
+      "J"
+    ],
+    "length_sequence": [
+      24
+    ]
+  },
+  {
+    "paragraph": 236,
+    "n": 2,
+    "chars": 33,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 33
+    },
+    "structure_sequence": [
+      "F",
+      "E"
+    ],
+    "length_sequence": [
+      5,
+      28
+    ]
+  },
+  {
+    "paragraph": 237,
+    "n": 1,
+    "chars": 20,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 20
+    },
+    "structure_sequence": [
+      "E"
+    ],
+    "length_sequence": [
+      20
+    ]
+  },
+  {
+    "paragraph": 238,
+    "n": 1,
+    "chars": 12,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 12
+    },
+    "structure_sequence": [
+      "J"
+    ],
+    "length_sequence": [
+      12
+    ]
+  },
+  {
+    "paragraph": 239,
+    "n": 2,
+    "chars": 37,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 37
+    },
+    "structure_sequence": [
+      "E",
+      "S"
+    ],
+    "length_sequence": [
+      17,
+      20
+    ]
+  },
+  {
+    "paragraph": 240,
+    "n": 1,
+    "chars": 37,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 37
+    },
+    "structure_sequence": [
+      "E"
+    ],
+    "length_sequence": [
+      37
+    ]
+  },
+  {
+    "paragraph": 241,
+    "n": 1,
+    "chars": 22,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 22
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      22
+    ]
+  },
+  {
+    "paragraph": 242,
+    "n": 3,
+    "chars": 44,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 44
+    },
+    "structure_sequence": [
+      "F",
+      "E",
+      "E"
+    ],
+    "length_sequence": [
+      3,
+      14,
+      27
+    ]
+  },
+  {
+    "paragraph": 243,
+    "n": 1,
+    "chars": 10,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 10
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      10
+    ]
+  },
+  {
+    "paragraph": 244,
+    "n": 1,
+    "chars": 5,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 5
+    },
+    "structure_sequence": [
+      "F"
+    ],
+    "length_sequence": [
+      5
+    ]
+  },
+  {
+    "paragraph": 245,
+    "n": 1,
+    "chars": 27,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 27
+    },
+    "structure_sequence": [
+      "J"
+    ],
+    "length_sequence": [
+      27
+    ]
+  },
+  {
+    "paragraph": 246,
+    "n": 4,
+    "chars": 135,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 135
+    },
+    "structure_sequence": [
+      "S",
+      "E",
+      "M",
+      "M"
+    ],
+    "length_sequence": [
+      17,
+      27,
+      44,
+      47
+    ]
+  },
+  {
+    "paragraph": 247,
+    "n": 1,
+    "chars": 20,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 20
+    },
+    "structure_sequence": [
+      "J"
+    ],
+    "length_sequence": [
+      20
+    ]
+  },
+  {
+    "paragraph": 248,
+    "n": 1,
+    "chars": 19,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 19
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      19
+    ]
+  },
+  {
+    "paragraph": 249,
+    "n": 3,
+    "chars": 122,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 122
+    },
+    "structure_sequence": [
+      "F",
+      "M",
+      "J"
+    ],
+    "length_sequence": [
+      4,
+      88,
+      30
+    ]
+  },
+  {
+    "paragraph": 250,
+    "n": 1,
+    "chars": 12,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 12
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      12
+    ]
+  },
+  {
+    "paragraph": 251,
+    "n": 1,
+    "chars": 36,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 36
+    },
+    "structure_sequence": [
+      "E"
+    ],
+    "length_sequence": [
+      36
+    ]
+  },
+  {
+    "paragraph": 252,
+    "n": 1,
+    "chars": 16,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 16
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      16
+    ]
+  },
+  {
+    "paragraph": 253,
+    "n": 3,
+    "chars": 36,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 36
+    },
+    "structure_sequence": [
+      "S",
+      "S",
+      "S"
+    ],
+    "length_sequence": [
+      4,
+      8,
+      24
+    ]
+  },
+  {
+    "paragraph": 254,
+    "n": 5,
+    "chars": 173,
+    "dominant_function_by_char_mass": "BG",
+    "function_mass": {
+      "BG": 82,
+      "EV": 40,
+      "AF": 51
+    },
+    "structure_sequence": [
+      "E",
+      "E",
+      "S",
+      "M",
+      "E"
+    ],
+    "length_sequence": [
+      33,
+      40,
+      15,
+      34,
+      51
+    ]
+  },
+  {
+    "paragraph": 255,
+    "n": 4,
+    "chars": 237,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 207,
+      "VO": 30
+    },
+    "structure_sequence": [
+      "M",
+      "E",
+      "E",
+      "J"
+    ],
+    "length_sequence": [
+      59,
+      126,
+      30,
+      22
+    ]
+  },
+  {
+    "paragraph": 256,
+    "n": 2,
+    "chars": 17,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 17
+    },
+    "structure_sequence": [
+      "F",
+      "S"
+    ],
+    "length_sequence": [
+      4,
+      13
+    ]
+  },
+  {
+    "paragraph": 257,
+    "n": 1,
+    "chars": 15,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 15
+    },
+    "structure_sequence": [
+      "J"
+    ],
+    "length_sequence": [
+      15
+    ]
+  },
+  {
+    "paragraph": 258,
+    "n": 2,
+    "chars": 42,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 42
+    },
+    "structure_sequence": [
+      "F",
+      "E"
+    ],
+    "length_sequence": [
+      13,
+      29
+    ]
+  },
+  {
+    "paragraph": 259,
+    "n": 1,
+    "chars": 10,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 10
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      10
+    ]
+  },
+  {
+    "paragraph": 260,
+    "n": 1,
+    "chars": 7,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 7
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      7
+    ]
+  },
+  {
+    "paragraph": 261,
+    "n": 1,
+    "chars": 4,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 4
+    },
+    "structure_sequence": [
+      "F"
+    ],
+    "length_sequence": [
+      4
+    ]
+  },
+  {
+    "paragraph": 262,
+    "n": 1,
+    "chars": 12,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 12
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      12
+    ]
+  },
+  {
+    "paragraph": 263,
+    "n": 1,
+    "chars": 11,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 11
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      11
+    ]
+  },
+  {
+    "paragraph": 264,
+    "n": 1,
+    "chars": 11,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 11
+    },
+    "structure_sequence": [
+      "F"
+    ],
+    "length_sequence": [
+      11
+    ]
+  },
+  {
+    "paragraph": 265,
+    "n": 6,
+    "chars": 156,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 96,
+      "VO": 60
+    },
+    "structure_sequence": [
+      "J",
+      "S",
+      "M",
+      "J",
+      "E",
+      "M"
+    ],
+    "length_sequence": [
+      16,
+      16,
+      44,
+      29,
+      27,
+      24
+    ]
+  },
+  {
+    "paragraph": 266,
+    "n": 1,
+    "chars": 11,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 11
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      11
+    ]
+  },
+  {
+    "paragraph": 267,
+    "n": 1,
+    "chars": 24,
+    "dominant_function_by_char_mass": "IN",
+    "function_mass": {
+      "IN": 24
+    },
+    "structure_sequence": [
+      "E"
+    ],
+    "length_sequence": [
+      24
+    ]
+  },
+  {
+    "paragraph": 268,
+    "n": 2,
+    "chars": 32,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 32
+    },
+    "structure_sequence": [
+      "E",
+      "S"
+    ],
+    "length_sequence": [
+      24,
+      8
+    ]
+  },
+  {
+    "paragraph": 269,
+    "n": 1,
+    "chars": 19,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 19
+    },
+    "structure_sequence": [
+      "E"
+    ],
+    "length_sequence": [
+      19
+    ]
+  },
+  {
+    "paragraph": 270,
+    "n": 3,
+    "chars": 31,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 31
+    },
+    "structure_sequence": [
+      "S",
+      "E",
+      "S"
+    ],
+    "length_sequence": [
+      4,
+      17,
+      10
+    ]
+  },
+  {
+    "paragraph": 271,
+    "n": 1,
+    "chars": 15,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 15
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      15
+    ]
+  },
+  {
+    "paragraph": 272,
+    "n": 1,
+    "chars": 9,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 9
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      9
+    ]
+  },
+  {
+    "paragraph": 273,
+    "n": 2,
+    "chars": 57,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 57
+    },
+    "structure_sequence": [
+      "E",
+      "M"
+    ],
+    "length_sequence": [
+      19,
+      38
+    ]
+  },
+  {
+    "paragraph": 274,
+    "n": 1,
+    "chars": 11,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 11
+    },
+    "structure_sequence": [
+      "E"
+    ],
+    "length_sequence": [
+      11
+    ]
+  },
+  {
+    "paragraph": 275,
+    "n": 1,
+    "chars": 11,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 11
+    },
+    "structure_sequence": [
+      "J"
+    ],
+    "length_sequence": [
+      11
+    ]
+  },
+  {
+    "paragraph": 276,
+    "n": 1,
+    "chars": 7,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 7
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      7
+    ]
+  },
+  {
+    "paragraph": 277,
+    "n": 1,
+    "chars": 35,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 35
+    },
+    "structure_sequence": [
+      "M"
+    ],
+    "length_sequence": [
+      35
+    ]
+  },
+  {
+    "paragraph": 278,
+    "n": 2,
+    "chars": 20,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 20
+    },
+    "structure_sequence": [
+      "S",
+      "S"
+    ],
+    "length_sequence": [
+      7,
+      13
+    ]
+  },
+  {
+    "paragraph": 279,
+    "n": 1,
+    "chars": 15,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 15
+    },
+    "structure_sequence": [
+      "E"
+    ],
+    "length_sequence": [
+      15
+    ]
+  },
+  {
+    "paragraph": 280,
+    "n": 2,
+    "chars": 30,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 30
+    },
+    "structure_sequence": [
+      "S",
+      "S"
+    ],
+    "length_sequence": [
+      4,
+      26
+    ]
+  },
+  {
+    "paragraph": 281,
+    "n": 1,
+    "chars": 17,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 17
+    },
+    "structure_sequence": [
+      "F"
+    ],
+    "length_sequence": [
+      17
+    ]
+  },
+  {
+    "paragraph": 282,
+    "n": 2,
+    "chars": 20,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 20
+    },
+    "structure_sequence": [
+      "S",
+      "S"
+    ],
+    "length_sequence": [
+      14,
+      6
+    ]
+  },
+  {
+    "paragraph": 283,
+    "n": 2,
+    "chars": 41,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 41
+    },
+    "structure_sequence": [
+      "S",
+      "M"
+    ],
+    "length_sequence": [
+      8,
+      33
+    ]
+  },
+  {
+    "paragraph": 284,
+    "n": 1,
+    "chars": 48,
+    "dominant_function_by_char_mass": "AF",
+    "function_mass": {
+      "AF": 48
+    },
+    "structure_sequence": [
+      "E"
+    ],
+    "length_sequence": [
+      48
+    ]
+  },
+  {
+    "paragraph": 285,
+    "n": 1,
+    "chars": 10,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 10
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      10
+    ]
+  },
+  {
+    "paragraph": 286,
+    "n": 1,
+    "chars": 9,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 9
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      9
+    ]
+  },
+  {
+    "paragraph": 287,
+    "n": 1,
+    "chars": 13,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 13
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      13
+    ]
+  },
+  {
+    "paragraph": 288,
+    "n": 2,
+    "chars": 51,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 51
+    },
+    "structure_sequence": [
+      "M",
+      "S"
+    ],
+    "length_sequence": [
+      36,
+      15
+    ]
+  },
+  {
+    "paragraph": 289,
+    "n": 4,
+    "chars": 101,
+    "dominant_function_by_char_mass": "IN",
+    "function_mass": {
+      "IN": 74,
+      "EV": 27
+    },
+    "structure_sequence": [
+      "S",
+      "E",
+      "E",
+      "E"
+    ],
+    "length_sequence": [
+      20,
+      35,
+      19,
+      27
+    ]
+  },
+  {
+    "paragraph": 290,
+    "n": 2,
+    "chars": 51,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 51
+    },
+    "structure_sequence": [
+      "M",
+      "S"
+    ],
+    "length_sequence": [
+      38,
+      13
+    ]
+  },
+  {
+    "paragraph": 291,
+    "n": 4,
+    "chars": 119,
+    "dominant_function_by_char_mass": "AF",
+    "function_mass": {
+      "EV": 38,
+      "AF": 43,
+      "IN": 38
+    },
+    "structure_sequence": [
+      "E",
+      "S",
+      "M",
+      "E"
+    ],
+    "length_sequence": [
+      28,
+      10,
+      43,
+      38
+    ]
+  },
+  {
+    "paragraph": 292,
+    "n": 2,
+    "chars": 23,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 23
+    },
+    "structure_sequence": [
+      "S",
+      "F"
+    ],
+    "length_sequence": [
+      11,
+      12
+    ]
+  },
+  {
+    "paragraph": 293,
+    "n": 1,
+    "chars": 17,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 17
+    },
+    "structure_sequence": [
+      "E"
+    ],
+    "length_sequence": [
+      17
+    ]
+  },
+  {
+    "paragraph": 294,
+    "n": 1,
+    "chars": 29,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 29
+    },
+    "structure_sequence": [
+      "E"
+    ],
+    "length_sequence": [
+      29
+    ]
+  },
+  {
+    "paragraph": 295,
+    "n": 1,
+    "chars": 8,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 8
+    },
+    "structure_sequence": [
+      "F"
+    ],
+    "length_sequence": [
+      8
+    ]
+  },
+  {
+    "paragraph": 296,
+    "n": 9,
+    "chars": 308,
+    "dominant_function_by_char_mass": "PE",
+    "function_mass": {
+      "EV": 76,
+      "PE": 88,
+      "IN": 73,
+      "VO": 71
+    },
+    "structure_sequence": [
+      "S",
+      "E",
+      "M",
+      "E",
+      "E",
+      "J",
+      "E",
+      "E",
+      "E"
+    ],
+    "length_sequence": [
+      15,
+      17,
+      57,
+      71,
+      38,
+      30,
+      16,
+      33,
+      31
+    ]
+  },
+  {
+    "paragraph": 297,
+    "n": 1,
+    "chars": 24,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 24
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      24
+    ]
+  },
+  {
+    "paragraph": 298,
+    "n": 2,
+    "chars": 20,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 20
+    },
+    "structure_sequence": [
+      "S",
+      "J"
+    ],
+    "length_sequence": [
+      12,
+      8
+    ]
+  },
+  {
+    "paragraph": 299,
+    "n": 1,
+    "chars": 5,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 5
+    },
+    "structure_sequence": [
+      "F"
+    ],
+    "length_sequence": [
+      5
+    ]
+  },
+  {
+    "paragraph": 300,
+    "n": 1,
+    "chars": 16,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 16
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      16
+    ]
+  },
+  {
+    "paragraph": 301,
+    "n": 1,
+    "chars": 31,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 31
+    },
+    "structure_sequence": [
+      "M"
+    ],
+    "length_sequence": [
+      31
+    ]
+  },
+  {
+    "paragraph": 302,
+    "n": 6,
+    "chars": 208,
+    "dominant_function_by_char_mass": "BG",
+    "function_mass": {
+      "BG": 124,
+      "IN": 21,
+      "EV": 63
+    },
+    "structure_sequence": [
+      "S",
+      "E",
+      "E",
+      "E",
+      "E",
+      "E"
+    ],
+    "length_sequence": [
+      9,
+      52,
+      21,
+      63,
+      31,
+      32
+    ]
+  },
+  {
+    "paragraph": 303,
+    "n": 1,
+    "chars": 15,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 15
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      15
+    ]
+  },
+  {
+    "paragraph": 304,
+    "n": 1,
+    "chars": 29,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 29
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      29
+    ]
+  },
+  {
+    "paragraph": 305,
+    "n": 2,
+    "chars": 78,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 78
+    },
+    "structure_sequence": [
+      "J",
+      "M"
+    ],
+    "length_sequence": [
+      29,
+      49
+    ]
+  },
+  {
+    "paragraph": 306,
+    "n": 2,
+    "chars": 21,
+    "dominant_function_by_char_mass": "AF",
+    "function_mass": {
+      "AF": 21
+    },
+    "structure_sequence": [
+      "F",
+      "F"
+    ],
+    "length_sequence": [
+      6,
+      15
+    ]
+  },
+  {
+    "paragraph": 307,
+    "n": 2,
+    "chars": 20,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 20
+    },
+    "structure_sequence": [
+      "F",
+      "S"
+    ],
+    "length_sequence": [
+      12,
+      8
+    ]
+  },
+  {
+    "paragraph": 308,
+    "n": 1,
+    "chars": 20,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 20
+    },
+    "structure_sequence": [
+      "J"
+    ],
+    "length_sequence": [
+      20
+    ]
+  },
+  {
+    "paragraph": 309,
+    "n": 11,
+    "chars": 486,
+    "dominant_function_by_char_mass": "HY",
+    "function_mass": {
+      "EV": 28,
+      "AF": 83,
+      "VO": 45,
+      "FR": 16,
+      "HY": 157,
+      "IN": 157
+    },
+    "structure_sequence": [
+      "J",
+      "E",
+      "J",
+      "M",
+      "S",
+      "M",
+      "M",
+      "E",
+      "M",
+      "J",
+      "M"
+    ],
+    "length_sequence": [
+      28,
+      43,
+      40,
+      45,
+      16,
+      55,
+      94,
+      19,
+      56,
+      46,
+      44
+    ]
+  },
+  {
+    "paragraph": 310,
+    "n": 8,
+    "chars": 335,
+    "dominant_function_by_char_mass": "PE",
+    "function_mass": {
+      "FR": 33,
+      "EV": 91,
+      "BG": 38,
+      "PE": 173
+    },
+    "structure_sequence": [
+      "E",
+      "M",
+      "E",
+      "S",
+      "E",
+      "J",
+      "S",
+      "J"
+    ],
+    "length_sequence": [
+      33,
+      55,
+      38,
+      22,
+      88,
+      24,
+      39,
+      36
+    ]
+  },
+  {
+    "paragraph": 311,
+    "n": 1,
+    "chars": 22,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 22
+    },
+    "structure_sequence": [
+      "F"
+    ],
+    "length_sequence": [
+      22
+    ]
+  },
+  {
+    "paragraph": 312,
+    "n": 1,
+    "chars": 19,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 19
+    },
+    "structure_sequence": [
+      "E"
+    ],
+    "length_sequence": [
+      19
+    ]
+  },
+  {
+    "paragraph": 313,
+    "n": 1,
+    "chars": 6,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 6
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      6
+    ]
+  },
+  {
+    "paragraph": 314,
+    "n": 1,
+    "chars": 11,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 11
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      11
+    ]
+  },
+  {
+    "paragraph": 315,
+    "n": 1,
+    "chars": 9,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 9
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      9
+    ]
+  },
+  {
+    "paragraph": 316,
+    "n": 3,
+    "chars": 127,
+    "dominant_function_by_char_mass": "HY",
+    "function_mass": {
+      "IN": 37,
+      "HY": 69,
+      "EV": 21
+    },
+    "structure_sequence": [
+      "E",
+      "M",
+      "J"
+    ],
+    "length_sequence": [
+      37,
+      69,
+      21
+    ]
+  },
+  {
+    "paragraph": 317,
+    "n": 2,
+    "chars": 42,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 42
+    },
+    "structure_sequence": [
+      "E",
+      "S"
+    ],
+    "length_sequence": [
+      24,
+      18
+    ]
+  },
+  {
+    "paragraph": 318,
+    "n": 1,
+    "chars": 25,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 25
+    },
+    "structure_sequence": [
+      "J"
+    ],
+    "length_sequence": [
+      25
+    ]
+  },
+  {
+    "paragraph": 319,
+    "n": 2,
+    "chars": 12,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 12
+    },
+    "structure_sequence": [
+      "S",
+      "S"
+    ],
+    "length_sequence": [
+      4,
+      8
+    ]
+  },
+  {
+    "paragraph": 320,
+    "n": 4,
+    "chars": 166,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 166
+    },
+    "structure_sequence": [
+      "E",
+      "E",
+      "M",
+      "E"
+    ],
+    "length_sequence": [
+      14,
+      44,
+      86,
+      22
+    ]
+  },
+  {
+    "paragraph": 321,
+    "n": 2,
+    "chars": 67,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 37,
+      "PE": 30
+    },
+    "structure_sequence": [
+      "J",
+      "E"
+    ],
+    "length_sequence": [
+      37,
+      30
+    ]
+  },
+  {
+    "paragraph": 322,
+    "n": 1,
+    "chars": 20,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 20
+    },
+    "structure_sequence": [
+      "F"
+    ],
+    "length_sequence": [
+      20
+    ]
+  },
+  {
+    "paragraph": 323,
+    "n": 2,
+    "chars": 48,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 48
+    },
+    "structure_sequence": [
+      "S",
+      "E"
+    ],
+    "length_sequence": [
+      8,
+      40
+    ]
+  },
+  {
+    "paragraph": 324,
+    "n": 1,
+    "chars": 11,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 11
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      11
+    ]
+  },
+  {
+    "paragraph": 325,
+    "n": 2,
+    "chars": 145,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "IN": 43,
+      "EV": 102
+    },
+    "structure_sequence": [
+      "E",
+      "M"
+    ],
+    "length_sequence": [
+      43,
+      102
+    ]
+  },
+  {
+    "paragraph": 326,
+    "n": 1,
+    "chars": 16,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 16
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      16
+    ]
+  },
+  {
+    "paragraph": 327,
+    "n": 1,
+    "chars": 9,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 9
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      9
+    ]
+  },
+  {
+    "paragraph": 328,
+    "n": 2,
+    "chars": 11,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 11
+    },
+    "structure_sequence": [
+      "S",
+      "S"
+    ],
+    "length_sequence": [
+      7,
+      4
+    ]
+  },
+  {
+    "paragraph": 329,
+    "n": 1,
+    "chars": 4,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 4
+    },
+    "structure_sequence": [
+      "F"
+    ],
+    "length_sequence": [
+      4
+    ]
+  },
+  {
+    "paragraph": 330,
+    "n": 2,
+    "chars": 16,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 16
+    },
+    "structure_sequence": [
+      "S",
+      "S"
+    ],
+    "length_sequence": [
+      4,
+      12
+    ]
+  },
+  {
+    "paragraph": 331,
+    "n": 1,
+    "chars": 18,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 18
+    },
+    "structure_sequence": [
+      "F"
+    ],
+    "length_sequence": [
+      18
+    ]
+  },
+  {
+    "paragraph": 332,
+    "n": 4,
+    "chars": 25,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 25
+    },
+    "structure_sequence": [
+      "F",
+      "S",
+      "S",
+      "E"
+    ],
+    "length_sequence": [
+      3,
+      8,
+      4,
+      10
+    ]
+  },
+  {
+    "paragraph": 333,
+    "n": 8,
+    "chars": 305,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "BG": 36,
+      "IN": 32,
+      "EV": 132,
+      "PE": 105
+    },
+    "structure_sequence": [
+      "J",
+      "E",
+      "S",
+      "M",
+      "E",
+      "E",
+      "S",
+      "M"
+    ],
+    "length_sequence": [
+      36,
+      18,
+      13,
+      40,
+      71,
+      34,
+      14,
+      79
+    ]
+  },
+  {
+    "paragraph": 334,
+    "n": 3,
+    "chars": 122,
+    "dominant_function_by_char_mass": "AF",
+    "function_mass": {
+      "AF": 53,
+      "EV": 23,
+      "PE": 46
+    },
+    "structure_sequence": [
+      "M",
+      "J",
+      "M"
+    ],
+    "length_sequence": [
+      53,
+      23,
+      46
+    ]
+  },
+  {
+    "paragraph": 335,
+    "n": 1,
+    "chars": 12,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 12
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      12
+    ]
+  },
+  {
+    "paragraph": 336,
+    "n": 1,
+    "chars": 13,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 13
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      13
+    ]
+  },
+  {
+    "paragraph": 337,
+    "n": 1,
+    "chars": 29,
+    "dominant_function_by_char_mass": "PE",
+    "function_mass": {
+      "PE": 29
+    },
+    "structure_sequence": [
+      "E"
+    ],
+    "length_sequence": [
+      29
+    ]
+  },
+  {
+    "paragraph": 338,
+    "n": 1,
+    "chars": 15,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 15
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      15
+    ]
+  },
+  {
+    "paragraph": 339,
+    "n": 1,
+    "chars": 11,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 11
+    },
+    "structure_sequence": [
+      "S"
+    ],
+    "length_sequence": [
+      11
+    ]
+  },
+  {
+    "paragraph": 340,
+    "n": 2,
+    "chars": 63,
+    "dominant_function_by_char_mass": "VO",
+    "function_mass": {
+      "VO": 37,
+      "PE": 26
+    },
+    "structure_sequence": [
+      "J",
+      "E"
+    ],
+    "length_sequence": [
+      37,
+      26
+    ]
+  },
+  {
+    "paragraph": 341,
+    "n": 1,
+    "chars": 8,
+    "dominant_function_by_char_mass": "DI",
+    "function_mass": {
+      "DI": 8
+    },
+    "structure_sequence": [
+      "F"
+    ],
+    "length_sequence": [
+      8
+    ]
+  },
+  {
+    "paragraph": 342,
+    "n": 10,
+    "chars": 331,
+    "dominant_function_by_char_mass": "PE",
+    "function_mass": {
+      "PE": 148,
+      "IN": 91,
+      "HY": 92
+    },
+    "structure_sequence": [
+      "E",
+      "E",
+      "E",
+      "S",
+      "J",
+      "M",
+      "S",
+      "E",
+      "E",
+      "E"
+    ],
+    "length_sequence": [
+      51,
+      31,
+      30,
+      23,
+      32,
+      28,
+      12,
+      43,
+      32,
+      49
+    ]
+  },
+  {
+    "paragraph": 343,
+    "n": 11,
+    "chars": 385,
+    "dominant_function_by_char_mass": "FR",
+    "function_mass": {
+      "PE": 65,
+      "VO": 125,
+      "IN": 60,
+      "FR": 135
+    },
+    "structure_sequence": [
+      "E",
+      "E",
+      "E",
+      "E",
+      "E",
+      "E",
+      "F",
+      "M",
+      "E",
+      "J",
+      "E"
+    ],
+    "length_sequence": [
+      29,
+      36,
+      29,
+      31,
+      65,
+      60,
+      3,
+      59,
+      26,
+      16,
+      31
+    ]
+  },
+  {
+    "paragraph": 344,
+    "n": 1,
+    "chars": 42,
+    "dominant_function_by_char_mass": "EV",
+    "function_mass": {
+      "EV": 42
+    },
+    "structure_sequence": [
+      "E"
+    ],
+    "length_sequence": [
+      42
+    ]
+  },
+  {
+    "paragraph": 345,
+    "n": 4,
+    "chars": 145,
+    "dominant_function_by_char_mass": "BG",
+    "function_mass": {
+      "FR": 22,
+      "BG": 123
+    },
+    "structure_sequence": [
+      "S",
+      "M",
+      "E",
+      "S"
+    ],
+    "length_sequence": [
+      22,
+      60,
+      37,
+      26
+    ]
+  },
+  {
+    "paragraph": 346,
+    "n": 8,
+    "chars": 251,
+    "dominant_function_by_char_mass": "HY",
+    "function_mass": {
+      "EV": 38,
+      "AF": 43,
+      "HY": 94,
+      "PE": 11,
+      "IN": 65
+    },
+    "structure_sequence": [
+      "M",
+      "M",
+      "E",
+      "S",
+      "E",
+      "J",
+      "M",
+      "S"
+    ],
+    "length_sequence": [
+      38,
+      32,
+      58,
+      11,
+      34,
+      36,
+      31,
+      11
+    ]
+  }
+]

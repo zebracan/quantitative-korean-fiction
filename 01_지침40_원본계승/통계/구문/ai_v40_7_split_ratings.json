@@ -1,0 +1,1172 @@
+{
+  "stage": "v40.7 최종 주석",
+  "rows": [
+    {
+      "id": "Z046",
+      "work": "선행작v40.7",
+      "chars": 73,
+      "structure": "M",
+      "function_primary": "KN",
+      "source_line": 41,
+      "paragraph": 19,
+      "quartile": 1,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V046",
+      "origin_v40_5_id": "W046",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 1,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z048",
+      "work": "선행작v40.7",
+      "chars": 58,
+      "structure": "E",
+      "function_primary": "KN",
+      "source_line": 41,
+      "paragraph": 19,
+      "quartile": 1,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "origin_v40_5_id": "W048",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z049",
+      "work": "선행작v40.7",
+      "chars": 52,
+      "structure": "E",
+      "function_primary": "KN",
+      "source_line": 43,
+      "paragraph": 20,
+      "quartile": 1,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V049",
+      "origin_v40_5_id": "W049",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z050",
+      "work": "선행작v40.7",
+      "chars": 75,
+      "structure": "E",
+      "function_primary": "KN",
+      "source_line": 43,
+      "paragraph": 20,
+      "quartile": 1,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V050",
+      "origin_v40_5_id": "W050",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z053",
+      "work": "선행작v40.7",
+      "chars": 73,
+      "structure": "E",
+      "function_primary": "KN",
+      "source_line": 43,
+      "paragraph": 20,
+      "quartile": 1,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V053",
+      "origin_v40_5_id": "W053",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z055",
+      "work": "선행작v40.7",
+      "chars": 80,
+      "structure": "E",
+      "function_primary": "KN",
+      "source_line": 45,
+      "paragraph": 21,
+      "quartile": 1,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V055",
+      "origin_v40_5_id": "W055",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 1,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z057",
+      "work": "선행작v40.7",
+      "chars": 78,
+      "structure": "M",
+      "function_primary": "IN",
+      "source_line": 45,
+      "paragraph": 21,
+      "quartile": 1,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V057",
+      "origin_v40_5_id": "W057",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 1,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z060",
+      "work": "선행작v40.7",
+      "chars": 60,
+      "structure": "M",
+      "function_primary": "EV",
+      "source_line": 47,
+      "paragraph": 22,
+      "quartile": 1,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V060",
+      "origin_v40_5_id": "W060",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z061",
+      "work": "선행작v40.7",
+      "chars": 90,
+      "structure": "M",
+      "function_primary": "IN",
+      "source_line": 47,
+      "paragraph": 22,
+      "quartile": 1,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V061",
+      "origin_v40_5_id": "W061",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z064",
+      "work": "선행작v40.7",
+      "chars": 66,
+      "structure": "M",
+      "function_primary": "BG",
+      "source_line": 49,
+      "paragraph": 23,
+      "quartile": 1,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V064",
+      "origin_v40_5_id": "W064",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z065",
+      "work": "선행작v40.7",
+      "chars": 54,
+      "structure": "E",
+      "function_primary": "AF",
+      "source_line": 49,
+      "paragraph": 23,
+      "quartile": 1,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V065",
+      "origin_v40_5_id": "W065",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z067",
+      "work": "선행작v40.7",
+      "chars": 64,
+      "structure": "E",
+      "function_primary": "BG",
+      "source_line": 51,
+      "paragraph": 24,
+      "quartile": 1,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V067",
+      "origin_v40_5_id": "W067",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z081",
+      "work": "선행작v40.7",
+      "chars": 51,
+      "structure": "E",
+      "function_primary": "IN",
+      "source_line": 57,
+      "paragraph": 27,
+      "quartile": 1,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V081",
+      "origin_v40_5_id": "W081",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 1,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z082",
+      "work": "선행작v40.7",
+      "chars": 80,
+      "structure": "M",
+      "function_primary": "HY",
+      "source_line": 57,
+      "paragraph": 27,
+      "quartile": 1,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 1,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z086",
+      "work": "선행작v40.7",
+      "chars": 52,
+      "structure": "M",
+      "function_primary": "EV",
+      "source_line": 63,
+      "paragraph": 29,
+      "quartile": 1,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V086",
+      "origin_v40_5_id": "W086",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z094",
+      "work": "선행작v40.7",
+      "chars": 69,
+      "structure": "E",
+      "function_primary": "AF",
+      "source_line": 71,
+      "paragraph": 33,
+      "quartile": 1,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V094",
+      "origin_v40_5_id": "W094",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 1,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z098",
+      "work": "선행작v40.7",
+      "chars": 54,
+      "structure": "E",
+      "function_primary": "IN",
+      "source_line": 73,
+      "paragraph": 34,
+      "quartile": 1,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V098",
+      "origin_v40_5_id": "W098",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z100",
+      "work": "선행작v40.7",
+      "chars": 55,
+      "structure": "M",
+      "function_primary": "VO",
+      "source_line": 73,
+      "paragraph": 34,
+      "quartile": 1,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V100",
+      "origin_v40_5_id": "W100",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 1,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z105",
+      "work": "선행작v40.7",
+      "chars": 73,
+      "structure": "M",
+      "function_primary": "BG",
+      "source_line": 77,
+      "paragraph": 36,
+      "quartile": 2,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V105",
+      "origin_v40_5_id": "W105",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z117",
+      "work": "선행작v40.7",
+      "chars": 70,
+      "structure": "M",
+      "function_primary": "EV",
+      "source_line": 89,
+      "paragraph": 42,
+      "quartile": 2,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V117",
+      "origin_v40_5_id": "W117",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z147",
+      "work": "선행작v40.7",
+      "chars": 51,
+      "structure": "E",
+      "function_primary": "DI",
+      "source_line": 119,
+      "paragraph": 57,
+      "quartile": 2,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V147",
+      "origin_v40_5_id": "W147",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z149",
+      "work": "선행작v40.7",
+      "chars": 64,
+      "structure": "E",
+      "function_primary": "IN",
+      "source_line": 121,
+      "paragraph": 58,
+      "quartile": 2,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V149",
+      "origin_v40_5_id": "W149",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z151",
+      "work": "선행작v40.7",
+      "chars": 52,
+      "structure": "M",
+      "function_primary": "AF",
+      "source_line": 121,
+      "paragraph": 58,
+      "quartile": 2,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V151",
+      "origin_v40_5_id": "W151",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z178",
+      "work": "선행작v40.7",
+      "chars": 51,
+      "structure": "M",
+      "function_primary": "IN",
+      "source_line": 147,
+      "paragraph": 71,
+      "quartile": 2,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V178",
+      "origin_v40_5_id": "W178",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z187",
+      "work": "선행작v40.7",
+      "chars": 68,
+      "structure": "M",
+      "function_primary": "EV",
+      "source_line": 153,
+      "paragraph": 74,
+      "quartile": 2,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V187",
+      "origin_v40_5_id": "W187",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z204",
+      "work": "선행작v40.7",
+      "chars": 82,
+      "structure": "M",
+      "function_primary": "EV",
+      "source_line": 169,
+      "paragraph": 81,
+      "quartile": 2,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "origin_v40_5_id": "W204",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z210",
+      "work": "선행작v40.7",
+      "chars": 77,
+      "structure": "M",
+      "function_primary": "BG",
+      "source_line": 171,
+      "paragraph": 82,
+      "quartile": 2,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V210",
+      "origin_v40_5_id": "W210",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z214",
+      "work": "선행작v40.7",
+      "chars": 53,
+      "structure": "M",
+      "function_primary": "DI",
+      "source_line": 173,
+      "paragraph": 83,
+      "quartile": 2,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V214",
+      "origin_v40_5_id": "W214",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z228",
+      "work": "선행작v40.7",
+      "chars": 53,
+      "structure": "M",
+      "function_primary": "DI",
+      "source_line": 183,
+      "paragraph": 87,
+      "quartile": 3,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V229",
+      "origin_v40_5_id": "W228",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z242",
+      "work": "선행작v40.7",
+      "chars": 63,
+      "structure": "M",
+      "function_primary": "EV",
+      "source_line": 195,
+      "paragraph": 93,
+      "quartile": 3,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V243",
+      "origin_v40_5_id": "W242",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z247",
+      "work": "선행작v40.7",
+      "chars": 56,
+      "structure": "M",
+      "function_primary": "DI",
+      "source_line": 201,
+      "paragraph": 96,
+      "quartile": 3,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V248",
+      "origin_v40_5_id": "W247",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z251",
+      "work": "선행작v40.7",
+      "chars": 73,
+      "structure": "M",
+      "function_primary": "BG",
+      "source_line": 203,
+      "paragraph": 97,
+      "quartile": 3,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V252",
+      "origin_v40_5_id": "W251",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z263",
+      "work": "선행작v40.7",
+      "chars": 61,
+      "structure": "M",
+      "function_primary": "IN",
+      "source_line": 213,
+      "paragraph": 102,
+      "quartile": 3,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V265",
+      "origin_v40_5_id": "W264",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z269",
+      "work": "선행작v40.7",
+      "chars": 78,
+      "structure": "M",
+      "function_primary": "HY",
+      "source_line": 219,
+      "paragraph": 105,
+      "quartile": 3,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z271",
+      "work": "선행작v40.7",
+      "chars": 69,
+      "structure": "M",
+      "function_primary": "AF",
+      "source_line": 219,
+      "paragraph": 105,
+      "quartile": 3,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "origin_v40_5_id": "W275",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z292",
+      "work": "선행작v40.7",
+      "chars": 51,
+      "structure": "E",
+      "function_primary": "BG",
+      "source_line": 241,
+      "paragraph": 116,
+      "quartile": 3,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V297",
+      "origin_v40_5_id": "W296",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 1,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z302",
+      "work": "선행작v40.7",
+      "chars": 57,
+      "structure": "E",
+      "function_primary": "IN",
+      "source_line": 251,
+      "paragraph": 121,
+      "quartile": 3,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V307",
+      "origin_v40_5_id": "W306",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z309",
+      "work": "선행작v40.7",
+      "chars": 80,
+      "structure": "M",
+      "function_primary": "EV",
+      "source_line": 253,
+      "paragraph": 122,
+      "quartile": 3,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V314",
+      "origin_v40_5_id": "W313",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 1,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z311",
+      "work": "선행작v40.7",
+      "chars": 69,
+      "structure": "M",
+      "function_primary": "IN",
+      "source_line": 257,
+      "paragraph": 123,
+      "quartile": 3,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V316",
+      "origin_v40_5_id": "W315",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z325",
+      "work": "선행작v40.7",
+      "chars": 56,
+      "structure": "M",
+      "function_primary": "EV",
+      "source_line": 269,
+      "paragraph": 129,
+      "quartile": 3,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V330",
+      "origin_v40_5_id": "W329",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z336",
+      "work": "선행작v40.7",
+      "chars": 75,
+      "structure": "M",
+      "function_primary": "VO",
+      "source_line": 275,
+      "paragraph": 132,
+      "quartile": 3,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V341",
+      "origin_v40_5_id": "W340",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z359",
+      "work": "선행작v40.7",
+      "chars": 54,
+      "structure": "M",
+      "function_primary": "DI",
+      "source_line": 289,
+      "paragraph": 139,
+      "quartile": 4,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V364",
+      "origin_v40_5_id": "W363",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z362",
+      "work": "선행작v40.7",
+      "chars": 51,
+      "structure": "E",
+      "function_primary": "IN",
+      "source_line": 291,
+      "paragraph": 140,
+      "quartile": 4,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V367",
+      "origin_v40_5_id": "W366",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z365",
+      "work": "선행작v40.7",
+      "chars": 59,
+      "structure": "M",
+      "function_primary": "IN",
+      "source_line": 291,
+      "paragraph": 140,
+      "quartile": 4,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "origin_v40_1_id": "V370",
+      "origin_v40_5_id": "W369",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z441",
+      "work": "선행작v40.7",
+      "chars": 60,
+      "structure": "M",
+      "function_primary": "EV",
+      "source_line": 351,
+      "paragraph": 170,
+      "quartile": 4,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "origin_v40_5_id": "W445",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z470",
+      "work": "선행작v40.7",
+      "chars": 57,
+      "structure": "M",
+      "function_primary": "HY",
+      "source_line": 363,
+      "paragraph": 175,
+      "quartile": 4,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "origin_v40_5_id": "W474",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Z477",
+      "work": "선행작v40.7",
+      "chars": 58,
+      "structure": "M",
+      "function_primary": "BG",
+      "source_line": 365,
+      "paragraph": 176,
+      "quartile": 4,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "origin_v40_5_id": "W486",
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    }
+  ],
+  "variant_text_included": false,
+  "note": "실제 대안 전체가 제거되어 손실 판단의 재독 판정은 불가. 평점과 분모만 재계산 가능."
+}

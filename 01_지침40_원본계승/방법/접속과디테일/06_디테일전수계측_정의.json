@@ -1,0 +1,17 @@
+{
+  "version": "detail_census_v1",
+  "created_utc": "2026-10-08T03:42:09.469254+00:00",
+  "purpose": "최신 지정14편의 전편 상위 세부 속성 계열, 단회/반복, 본문 분량당 밀도, 실제 서술 귀속 구간을 동일 조작 정의로 보완. 기존 A조건부존재율/선택346과 분리. v36.6후 부족함을 찾아 수행하므로 집필전 완료인 척 소급하지 않음.",
+  "corpus": "research/catalog14.json 14 works; exact body/P/exclusions use x_model current normalized/prepare_surface inputs. No new books count.",
+  "family_unit": "주요 인물/사건의 줄거리 요약만으로는 정해지지 않는 구체적 물체·신체/감각·행동방식/습관·작은 삽화·환경속성·표현/전문정보 하나. 명시적 내용으로 특정되는 속성+그것의 귀속 대상/관계+존재층위를 묶는다. 같은 물건/사람/낱말만으로 합치지 않는다. 추상 평가/맨 사건/일반적 발화행위만 있으면 제외 이유를 기록한다. 핵심사건에 중요한 세부도 그 특정 실현방식은 포함 가능.",
+  "granularity": "독립해서 다시 제시되거나 달리 쓰일 수 있는 속성이면 분리. 같은속성을 구성하는 불가분한 행동·조건 묶음은 한 family에 두되 이유 기록. 모든 형용사/조사/수식어를 각각 세지 않는다. 서로다른 물체의 유사성/주제연결은 related_family_ids로 분리. 판단경계는 alternatives로보존.",
+  "census": "각 작품 본문 모든 P를 실제로 읽으며 해당 정의에 맞는 family를 빠짐없이 목록화하려는 operational census. 선택명장면만 보지않음. 추출완전성의인간정답인증이나자연원자수주장아님. 기존목록은탐색보조이며자동으로전수인정않음.",
+  "a_U_X": "research/x_model/CODEBOOK_v1.json 유지. 각 실제같은속성사용에서 observed_joint만, 배열곱금지. original A분절/고정참조변경금지.",
+  "occurrence": "같은관심이끊기지않는문장/절묶음이한사용. 다른의미진행/별도목표/시점/해석으로재개되면별도사용. 문장수나P수대로자동쪼개지않음. first는첫담화사용, 이후local/separated/reinterpret/residue 실제조건 기록.",
+  "exact_attention_spans": "각 occurrence에 해당 속성을 실제서술/떠올림/사용하는 최소의완결된절 또는 연속절범위를 exact P/start/end/quote로 지정. 짧은명사앵커만체류량으로쓰지않음. 혼합문장의무관절은빼고 필요한지시/주절은포함. 여러family가같은범위에관여하면중복범위그대로보존하고합계는union/속성별중복을분리. 이것은문자서술량이지심리적주의시간아님.",
+  "distance": "원문body공백포함/문단구분제외 좌표. 첫/끝/후속사용 사이 문자간격 및 끼인 실제 A units id 요약. 작중시간과담화문자거리혼동금지. 배경가정/회고/실제 층위표시.",
+  "main_plot_relation": "작품별주줄거리한문장먼저기록. 각family와주플롯은 명시적 인과고리/정보갱신/관계조건/대조·주변병행/무연결확인/불명 의 비서열범주와이유. 억지실수거리숫자로변환않음.",
+  "outputs": "research/detail_census_v1/Wxx.json; each source/body binding, full-read receipt, included/excluded P, families id/property/a_types/identity_basis/main_plot_relation/occurrences, exact spans, observed_joint, modality, episode_id; para_audit maps every P to family ids or none-withreason. completion false until all body P checked and quotes verified.",
+  "comparison": "동일경계 corpus+candidate를재코딩후에만 family/10000본문자, single/multiple episode, typecounts(multilabel), allocationunion, returned-family distances 비교. 여러장르소속 기존GENRE_GROUPS그대로. 표본5미만사례층. 고정03 A/F참조를새결과에맞춰변경하지않음. 이추가층은사후보완임을보고.",
+  "quality": "통계밀도/비율이같다고문학성입증안함. 결과좋게하려고특정화경계를후보에만다르게적용하지않음. 원문인용은분석파일에만필요범위로. 주석모호함보존."
+}

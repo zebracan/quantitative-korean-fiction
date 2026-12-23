@@ -1,0 +1,1223 @@
+{
+  "schema_version": "1.0",
+  "status": "v40.7 당시 관측 자료를 원문 없이 재포장; 추가 독해 또는 새 모집단 분석 없음",
+  "methods": {
+    "sentence_sample": "문자 위치 10,30,50,70,90% 근처 연속 12문장씩; 인간 180+기존 AI60",
+    "paragraph_census": "명시된 초점인물의 내면 포함 여부 중심 전편 문단 판정; 기준작가_D 문단 소실 제외",
+    "coding": "모델 독해자 한 명의 문맥 판정; 키워드 자동 라벨 아님",
+    "independent_annotation_reliability": "미확립",
+    "population_confidence_intervals": "산출 안 됨",
+    "character_definition": "원주석 text의 Python len, 공백과 문장부호 포함; 단위 사이 구분문자 제외"
+  },
+  "sources": [
+    {
+      "id": "K",
+      "sha256": "a824bb37f2e49f573e2a002ac97997897f1cff98e65b065e775f8adf123df779",
+      "file_chars": 22951,
+      "eligible_sentence_units": 695,
+      "all_paragraphs": 268,
+      "sample_n": 60,
+      "author": "기준작가_A",
+      "title": "기준단편_W02",
+      "kind": "human",
+      "historical_original_path": "anonymized_archive/source_item",
+      "all_paragraphs_warning": "표본 채취 명세의 원시 개수이며 본문 판정 가능 문단 분모와 다름"
+    },
+    {
+      "id": "I",
+      "sha256": "c79420a0f10babc1bce96bb0f3b9cfe950ec655d995eedeff99f1ee25454ae09",
+      "file_chars": 16914,
+      "eligible_sentence_units": 531,
+      "all_paragraphs": 115,
+      "sample_n": 60,
+      "author": "기준작가_B",
+      "title": "기준단편_W01",
+      "kind": "human",
+      "historical_original_path": "anonymized_archive/source_item",
+      "all_paragraphs_warning": "표본 채취 명세의 원시 개수이며 본문 판정 가능 문단 분모와 다름"
+    },
+    {
+      "id": "P",
+      "sha256": "079e12f552478cdb0afe3977b271d581f656c997a1c8f09fb090ec0cefc1d17f",
+      "file_chars": 27120,
+      "eligible_sentence_units": 718,
+      "all_paragraphs": 1,
+      "sample_n": 60,
+      "author": "기준작가_D",
+      "title": "전이표본_T04",
+      "kind": "human",
+      "historical_original_path": "전이표본_T04_기준작가_D.txt",
+      "all_paragraphs_warning": "표본 채취 명세의 원시 개수이며 본문 판정 가능 문단 분모와 다름"
+    },
+    {
+      "id": "V",
+      "sha256": "99803364885d1360ef0d3c4b6abf872337db15419c8234e49d7b3cd62940ff3b",
+      "file_chars": 16945,
+      "eligible_sentence_units": 529,
+      "all_paragraphs": 202,
+      "sample_n": 60,
+      "author": "AI 생성물",
+      "title": "선행작_v39.6",
+      "kind": "model",
+      "historical_original_path": "sanhak-codex/work/iteration_v39_20261009/drafts/sik_v39_6.md",
+      "all_paragraphs_warning": "표본 채취 명세의 원시 개수이며 본문 판정 가능 문단 분모와 다름"
+    }
+  ],
+  "sentence_sample_results": [
+    {
+      "source": "K",
+      "n": 60,
+      "counts": {
+        "E": 22,
+        "I": 15,
+        "M": 3,
+        "D": 19,
+        "Q": 1
+      },
+      "chars_total": 1640,
+      "chars_by_code": {
+        "E": 755,
+        "I": 503,
+        "M": 118,
+        "D": 255,
+        "Q": 9
+      },
+      "focal_inner_sentence_including_mixed_pct": 30.0,
+      "narrow_I_char_pct": 30.67,
+      "broad_I_M_char_pct": 37.87,
+      "other_inner_n": 0,
+      "borderline_n": 1,
+      "windows": [
+        {
+          "window": "10%",
+          "n": 12,
+          "labels": {
+            "E": 6,
+            "I": 3,
+            "M": 1,
+            "D": 2
+          },
+          "focal_inner_including_mixed": 4,
+          "chars": 399
+        },
+        {
+          "window": "30%",
+          "n": 12,
+          "labels": {
+            "E": 2,
+            "D": 7,
+            "I": 2,
+            "M": 1
+          },
+          "focal_inner_including_mixed": 3,
+          "chars": 302
+        },
+        {
+          "window": "50%",
+          "n": 12,
+          "labels": {
+            "I": 6,
+            "D": 2,
+            "E": 3,
+            "Q": 1
+          },
+          "focal_inner_including_mixed": 6,
+          "chars": 343
+        },
+        {
+          "window": "70%",
+          "n": 12,
+          "labels": {
+            "D": 7,
+            "I": 2,
+            "E": 3
+          },
+          "focal_inner_including_mixed": 2,
+          "chars": 184
+        },
+        {
+          "window": "90%",
+          "n": 12,
+          "labels": {
+            "D": 1,
+            "I": 2,
+            "M": 1,
+            "E": 8
+          },
+          "focal_inner_including_mixed": 3,
+          "chars": 412
+        }
+      ]
+    },
+    {
+      "source": "I",
+      "n": 60,
+      "counts": {
+        "E": 23,
+        "I": 21,
+        "D": 5,
+        "M": 2,
+        "O": 9
+      },
+      "chars_total": 2142,
+      "chars_by_code": {
+        "E": 906,
+        "I": 501,
+        "D": 212,
+        "M": 104,
+        "O": 419
+      },
+      "focal_inner_sentence_including_mixed_pct": 38.33,
+      "narrow_I_char_pct": 23.39,
+      "broad_I_M_char_pct": 28.24,
+      "other_inner_n": 9,
+      "borderline_n": 0,
+      "windows": [
+        {
+          "window": "10%",
+          "n": 12,
+          "labels": {
+            "E": 4,
+            "I": 6,
+            "D": 1,
+            "M": 1
+          },
+          "focal_inner_including_mixed": 7,
+          "chars": 335
+        },
+        {
+          "window": "30%",
+          "n": 12,
+          "labels": {
+            "I": 2,
+            "E": 9,
+            "O": 1
+          },
+          "focal_inner_including_mixed": 2,
+          "chars": 535
+        },
+        {
+          "window": "50%",
+          "n": 12,
+          "labels": {
+            "E": 4,
+            "O": 8
+          },
+          "focal_inner_including_mixed": 0,
+          "chars": 491
+        },
+        {
+          "window": "70%",
+          "n": 12,
+          "labels": {
+            "I": 11,
+            "E": 1
+          },
+          "focal_inner_including_mixed": 11,
+          "chars": 270
+        },
+        {
+          "window": "90%",
+          "n": 12,
+          "labels": {
+            "E": 5,
+            "M": 1,
+            "I": 2,
+            "D": 4
+          },
+          "focal_inner_including_mixed": 3,
+          "chars": 511
+        }
+      ]
+    },
+    {
+      "source": "P",
+      "n": 60,
+      "counts": {
+        "I": 20,
+        "M": 4,
+        "D": 4,
+        "Q": 4,
+        "E": 27,
+        "O": 1
+      },
+      "chars_total": 2655,
+      "chars_by_code": {
+        "I": 919,
+        "M": 210,
+        "D": 40,
+        "Q": 209,
+        "E": 1193,
+        "O": 84
+      },
+      "focal_inner_sentence_including_mixed_pct": 40.0,
+      "narrow_I_char_pct": 34.61,
+      "broad_I_M_char_pct": 42.52,
+      "other_inner_n": 1,
+      "borderline_n": 4,
+      "windows": [
+        {
+          "window": "10%",
+          "n": 12,
+          "labels": {
+            "I": 6,
+            "M": 1,
+            "D": 1,
+            "Q": 1,
+            "E": 3
+          },
+          "focal_inner_including_mixed": 7,
+          "chars": 530
+        },
+        {
+          "window": "30%",
+          "n": 12,
+          "labels": {
+            "E": 6,
+            "M": 2,
+            "Q": 1,
+            "I": 3
+          },
+          "focal_inner_including_mixed": 5,
+          "chars": 626
+        },
+        {
+          "window": "50%",
+          "n": 12,
+          "labels": {
+            "D": 1,
+            "I": 4,
+            "E": 5,
+            "Q": 2
+          },
+          "focal_inner_including_mixed": 4,
+          "chars": 519
+        },
+        {
+          "window": "70%",
+          "n": 12,
+          "labels": {
+            "M": 1,
+            "I": 7,
+            "E": 4
+          },
+          "focal_inner_including_mixed": 8,
+          "chars": 568
+        },
+        {
+          "window": "90%",
+          "n": 12,
+          "labels": {
+            "E": 9,
+            "O": 1,
+            "D": 2
+          },
+          "focal_inner_including_mixed": 0,
+          "chars": 412
+        }
+      ]
+    },
+    {
+      "source": "V",
+      "n": 60,
+      "counts": {
+        "E": 41,
+        "M": 2,
+        "D": 14,
+        "I": 2,
+        "O": 1
+      },
+      "chars_total": 2210,
+      "chars_by_code": {
+        "E": 1442,
+        "M": 96,
+        "D": 569,
+        "I": 48,
+        "O": 55
+      },
+      "focal_inner_sentence_including_mixed_pct": 6.67,
+      "narrow_I_char_pct": 2.17,
+      "broad_I_M_char_pct": 6.52,
+      "other_inner_n": 1,
+      "borderline_n": 0,
+      "windows": [
+        {
+          "window": "10%",
+          "n": 12,
+          "labels": {
+            "E": 10,
+            "M": 1,
+            "D": 1
+          },
+          "focal_inner_including_mixed": 1,
+          "chars": 628
+        },
+        {
+          "window": "30%",
+          "n": 12,
+          "labels": {
+            "D": 5,
+            "E": 6,
+            "I": 1
+          },
+          "focal_inner_including_mixed": 1,
+          "chars": 408
+        },
+        {
+          "window": "50%",
+          "n": 12,
+          "labels": {
+            "D": 6,
+            "E": 5,
+            "O": 1
+          },
+          "focal_inner_including_mixed": 0,
+          "chars": 483
+        },
+        {
+          "window": "70%",
+          "n": 12,
+          "labels": {
+            "E": 11,
+            "D": 1
+          },
+          "focal_inner_including_mixed": 0,
+          "chars": 298
+        },
+        {
+          "window": "90%",
+          "n": 12,
+          "labels": {
+            "D": 1,
+            "E": 9,
+            "M": 1,
+            "I": 1
+          },
+          "focal_inner_including_mixed": 2,
+          "chars": 393
+        }
+      ]
+    }
+  ],
+  "full_paragraph_results": [
+    {
+      "source": "K",
+      "narrative_paragraph_n": 262,
+      "all_paragraph_chars": 22232,
+      "label_counts": {
+        "E": 92,
+        "D": 92,
+        "M": 57,
+        "I": 21
+      },
+      "inner_containing_paragraph_n": 78,
+      "inner_containing_paragraph_pct": 29.77,
+      "pure_I_context_chars_pct": 13.84,
+      "I_and_M_context_chars_pct": 69.35,
+      "position_fifths": [
+        {
+          "position": [
+            0,
+            0.2
+          ],
+          "all_paragraph_n": 50,
+          "inner_containing_paragraph_n": 16,
+          "inner_containing_paragraph_pct": 32.0,
+          "paragraph_ids": [
+            7,
+            9,
+            10,
+            12,
+            16,
+            23,
+            25,
+            26,
+            27,
+            28,
+            30,
+            33,
+            36,
+            37,
+            43,
+            54
+          ]
+        },
+        {
+          "position": [
+            0.2,
+            0.4
+          ],
+          "all_paragraph_n": 67,
+          "inner_containing_paragraph_n": 16,
+          "inner_containing_paragraph_pct": 23.88,
+          "paragraph_ids": [
+            69,
+            74,
+            81,
+            83,
+            90,
+            94,
+            98,
+            100,
+            102,
+            104,
+            107,
+            115,
+            118,
+            119,
+            120,
+            122
+          ]
+        },
+        {
+          "position": [
+            0.4,
+            0.6
+          ],
+          "all_paragraph_n": 59,
+          "inner_containing_paragraph_n": 18,
+          "inner_containing_paragraph_pct": 30.51,
+          "paragraph_ids": [
+            123,
+            125,
+            129,
+            131,
+            133,
+            136,
+            149,
+            151,
+            155,
+            156,
+            157,
+            158,
+            159,
+            160,
+            164,
+            175,
+            177,
+            181
+          ]
+        },
+        {
+          "position": [
+            0.6,
+            0.8
+          ],
+          "all_paragraph_n": 61,
+          "inner_containing_paragraph_n": 17,
+          "inner_containing_paragraph_pct": 27.87,
+          "paragraph_ids": [
+            185,
+            187,
+            188,
+            191,
+            195,
+            201,
+            209,
+            215,
+            217,
+            219,
+            220,
+            225,
+            232,
+            239,
+            240,
+            241,
+            242
+          ]
+        },
+        {
+          "position": [
+            0.8,
+            1
+          ],
+          "all_paragraph_n": 25,
+          "inner_containing_paragraph_n": 11,
+          "inner_containing_paragraph_pct": 44.0,
+          "paragraph_ids": [
+            244,
+            249,
+            250,
+            254,
+            262,
+            263,
+            264,
+            265,
+            266,
+            267,
+            269
+          ]
+        }
+      ]
+    },
+    {
+      "source": "I",
+      "narrative_paragraph_n": 113,
+      "all_paragraph_chars": 16583,
+      "label_counts": {
+        "E": 30,
+        "M": 36,
+        "D": 25,
+        "I": 20,
+        "O": 2
+      },
+      "inner_containing_paragraph_n": 56,
+      "inner_containing_paragraph_pct": 49.56,
+      "pure_I_context_chars_pct": 16.88,
+      "I_and_M_context_chars_pct": 68.11,
+      "position_fifths": [
+        {
+          "position": [
+            0,
+            0.2
+          ],
+          "all_paragraph_n": 32,
+          "inner_containing_paragraph_n": 10,
+          "inner_containing_paragraph_pct": 31.25,
+          "paragraph_ids": [
+            5,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            33,
+            35
+          ]
+        },
+        {
+          "position": [
+            0.2,
+            0.4
+          ],
+          "all_paragraph_n": 16,
+          "inner_containing_paragraph_n": 10,
+          "inner_containing_paragraph_pct": 62.5,
+          "paragraph_ids": [
+            36,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            45,
+            47,
+            50
+          ]
+        },
+        {
+          "position": [
+            0.4,
+            0.6
+          ],
+          "all_paragraph_n": 15,
+          "inner_containing_paragraph_n": 8,
+          "inner_containing_paragraph_pct": 53.33,
+          "paragraph_ids": [
+            52,
+            54,
+            56,
+            58,
+            62,
+            63,
+            65,
+            66
+          ]
+        },
+        {
+          "position": [
+            0.6,
+            0.8
+          ],
+          "all_paragraph_n": 26,
+          "inner_containing_paragraph_n": 14,
+          "inner_containing_paragraph_pct": 53.85,
+          "paragraph_ids": [
+            67,
+            69,
+            73,
+            77,
+            79,
+            81,
+            82,
+            83,
+            85,
+            86,
+            87,
+            88,
+            91,
+            92
+          ]
+        },
+        {
+          "position": [
+            0.8,
+            1
+          ],
+          "all_paragraph_n": 24,
+          "inner_containing_paragraph_n": 14,
+          "inner_containing_paragraph_pct": 58.33,
+          "paragraph_ids": [
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            102,
+            112,
+            113,
+            114,
+            115,
+            116
+          ]
+        }
+      ]
+    },
+    {
+      "source": "V",
+      "narrative_paragraph_n": 201,
+      "all_paragraph_chars": 16353,
+      "label_counts": {
+        "E": 75,
+        "D": 89,
+        "M": 32,
+        "O": 3,
+        "I": 2
+      },
+      "inner_containing_paragraph_n": 34,
+      "inner_containing_paragraph_pct": 16.92,
+      "pure_I_context_chars_pct": 1.14,
+      "I_and_M_context_chars_pct": 31.2,
+      "position_fifths": [
+        {
+          "position": [
+            0,
+            0.2
+          ],
+          "all_paragraph_n": 35,
+          "inner_containing_paragraph_n": 7,
+          "inner_containing_paragraph_pct": 20.0,
+          "paragraph_ids": [
+            3,
+            7,
+            17,
+            23,
+            28,
+            30,
+            33
+          ]
+        },
+        {
+          "position": [
+            0.2,
+            0.4
+          ],
+          "all_paragraph_n": 44,
+          "inner_containing_paragraph_n": 8,
+          "inner_containing_paragraph_pct": 18.18,
+          "paragraph_ids": [
+            42,
+            47,
+            56,
+            61,
+            65,
+            69,
+            71,
+            78
+          ]
+        },
+        {
+          "position": [
+            0.4,
+            0.6
+          ],
+          "all_paragraph_n": 44,
+          "inner_containing_paragraph_n": 4,
+          "inner_containing_paragraph_pct": 9.09,
+          "paragraph_ids": [
+            86,
+            89,
+            90,
+            113
+          ]
+        },
+        {
+          "position": [
+            0.6,
+            0.8
+          ],
+          "all_paragraph_n": 45,
+          "inner_containing_paragraph_n": 6,
+          "inner_containing_paragraph_pct": 13.33,
+          "paragraph_ids": [
+            134,
+            138,
+            139,
+            144,
+            163,
+            168
+          ]
+        },
+        {
+          "position": [
+            0.8,
+            1
+          ],
+          "all_paragraph_n": 33,
+          "inner_containing_paragraph_n": 9,
+          "inner_containing_paragraph_pct": 27.27,
+          "paragraph_ids": [
+            184,
+            192,
+            193,
+            196,
+            197,
+            198,
+            199,
+            200,
+            201
+          ]
+        }
+      ]
+    }
+  ],
+  "v39_6_scene_distribution": [
+    {
+      "scene": "opening",
+      "paragraph_range": [
+        1,
+        19
+      ],
+      "n": 19,
+      "inner_paragraph_ids": [
+        3,
+        7,
+        17
+      ],
+      "inner_paragraph_n": 3
+    },
+    {
+      "scene": "field_and_background",
+      "paragraph_range": [
+        20,
+        28
+      ],
+      "n": 9,
+      "inner_paragraph_ids": [
+        23,
+        28
+      ],
+      "inner_paragraph_n": 2
+    },
+    {
+      "scene": "Isaac",
+      "paragraph_range": [
+        29,
+        79
+      ],
+      "n": 51,
+      "inner_paragraph_ids": [
+        30,
+        33,
+        42,
+        47,
+        56,
+        61,
+        65,
+        69,
+        71,
+        78
+      ],
+      "inner_paragraph_n": 10
+    },
+    {
+      "scene": "return_and_winter",
+      "paragraph_range": [
+        80,
+        92
+      ],
+      "n": 13,
+      "inner_paragraph_ids": [
+        86,
+        89,
+        90
+      ],
+      "inner_paragraph_n": 3
+    },
+    {
+      "scene": "friends_arrive",
+      "paragraph_range": [
+        93,
+        105
+      ],
+      "n": 13,
+      "inner_paragraph_ids": [],
+      "inner_paragraph_n": 0
+    },
+    {
+      "scene": "seizure_proposal",
+      "paragraph_range": [
+        106,
+        137
+      ],
+      "n": 32,
+      "inner_paragraph_ids": [
+        113,
+        134
+      ],
+      "inner_paragraph_n": 2
+    },
+    {
+      "scene": "morning",
+      "paragraph_range": [
+        138,
+        153
+      ],
+      "n": 16,
+      "inner_paragraph_ids": [
+        138,
+        139,
+        144
+      ],
+      "inner_paragraph_n": 3
+    },
+    {
+      "scene": "demo",
+      "paragraph_range": [
+        154,
+        163
+      ],
+      "n": 10,
+      "inner_paragraph_ids": [
+        163
+      ],
+      "inner_paragraph_n": 1
+    },
+    {
+      "scene": "protest_and_fight",
+      "paragraph_range": [
+        164,
+        191
+      ],
+      "n": 28,
+      "inner_paragraph_ids": [
+        168,
+        184
+      ],
+      "inner_paragraph_n": 2
+    },
+    {
+      "scene": "aftermath",
+      "paragraph_range": [
+        192,
+        201
+      ],
+      "n": 10,
+      "inner_paragraph_ids": [
+        192,
+        193,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201
+      ],
+      "inner_paragraph_n": 8
+    }
+  ],
+  "v40_7_actual_measurements": {
+    "version": "v40.7",
+    "sha256": "eee1c90abae917fd1d7c61539464079add6c4793235f678fe488817441dc41c9",
+    "method": "research/psychology/PROTOCOL.md와 동일: 전편 문단 내면 포함 판정, I/M/O 분리",
+    "paragraph_n": 177,
+    "all_chars": 15249,
+    "label_counts": {
+      "E": 50,
+      "D": 74,
+      "M": 49,
+      "O": 2,
+      "I": 2
+    },
+    "inner_paragraph_n": 51,
+    "inner_paragraph_pct": 28.81,
+    "pure_I_context_chars_pct": 2.32,
+    "I_M_context_chars_pct": 51.29,
+    "scenes": [
+      {
+        "scene": "opening",
+        "paragraph_range": [
+          1,
+          18
+        ],
+        "n": 18,
+        "all_chars": 1240,
+        "inner_paragraph_n": 4,
+        "inner_paragraph_ids": [
+          4,
+          9,
+          16,
+          18
+        ],
+        "inner_paragraph_pct": 22.22,
+        "inner_context_chars": 497
+      },
+      {
+        "scene": "field_and_background",
+        "paragraph_range": [
+          19,
+          27
+        ],
+        "n": 9,
+        "all_chars": 1823,
+        "inner_paragraph_n": 3,
+        "inner_paragraph_ids": [
+          22,
+          23,
+          27
+        ],
+        "inner_paragraph_pct": 33.33,
+        "inner_context_chars": 652
+      },
+      {
+        "scene": "Isaac",
+        "paragraph_range": [
+          28,
+          74
+        ],
+        "n": 47,
+        "all_chars": 3510,
+        "inner_paragraph_n": 12,
+        "inner_paragraph_ids": [
+          33,
+          34,
+          37,
+          42,
+          46,
+          53,
+          58,
+          61,
+          65,
+          67,
+          71,
+          74
+        ],
+        "inner_paragraph_pct": 25.53,
+        "inner_context_chars": 1639
+      },
+      {
+        "scene": "return_and_winter",
+        "paragraph_range": [
+          75,
+          84
+        ],
+        "n": 10,
+        "all_chars": 1139,
+        "inner_paragraph_n": 3,
+        "inner_paragraph_ids": [
+          80,
+          81,
+          84
+        ],
+        "inner_paragraph_pct": 30.0,
+        "inner_context_chars": 509
+      },
+      {
+        "scene": "friends_arrive",
+        "paragraph_range": [
+          85,
+          93
+        ],
+        "n": 9,
+        "all_chars": 649,
+        "inner_paragraph_n": 1,
+        "inner_paragraph_ids": [
+          89
+        ],
+        "inner_paragraph_pct": 11.11,
+        "inner_context_chars": 121
+      },
+      {
+        "scene": "seizure_proposal",
+        "paragraph_range": [
+          94,
+          122
+        ],
+        "n": 29,
+        "all_chars": 2009,
+        "inner_paragraph_n": 9,
+        "inner_paragraph_ids": [
+          97,
+          101,
+          102,
+          105,
+          113,
+          116,
+          117,
+          121,
+          122
+        ],
+        "inner_paragraph_pct": 31.03,
+        "inner_context_chars": 1382
+      },
+      {
+        "scene": "morning",
+        "paragraph_range": [
+          123,
+          130
+        ],
+        "n": 8,
+        "all_chars": 571,
+        "inner_paragraph_n": 3,
+        "inner_paragraph_ids": [
+          123,
+          126,
+          130
+        ],
+        "inner_paragraph_pct": 37.5,
+        "inner_context_chars": 413
+      },
+      {
+        "scene": "demo",
+        "paragraph_range": [
+          131,
+          140
+        ],
+        "n": 10,
+        "all_chars": 1264,
+        "inner_paragraph_n": 7,
+        "inner_paragraph_ids": [
+          131,
+          132,
+          134,
+          135,
+          137,
+          138,
+          140
+        ],
+        "inner_paragraph_pct": 70.0,
+        "inner_context_chars": 1097
+      },
+      {
+        "scene": "protest_and_fight",
+        "paragraph_range": [
+          141,
+          171
+        ],
+        "n": 31,
+        "all_chars": 1924,
+        "inner_paragraph_n": 4,
+        "inner_paragraph_ids": [
+          143,
+          154,
+          157,
+          171
+        ],
+        "inner_paragraph_pct": 12.9,
+        "inner_context_chars": 525
+      },
+      {
+        "scene": "aftermath",
+        "paragraph_range": [
+          172,
+          177
+        ],
+        "n": 6,
+        "all_chars": 1120,
+        "inner_paragraph_n": 5,
+        "inner_paragraph_ids": [
+          172,
+          173,
+          175,
+          176,
+          177
+        ],
+        "inner_paragraph_pct": 83.33,
+        "inner_context_chars": 986
+      }
+    ],
+    "limits": [
+      "I+M 문맥 글자수는 혼합 문단의 외부행동을 포함하므로 내면 자체의 글자비율 아님",
+      "범주 양이 문학성/생동감 통과 조건이 아님",
+      "단일 모델 독해자 수작업이며 독립 주석 신뢰도는 미확립"
+    ],
+    "boundary_note": "P174는 신체 반응에서 추측 가능한 마음과 명시된 내면 서술을 구별하여 E로 판정. 이를 M으로 잡으면 전체 52/177이 되며, 이는 문학성 판정에 영향을 주지 않음."
+  },
+  "human_selected_trajectory_counts": [
+    {
+      "source": "K",
+      "selected_interpretation_points": 9,
+      "change_kind_counts": {
+        "A": 2,
+        "R": 1,
+        "C": 3,
+        "T": 1,
+        "C+R": 1,
+        "T+A": 1
+      },
+      "not_a_population_frequency": true
+    },
+    {
+      "source": "I",
+      "selected_interpretation_points": 8,
+      "change_kind_counts": {
+        "R": 2,
+        "C": 1,
+        "A+R": 1,
+        "A": 3,
+        "T+R": 1
+      },
+      "not_a_population_frequency": true
+    },
+    {
+      "source": "P",
+      "selected_interpretation_points": 10,
+      "change_kind_counts": {
+        "A": 4,
+        "C": 3,
+        "C+A": 3
+      },
+      "not_a_population_frequency": true
+    }
+  ],
+  "observed_human_min_max": {
+    "sample_sentence_inner_pct": [
+      30.0,
+      40.0
+    ],
+    "full_paragraph_inner_pct": [
+      29.77,
+      49.56
+    ],
+    "mandatory_acceptance_interval": false,
+    "why": "문장 표본은 3작품, 전편 문단은 2작품. 저자/장르/시점/편집효과 분리 안 됨. v40.7이 문단 하한보다 낮다는 사실도 보존한다."
+  },
+  "historical_reading_scope": {
+    "human_work_count": 3,
+    "human_full_read": true,
+    "all_human_sentence_census": false,
+    "human_paragraph_census_work_count": 2,
+    "v40_7": {
+      "source_sha256": "eee1c90abae917fd1d7c61539464079add6c4793235f678fe488817441dc41c9",
+      "review_basis": "v40.3 전편 정독 + v4/v5/v6 변경 및 인접 문맥 검수 + v40.7 한 구절 명료화 대조",
+      "full_new_read_of_v40_7": false,
+      "exact_transform_v40_6_to_v40_7_verified": true,
+      "exact_source_offset_verified_n": 177,
+      "changed_paragraph_id": 27
+    }
+  },
+  "limits": [
+    "I+M 문맥 문자량은 혼합 단위 속 외부 사건도 포함한다. 내면 자체 글자비율 아님.",
+    "문단 D/E는 주된 내면 포함 판정보다 낮은 정밀도로 부여되어 정확한 대사율 비교에 쓰지 않음.",
+    "인간 27궤적 지점은 27번의 독립 변화가 아니며 일부 C+A 등 복합 라벨.",
+    "문장 표본 수치와 전편 문단 수치를 같은 분모로 합치지 않음.",
+    "v40.7은 전편 신규 재독이 아니라 v40.3 전체와 후속 변경·인접 문맥의 대조에 기초한다.",
+    "원문 제외로 통계 집계는 재검증할 수 있지만 기존 의미 판정의 독립 검증은 할 수 없다."
+  ]
+}

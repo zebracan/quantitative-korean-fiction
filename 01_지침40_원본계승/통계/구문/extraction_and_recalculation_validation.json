@@ -1,0 +1,54 @@
+{
+  "pass": true,
+  "checks": {
+    "human_whole": true,
+    "human_functions": true,
+    "human_sections": true,
+    "human_quartiles": true,
+    "human_positions": true,
+    "v40_7_whole": true,
+    "v40_7_function": true,
+    "v40_7_section": true,
+    "v40_7_quartile": true,
+    "v40_7_paragraph_position_nonexclusive": true,
+    "v39.6_whole": true,
+    "v39.6_function": true,
+    "v40.1_whole": true,
+    "v40.1_function": true,
+    "v40.5_whole": true,
+    "v40.5_function": true,
+    "v40.7_whole": true,
+    "v40.7_function": true,
+    "transfer_기준단편_W01": true,
+    "transfer_function_기준단편_W01": true,
+    "transfer_전이표본_T04": true,
+    "transfer_function_전이표본_T04": true,
+    "transfer_기준단편_W06": true,
+    "transfer_function_기준단편_W06": true,
+    "human_adjusted_counts": true,
+    "candidate_split_counts": true,
+    "long_row_denominators": true
+  },
+  "quality_gate": false,
+  "meaning": "집계 재현성 검사. 주석 정확성·문학성 합격 판정이 아님.",
+  "source_text_overlap_test": {
+    "window_chars": 40,
+    "hits": [],
+    "scope": "human710+transfer92+final483 원문의 40자 연속구간 검사. 짧은 일반어휘까지 제거했다는 보장은 아님."
+  },
+  "extraction_assertions": [
+    "원문에서 chars==len(text) 확인 후 text를 제거함",
+    "원문과 실제 분할안 전문을 화이트리스트에서 제외함"
+  ],
+  "originals_included": false,
+  "candidate_coverage_tests": {
+    "unreviewed_boundary_rejected": true,
+    "unannotated_sentences_rejected": true,
+    "complete_synthetic_envelope_accepted": true,
+    "omitted_row_rejected": true,
+    "changed_text_after_seal_rejected": true,
+    "invalid_structure_rejected": true,
+    "inconsistent_paragraph_position_rejected": true,
+    "empty_rows_rejected": true
+  }
+}

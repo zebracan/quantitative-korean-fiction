@@ -1,0 +1,170 @@
+{
+  "created_date_local": "2026-10-11",
+  "purpose": "원문 없는 인물·서사 참조자료; 기준 동결본은 읽기만 했음",
+  "source_files": [
+    {
+      "path": "concept-return-codex/baseline_v40_7/frozen_iteration/research/psychology/SAMPLING_MANIFEST.json",
+      "sha256": "4f9ce3020a52c93c59882b11c4a2bff3cfb2d216a0a63a3049671d8135248abc",
+      "bytes": 1591
+    },
+    {
+      "path": "concept-return-codex/baseline_v40_7/frozen_iteration/research/psychology/SAMPLE_RESULTS.json",
+      "sha256": "07f57d99dbc526915e913f5f181fcf7b9414fa3974f540efa613e52f9b8a921e",
+      "bytes": 6458
+    },
+    {
+      "path": "concept-return-codex/baseline_v40_7/frozen_iteration/research/psychology/FULL_PARAGRAPH_RESULTS.json",
+      "sha256": "934a4cd7e28e19ab1b821d5936855e6d9eec533d81b19bb0e36602d6376286eb",
+      "bytes": 7533
+    },
+    {
+      "path": "concept-return-codex/baseline_v40_7/frozen_iteration/research/psychology/SAMPLED_UNITS_CODED.json",
+      "sha256": "d3d6d14fbe69a6a1e7d6f982e1af7561c2780037e3f2614afcdab7b442721cfc",
+      "bytes": 96347
+    },
+    {
+      "path": "concept-return-codex/baseline_v40_7/frozen_iteration/research/psychology/FULL_PARAGRAPH_CENSUS.json",
+      "sha256": "67ad32da69f4d3356a39c5998c4a0f22486da43e644c0e000bb40158f5fe86ec",
+      "bytes": 327023
+    },
+    {
+      "path": "concept-return-codex/baseline_v40_7/frozen_iteration/validation/psychology_v40_7/FULL_PARAGRAPH_CENSUS.json",
+      "sha256": "100b5ba4bc644a837fa01308f50dd5e80cc4e25e3b92204c09b1e02e0cb19559",
+      "bytes": 61859
+    },
+    {
+      "path": "concept-return-codex/baseline_v40_7/frozen_iteration/validation/psychology_v40_7/MEASUREMENTS.json",
+      "sha256": "8240704c98fe4bde275b2b6d2ef857660359b81d20e3d4aaaaacd4090287b867",
+      "bytes": 4666
+    },
+    {
+      "path": "concept-return-codex/baseline_v40_7/frozen_iteration/research/psychology/V39_SCENE_INTERIOR.json",
+      "sha256": "f4682936b5fac61b3898c4afe09a9b1c18ff62c9edd0961647f09ac714a02a2c",
+      "bytes": 2142
+    },
+    {
+      "path": "concept-return-codex/baseline_v40_7/frozen_iteration/research/psychology/HUMAN_CHARACTER_TRAJECTORIES.json",
+      "sha256": "937003832c027ca9b5fd8c1da4be4dbeb920407b26c6e08b2e0ad1340bb15b5d",
+      "bytes": 18673
+    },
+    {
+      "path": "concept-return-codex/baseline_v40_7/frozen_iteration/research/psychology/READING_RECEIPT.json",
+      "sha256": "e110151f89ce0849ac64aba492b8cfaf90e3656df26808df2572fbbb757ae731",
+      "bytes": 1615
+    },
+    {
+      "path": "concept-return-codex/baseline_v40_7/frozen_iteration/validation/psychology_v40_7/READING_RECEIPT.json",
+      "sha256": "14af3118eb99c7d5ebc59f72c6758bee2e1c116a75da04feae40c885af3a9a19",
+      "bytes": 373
+    },
+    {
+      "path": "concept-return-codex/baseline_v40_7/frozen_iteration/research/psychology/PROTOCOL.md",
+      "sha256": "4a5a6c41995dca8079807679f6bc5c7ca8d538e70f00140e8733e99db1f48037",
+      "bytes": 2705
+    },
+    {
+      "path": "concept-return-codex/baseline_v40_7/frozen_iteration/research/psychology/REPORT.md",
+      "sha256": "4f43bbd7d388e956eeacdebae89fa690b5512522ff343d3afabee86ffceace66",
+      "bytes": 12275
+    },
+    {
+      "path": "concept-return-codex/baseline_v40_7/frozen_iteration/validation/psychology_v40_6/REPORT.md",
+      "sha256": "b0046000dd37eeb206e43945ec59b1ad50c8b3581186b5f55145f0f9820b60c2",
+      "bytes": 3622
+    },
+    {
+      "path": "concept-return-codex/baseline_v40_7/frozen_iteration/validation/psychology_v40_7/REPORT.md",
+      "sha256": "79f15c0005b04569a2ac35de63b2a4300662cc7e4a53a4ccaa63f3003e80f7e4",
+      "bytes": 2318
+    },
+    {
+      "path": "concept-return-codex/baseline_v40_7/frozen_iteration/validation/psychology_v40_7/FINDINGS.json",
+      "sha256": "da8c509752d6b23e84e926121e45c3c7d2ed654ad3884d6a9b5c423a6ed411c5",
+      "bytes": 1509
+    },
+    {
+      "path": "concept-return-codex/baseline_v40_7/frozen_iteration/validation/psychology_structure_followup/JUDGMENT_AND_ALTERNATIVES.md",
+      "sha256": "59469a8a970791f3eb3e25b6a2c0482efeaf5bd87112ab7c84556086acb91845",
+      "bytes": 6595
+    },
+    {
+      "path": "concept-return-codex/baseline_v40_7/frozen_iteration/validation/psychology_structure_followup/CANDIDATES.json",
+      "sha256": "227ae68316e945e54ca2a24da2411b28154f7e50a23e3ab5a34a06b78dca74bc",
+      "bytes": 3454
+    }
+  ],
+  "transformations": [
+    {
+      "output": "02_원문없는주석행.json",
+      "kept": "라벨·익명 출처 ID·문장/문단 번호·오프셋·문자량·위치·SHA",
+      "removed": "모든 원문 text, 문장별 상세 rationale/coding_note, 서사 재구성 가능한 해석 연쇄"
+    },
+    {
+      "output": "01_관측통계.json",
+      "kept": "기존 집계 전체와 분모·선정·제한, v40.7 실측·읽기 범위",
+      "added": "기존 값에서 계산 가능한 최소~최대(비규범), 적용 범위 경고, 인간 궤적 지점 수의 제한적 집계"
+    },
+    {
+      "output": "방법/인물과서사/01_통계와판정법.txt",
+      "method": "PROTOCOL과 REPORT에서 단위·측정·한계를 휴대용으로 재작성"
+    },
+    {
+      "output": "방법/인물과서사/02_내용과형식_적용법.txt",
+      "method": "기존 질적 분석·실제 수정 판단을 원문 인용 없이 일반화; 3개 인공 예문을 새로 작성하고 관측 자료와 구분"
+    },
+    {
+      "output": "방법/인물과서사/03_원고검수표.json",
+      "method": "기존 심리·장면·정보 기능 구분을 새 원고 기록 형식으로 정리; 미기록값은 null"
+    },
+    {
+      "output": "방법/인물과서사/주석집계.py",
+      "method": "기존 집계 정의를 새 원고 주석용 표준 라이브러리 도구로 구현; 의미 자동분류 없음; 인공 3행으로 기본 산술 점검"
+    }
+  ],
+  "preserved_existing_research": true,
+  "novel_originals_included": false,
+  "research_resumed": false,
+  "output_files": [
+    {
+      "path": "통계/인물과서사/01_관측통계.json",
+      "sha256": "5c6ea13cfcd0fe10255db21ae65f4d394e7e7ffb04deb373cc402cb1c800627d",
+      "bytes": 28682
+    },
+    {
+      "path": "통계/인물과서사/02_원문없는주석행.json",
+      "sha256": "f036f464584ba5d3fc365fe283772cfa75dfdebf7106fd03f75b74747465230c",
+      "bytes": 281529
+    },
+    {
+      "path": "통계/인물과서사/03_재집계검증.json",
+      "sha256": "e49dcf4dccc9cdbaf239455fe1b8e37064243bbd296d2a76ebdf4551f7c76555",
+      "bytes": 14351
+    },
+    {
+      "path": "방법/인물과서사/01_통계와판정법.txt",
+      "sha256": "835c197ca4de364f9f113e3041ab6ed9ead2bab48c80d78827a284e0e28a4591",
+      "bytes": 8962
+    },
+    {
+      "path": "방법/인물과서사/02_내용과형식_적용법.txt",
+      "sha256": "18b1f988b9d0bd57208512b5f10b283ab476b4e1bc7356976df6c84d0e309b34",
+      "bytes": 9544
+    },
+    {
+      "path": "방법/인물과서사/03_원고검수표.json",
+      "sha256": "2d3af768b34a46c4121441ac6ca815b5972df71f2108e16138a2c227c1f5366d",
+      "bytes": 2548
+    },
+    {
+      "path": "방법/인물과서사/주석집계.py",
+      "sha256": "e949c6177cd8aac019cf77616e325ac6eb157888ce32fc224415e7f67c82e0ba",
+      "bytes": 7649
+    }
+  ],
+  "verification_command": "python 방법/인물과서사/주석집계.py --verify-reference",
+  "verification_result": {
+    "total": 95,
+    "passed": 95,
+    "failed": 0
+  }
+}

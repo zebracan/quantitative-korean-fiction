@@ -1,0 +1,478 @@
+{
+  "scope": "v40.7 동결본에서 원문 없는 구문·정보 기능 통계 추출. 중지된 v3 연구 미사용/미수정.",
+  "source_base_relative_to_research_workspace": "concept-return-codex/baseline_v40_7/frozen_iteration",
+  "created_utc": "2026-10-10T22:35:38.042980+00:00",
+  "sources": {
+    "research/syntax/AUTHOR_A_ANNOTATED.json": {
+      "sha256": "11999804e5ea49fc75cab3d25746918938d07602a4316ea6bfa7ec2542f4f526",
+      "bytes": 602929
+    },
+    "research/syntax/TRANSFER_ANNOTATED.json": {
+      "sha256": "89bc8ba16b717f1fd38b98a44116b7cc4692b350c3c363a0695c8fbe65f3cdc0",
+      "bytes": 74220
+    },
+    "validation/syntax_v40_1/final_v40_7/ANNOTATED.json": {
+      "sha256": "b4e7399ca3572f6771fb165a2b2d628f43812d8c48d4db14b108e20a8956070b",
+      "bytes": 366959
+    },
+    "validation/syntax_v40_1/ANNOTATED.json": {
+      "sha256": "b158c0aa9e78e56aef6c6da41eb0e7adc61ef730b6c1f78f9df26ce532e53304",
+      "bytes": 333105
+    },
+    "validation/syntax_v40_1/final_v40_5/ANNOTATED.json": {
+      "sha256": "fd330c26b8d57cc375f30d7b23beb9b8a51d35da743c76ffee6f2ed82bfdfa32",
+      "bytes": 361402
+    },
+    "research/syntax/AUTHOR_A_ANNOTATED_FIRST_PASS.json": {
+      "sha256": "223d477668d3cb8184911b01b1c310310852a7383db9cab36637767db53f2af0",
+      "bytes": 601142
+    },
+    "research/syntax/MEASUREMENTS.json": {
+      "sha256": "2573da132e5d7a15a3aa681ed0b7253385c44c079ea684a6ac5c80d388b917ed",
+      "bytes": 56190
+    },
+    "research/syntax/PARAGRAPH_SEQUENCES.json": {
+      "sha256": "d60f757a2bd84de008087f1be2829099635fbe862b4409ee82bbea7ebd45f92b",
+      "bytes": 96415
+    },
+    "validation/syntax_v40_1/final_v40_7/MEASUREMENTS.json": {
+      "sha256": "5702d36ba7af8e79079adec9b3d99d0888bc6c5ed628166e9608bb014adf4438",
+      "bytes": 29098
+    },
+    "validation/syntax_v40_1/FINAL_COMPARISON.json": {
+      "sha256": "069634057c54bea537726ee0b6887f9386d01df6f2fa9571a3f4e2f41a232e0b",
+      "bytes": 159587
+    },
+    "research/syntax/LONG_SPLIT_CENSUS.json": {
+      "sha256": "ea28ba158e1f477bcf7029f2805e5bd2b179b6056450f696e2239dc301e9ad8e",
+      "bytes": 141663
+    },
+    "validation/syntax_v40_1/final_v40_7/LONG_SPLIT_CENSUS.json": {
+      "sha256": "a9370c2fef0eaae5db64a639a69c68b94d517e70ec204f67bbd1bfa5bcb524da",
+      "bytes": 62140
+    },
+    "validation/syntax_v40_1/HUMAN_CORE_SENSITIVITY.json": {
+      "sha256": "c62c6fe0d1c33a0227751521b775e41f73059c7093a2edf6ec6fc9a90d40c980",
+      "bytes": 29812
+    },
+    "research/syntax/INDEPENDENT_CODING_COMPARISON.json": {
+      "sha256": "a7852bfe7541301986138baf28eab36ac79945504c370483053e619ea45fd227",
+      "bytes": 9869
+    },
+    "research/syntax/ACTUAL_SPLIT_EXPERIMENTS.json": {
+      "sha256": "5f255d15a9fb984c30a2e3fd0da0154b2569979b421a229119220ee2a74db805",
+      "bytes": 32364
+    },
+    "research/syntax/CODING_SCHEMA.json": {
+      "sha256": "ade54e653072569ba09ae447269f6f7955df50da119a031497b6f73cd21ddc12",
+      "bytes": 5328
+    },
+    "research/audit/V39_6_SENTENCE_UNITS.json": {
+      "sha256": "fce8f54dfc2ee1ca249f1f6e2ad8fe0a1d32b8e3668e1dba5bc639222815351e",
+      "bytes": 406185
+    },
+    "research/audit/V39_CORE_LOSS_SENSITIVITY.json": {
+      "sha256": "21111db00b5abb329fa5ec708607d81bf2f62eefe0fd672b6084b948212455db",
+      "bytes": 7104
+    },
+    "research/syntax/REPORT.md": {
+      "sha256": "0ee4d2eb44a07ba5a1ae2131b55c240b46aee9198a780471c7fe3aaa1f555d30",
+      "bytes": 14057
+    },
+    "validation/syntax_v40_1/FINAL_REPORT.md": {
+      "sha256": "cd69072756d55bcb1cf3297120f5aeb376ca4a7a7288ab8a596948e83375c2dc",
+      "bytes": 8446
+    },
+    "research/syntax/measure_syntax.py": {
+      "sha256": "6249386ac05bbc321bc9eb8d08542da577b5b9df1ce9e32733e8d6c71c3a96c1",
+      "bytes": 5394
+    },
+    "research/syntax/segment_units.py": {
+      "sha256": "b2115b94500b6ede880da74edeb915988be803365d826cec7bf24c5728ecea45",
+      "bytes": 545
+    },
+    "validation/syntax_v40_1/recompute_validation.py": {
+      "sha256": "46689d5fe80f496ab06acd8ee79c9882990dca6017e8b8ba3467b71b90af8f93",
+      "bytes": 1961
+    }
+  },
+  "outputs": {
+    "human_full_710_rows.json": {
+      "source_relative_paths": [
+        "research/syntax/AUTHOR_A_ANNOTATED.json"
+      ],
+      "operation": "text와 자유 메모를 제외. 구조·기능·위치·길이를 유지. 길이 구간만 기존 chars에서 계산.",
+      "unit": "주석 단위",
+      "sha256": "f6eefe86b49bc415ab1ef500dfb4665f7e8b216f3b10e24f6c62ba63349752b4"
+    },
+    "human_transfer_92_rows.json": {
+      "source_relative_paths": [
+        "research/syntax/TRANSFER_ANNOTATED.json"
+      ],
+      "operation": "text/원문 경로/자유 메모 제외. 기존 3작품 연속표본 주석을 유지. 기준작가_D 추출문 길이·문단 위치 대등 비교 금지.",
+      "unit": "주석 단위",
+      "sha256": "6a81101c0a8963000fefee0df18f1d4592451773fb9f3e189f8e89102a29a924"
+    },
+    "ai_v40_7_483_rows.json": {
+      "source_relative_paths": [
+        "validation/syntax_v40_1/final_v40_7/ANNOTATED.json"
+      ],
+      "operation": "text와 자유 메모를 제외. 구조·기능·위치·길이를 유지. 원문 미포함.",
+      "unit": "주석 단위",
+      "sha256": "4c951302f7289e031871f7f625e4d0dc603f45da47192b7718db16afcfe91c93"
+    },
+    "ai_v40_1_rows.json": {
+      "source_relative_paths": [
+        "validation/syntax_v40_1/ANNOTATED.json"
+      ],
+      "operation": "구판 회귀 비교용 수치·라벨 보존; 원문 제외.",
+      "unit": "주석 단위",
+      "sha256": "ee7c5b6f077f235fab9d838fb8e656aaa602177743fbf2df8e05bbf088b3c58f"
+    },
+    "ai_v40_5_rows.json": {
+      "source_relative_paths": [
+        "validation/syntax_v40_1/final_v40_5/ANNOTATED.json"
+      ],
+      "operation": "구판 회귀 비교용 수치·라벨 보존; 원문 제외.",
+      "unit": "주석 단위",
+      "sha256": "0086bdc5edd828896e1de706c0877440f01dffe8cebd895b26979b58a1c579e1"
+    },
+    "human_first_pass_710_rows.json": {
+      "source_relative_paths": [
+        "research/syntax/AUTHOR_A_ANNOTATED_FIRST_PASS.json"
+      ],
+      "operation": "최초 주석과 교정 후 주석을 ID별 비교하기 위한 기록. 추가 표본으로 합산 금지.",
+      "unit": "주석 단위",
+      "sha256": "a85a070bb21744111be96b5d738e09f5730a1e69f3c0a6a5894dd582fbb8228a"
+    },
+    "human_original_measurements.json": {
+      "source_relative_paths": [
+        "research/syntax/MEASUREMENTS.json"
+      ],
+      "operation": "원문이 없는 기존 집계 JSON을 그대로 보존. 최초 분할 core_loss는 후속감사와 함께 해석.",
+      "unit": "집계값",
+      "sha256": "2573da132e5d7a15a3aa681ed0b7253385c44c079ea684a6ac5c80d388b917ed"
+    },
+    "human_paragraph_sequences.json": {
+      "source_relative_paths": [
+        "research/syntax/PARAGRAPH_SEQUENCES.json"
+      ],
+      "operation": "원문이 없는 기존 집계 JSON을 그대로 보존. 최초 분할 core_loss는 후속감사와 함께 해석.",
+      "unit": "집계값",
+      "sha256": "d60f757a2bd84de008087f1be2829099635fbe862b4409ee82bbea7ebd45f92b"
+    },
+    "ai_v40_7_original_measurements.json": {
+      "source_relative_paths": [
+        "validation/syntax_v40_1/final_v40_7/MEASUREMENTS.json"
+      ],
+      "operation": "원문이 없는 기존 집계 JSON을 그대로 보존. 최초 분할 core_loss는 후속감사와 함께 해석.",
+      "unit": "집계값",
+      "sha256": "5702d36ba7af8e79079adec9b3d99d0888bc6c5ed628166e9608bb014adf4438"
+    },
+    "historical_final_comparison.json": {
+      "source_relative_paths": [
+        "validation/syntax_v40_1/FINAL_COMPARISON.json"
+      ],
+      "operation": "원문이 없는 기존 집계 JSON을 그대로 보존. 최초 분할 core_loss는 후속감사와 함께 해석.",
+      "unit": "집계값",
+      "sha256": "069634057c54bea537726ee0b6887f9386d01df6f2fa9571a3f4e2f41a232e0b"
+    },
+    "human_split_ratings.json": {
+      "source_relative_paths": [
+        "research/syntax/LONG_SPLIT_CENSUS.json"
+      ],
+      "operation": "원문/분할안/장면 메모 삭제. 대안별 4축 평점·선택 번호·원 분류만 보존.",
+      "unit": "50자 초과 실제 분할 실험",
+      "sha256": "9245b2a413a773313da944561c4afa6922e2017a654def9732f3a21b6f52d7a0"
+    },
+    "ai_v40_7_split_ratings.json": {
+      "source_relative_paths": [
+        "validation/syntax_v40_1/final_v40_7/LONG_SPLIT_CENSUS.json"
+      ],
+      "operation": "원문/분할안/장면 메모 삭제. 대안별 4축 평점·선택 번호·원 분류만 보존.",
+      "unit": "50자 초과 실제 분할 실험",
+      "sha256": "fd43d61cfa9e343a561463f607194ab6a08fb22ad6f5a91973d741efc42eb59a"
+    },
+    "human_core_sensitivity.json": {
+      "source_relative_paths": [
+        "validation/syntax_v40_1/HUMAN_CORE_SENSITIVITY.json"
+      ],
+      "operation": "원문/보완 분할안/개별 작품 해설 삭제; 최초 24 core의 사후 평점과 교정분모 보존.",
+      "unit": "원 core24개 사후 민감도",
+      "sha256": "892fffa65e9a4cebbdf4899c16d63a480da4ccfd9a43cc5cbfae9f8280009054"
+    },
+    "independent_annotation_agreement.json": {
+      "source_relative_paths": [
+        "research/syntax/INDEPENDENT_CODING_COMPARISON.json"
+      ],
+      "operation": "30단위 독립주석 대조의 수치/라벨만 보존; 원문에 붙인 해설 제거.",
+      "unit": "동일 계열 AI 코더 2명의 30단위 대조",
+      "sha256": "576908d54ace1f415a15a7ec94c6a258d5dee787622c52b3eae27785efe45bf3"
+    },
+    "split_pattern_inventory_21.json": {
+      "source_relative_paths": [
+        "research/syntax/ACTUAL_SPLIT_EXPERIMENTS.json"
+      ],
+      "operation": "원문/실제 분할 대안/작품 내용별 해설을 제거하고 추상적 패턴 이름과 4축평점 보존.",
+      "unit": "사례21개",
+      "sha256": "077c742d0b3957ec7442af1c151ceab39886c9432d4c5890c5d9c9e308f436b2"
+    },
+    "../../방법/구문/coding_schema.json": {
+      "source_relative_paths": [
+        "research/syntax/CODING_SCHEMA.json"
+      ],
+      "operation": "코드북 그대로 보존; 일반 문법 예시만 있으며 소설 원문은 없음.",
+      "unit": "주석 정의",
+      "sha256": "ade54e653072569ba09ae447269f6f7955df50da119a031497b6f73cd21ddc12"
+    },
+    "ai_v39_6_529_rows.json": {
+      "source_relative_paths": [
+        "research/audit/V39_6_SENTENCE_UNITS.json"
+      ],
+      "operation": "구판 행단위 수치·라벨 보존, 원문/코더자유메모 제거. 각주 표지4자가 남은 구판 char_sum임.",
+      "unit": "주석 단위",
+      "sha256": "e69c48e13abbe945467c417b6ac19e9dffb1a14253769ad2f027e4755e6fa0c4"
+    },
+    "ai_v39_core_sensitivity.json": {
+      "source_relative_paths": [
+        "research/audit/V39_CORE_LOSS_SENSITIVITY.json"
+      ],
+      "operation": "원문/분할안/장면 이유 제거, 구판5개 core 사후감사 수치 보존.",
+      "unit": "장문58개 중 최초 core5개",
+      "sha256": "efb77fc4e4f1b6a91b9a7a509614ba0d6ab6adeb8a0a63bcd9cc017b05b39d78"
+    },
+    "recomputed_conditionals.json": {
+      "source_relative_paths": [
+        "research/syntax/AUTHOR_A_ANNOTATED.json",
+        "research/syntax/TRANSFER_ANNOTATED.json",
+        "validation/syntax_v40_1/final_v40_7/ANNOTATED.json",
+        "validation/syntax_v40_1/ANNOTATED.json",
+        "validation/syntax_v40_1/final_v40_5/ANNOTATED.json",
+        "research/syntax/AUTHOR_A_ANNOTATED_FIRST_PASS.json",
+        "research/syntax/MEASUREMENTS.json",
+        "research/syntax/PARAGRAPH_SEQUENCES.json",
+        "validation/syntax_v40_1/final_v40_7/MEASUREMENTS.json",
+        "validation/syntax_v40_1/FINAL_COMPARISON.json",
+        "research/syntax/LONG_SPLIT_CENSUS.json",
+        "validation/syntax_v40_1/final_v40_7/LONG_SPLIT_CENSUS.json",
+        "validation/syntax_v40_1/HUMAN_CORE_SENSITIVITY.json",
+        "research/syntax/INDEPENDENT_CODING_COMPARISON.json",
+        "research/syntax/ACTUAL_SPLIT_EXPERIMENTS.json",
+        "research/syntax/CODING_SCHEMA.json",
+        "research/audit/V39_6_SENTENCE_UNITS.json",
+        "research/audit/V39_CORE_LOSS_SENSITIVITY.json",
+        "research/syntax/REPORT.md",
+        "validation/syntax_v40_1/FINAL_REPORT.md",
+        "research/syntax/measure_syntax.py",
+        "research/syntax/segment_units.py",
+        "validation/syntax_v40_1/recompute_validation.py"
+      ],
+      "operation": "기존 정량행 재집계 및 전체·조건부·하위유형·문단전이 출력. 새 문맥분석 없음.",
+      "unit": "주석/집계/방법",
+      "sha256": "1aec2f7f032a993b207472b9b2909c1e38378444507c0b54cc7e8022c2209341"
+    },
+    "실제관측값_빠른열람.txt": {
+      "source_relative_paths": [
+        "research/syntax/AUTHOR_A_ANNOTATED.json",
+        "research/syntax/TRANSFER_ANNOTATED.json",
+        "validation/syntax_v40_1/final_v40_7/ANNOTATED.json",
+        "validation/syntax_v40_1/ANNOTATED.json",
+        "validation/syntax_v40_1/final_v40_5/ANNOTATED.json",
+        "research/syntax/AUTHOR_A_ANNOTATED_FIRST_PASS.json",
+        "research/syntax/MEASUREMENTS.json",
+        "research/syntax/PARAGRAPH_SEQUENCES.json",
+        "validation/syntax_v40_1/final_v40_7/MEASUREMENTS.json",
+        "validation/syntax_v40_1/FINAL_COMPARISON.json",
+        "research/syntax/LONG_SPLIT_CENSUS.json",
+        "validation/syntax_v40_1/final_v40_7/LONG_SPLIT_CENSUS.json",
+        "validation/syntax_v40_1/HUMAN_CORE_SENSITIVITY.json",
+        "research/syntax/INDEPENDENT_CODING_COMPARISON.json",
+        "research/syntax/ACTUAL_SPLIT_EXPERIMENTS.json",
+        "research/syntax/CODING_SCHEMA.json",
+        "research/audit/V39_6_SENTENCE_UNITS.json",
+        "research/audit/V39_CORE_LOSS_SENSITIVITY.json",
+        "research/syntax/REPORT.md",
+        "validation/syntax_v40_1/FINAL_REPORT.md",
+        "research/syntax/measure_syntax.py",
+        "research/syntax/segment_units.py",
+        "validation/syntax_v40_1/recompute_validation.py"
+      ],
+      "operation": "기존 정량행 재집계 및 전체·조건부·하위유형·문단전이 출력. 새 문맥분석 없음.",
+      "unit": "주석/집계/방법",
+      "sha256": "b8337f37a1e759ff603cf79f36b7630ad340d100e5908fddc740032c0b2aec54"
+    },
+    "extraction_and_recalculation_validation.json": {
+      "source_relative_paths": [
+        "research/syntax/AUTHOR_A_ANNOTATED.json",
+        "research/syntax/TRANSFER_ANNOTATED.json",
+        "validation/syntax_v40_1/final_v40_7/ANNOTATED.json",
+        "validation/syntax_v40_1/ANNOTATED.json",
+        "validation/syntax_v40_1/final_v40_5/ANNOTATED.json",
+        "research/syntax/AUTHOR_A_ANNOTATED_FIRST_PASS.json",
+        "research/syntax/MEASUREMENTS.json",
+        "research/syntax/PARAGRAPH_SEQUENCES.json",
+        "validation/syntax_v40_1/final_v40_7/MEASUREMENTS.json",
+        "validation/syntax_v40_1/FINAL_COMPARISON.json",
+        "research/syntax/LONG_SPLIT_CENSUS.json",
+        "validation/syntax_v40_1/final_v40_7/LONG_SPLIT_CENSUS.json",
+        "validation/syntax_v40_1/HUMAN_CORE_SENSITIVITY.json",
+        "research/syntax/INDEPENDENT_CODING_COMPARISON.json",
+        "research/syntax/ACTUAL_SPLIT_EXPERIMENTS.json",
+        "research/syntax/CODING_SCHEMA.json",
+        "research/audit/V39_6_SENTENCE_UNITS.json",
+        "research/audit/V39_CORE_LOSS_SENSITIVITY.json",
+        "research/syntax/REPORT.md",
+        "validation/syntax_v40_1/FINAL_REPORT.md",
+        "research/syntax/measure_syntax.py",
+        "research/syntax/segment_units.py",
+        "validation/syntax_v40_1/recompute_validation.py"
+      ],
+      "operation": "기존자료의 방법·분모·한계·검사 결과를 원문 없이 전달하는 설명/도구. 새로운 의미 주석 없음.",
+      "unit": "주석/집계/방법",
+      "sha256": "6d7788f49ecf9c2449c1c97f57a3deaa8e7a4f09a61967d4536483aa21442ad5"
+    },
+    "표본범위와한계.txt": {
+      "source_relative_paths": [
+        "research/syntax/AUTHOR_A_ANNOTATED.json",
+        "research/syntax/TRANSFER_ANNOTATED.json",
+        "validation/syntax_v40_1/final_v40_7/ANNOTATED.json",
+        "validation/syntax_v40_1/ANNOTATED.json",
+        "validation/syntax_v40_1/final_v40_5/ANNOTATED.json",
+        "research/syntax/AUTHOR_A_ANNOTATED_FIRST_PASS.json",
+        "research/syntax/MEASUREMENTS.json",
+        "research/syntax/PARAGRAPH_SEQUENCES.json",
+        "validation/syntax_v40_1/final_v40_7/MEASUREMENTS.json",
+        "validation/syntax_v40_1/FINAL_COMPARISON.json",
+        "research/syntax/LONG_SPLIT_CENSUS.json",
+        "validation/syntax_v40_1/final_v40_7/LONG_SPLIT_CENSUS.json",
+        "validation/syntax_v40_1/HUMAN_CORE_SENSITIVITY.json",
+        "research/syntax/INDEPENDENT_CODING_COMPARISON.json",
+        "research/syntax/ACTUAL_SPLIT_EXPERIMENTS.json",
+        "research/syntax/CODING_SCHEMA.json",
+        "research/audit/V39_6_SENTENCE_UNITS.json",
+        "research/audit/V39_CORE_LOSS_SENSITIVITY.json",
+        "research/syntax/REPORT.md",
+        "validation/syntax_v40_1/FINAL_REPORT.md",
+        "research/syntax/measure_syntax.py",
+        "research/syntax/segment_units.py",
+        "validation/syntax_v40_1/recompute_validation.py"
+      ],
+      "operation": "기존자료의 방법·분모·한계·검사 결과를 원문 없이 전달하는 설명/도구. 새로운 의미 주석 없음.",
+      "unit": "주석/집계/방법",
+      "sha256": "3ef88757d211e1db933050249faed55cd3312c589b5e689ea2e588084efe4ad2"
+    },
+    "../../방법/구문/00_사용안내.txt": {
+      "source_relative_paths": [
+        "research/syntax/AUTHOR_A_ANNOTATED.json",
+        "research/syntax/TRANSFER_ANNOTATED.json",
+        "validation/syntax_v40_1/final_v40_7/ANNOTATED.json",
+        "validation/syntax_v40_1/ANNOTATED.json",
+        "validation/syntax_v40_1/final_v40_5/ANNOTATED.json",
+        "research/syntax/AUTHOR_A_ANNOTATED_FIRST_PASS.json",
+        "research/syntax/MEASUREMENTS.json",
+        "research/syntax/PARAGRAPH_SEQUENCES.json",
+        "validation/syntax_v40_1/final_v40_7/MEASUREMENTS.json",
+        "validation/syntax_v40_1/FINAL_COMPARISON.json",
+        "research/syntax/LONG_SPLIT_CENSUS.json",
+        "validation/syntax_v40_1/final_v40_7/LONG_SPLIT_CENSUS.json",
+        "validation/syntax_v40_1/HUMAN_CORE_SENSITIVITY.json",
+        "research/syntax/INDEPENDENT_CODING_COMPARISON.json",
+        "research/syntax/ACTUAL_SPLIT_EXPERIMENTS.json",
+        "research/syntax/CODING_SCHEMA.json",
+        "research/audit/V39_6_SENTENCE_UNITS.json",
+        "research/audit/V39_CORE_LOSS_SENSITIVITY.json",
+        "research/syntax/REPORT.md",
+        "validation/syntax_v40_1/FINAL_REPORT.md",
+        "research/syntax/measure_syntax.py",
+        "research/syntax/segment_units.py",
+        "validation/syntax_v40_1/recompute_validation.py"
+      ],
+      "operation": "기존자료의 방법·분모·한계·검사 결과를 원문 없이 전달하는 설명/도구. 새로운 의미 주석 없음.",
+      "unit": "주석/집계/방법",
+      "sha256": "c6768495ac673ab3b122455188d52085711d384b32c1d88e9ff143e3b4fef85f"
+    },
+    "../../방법/구문/분할실험_해석과형식선택.txt": {
+      "source_relative_paths": [
+        "research/syntax/AUTHOR_A_ANNOTATED.json",
+        "research/syntax/TRANSFER_ANNOTATED.json",
+        "validation/syntax_v40_1/final_v40_7/ANNOTATED.json",
+        "validation/syntax_v40_1/ANNOTATED.json",
+        "validation/syntax_v40_1/final_v40_5/ANNOTATED.json",
+        "research/syntax/AUTHOR_A_ANNOTATED_FIRST_PASS.json",
+        "research/syntax/MEASUREMENTS.json",
+        "research/syntax/PARAGRAPH_SEQUENCES.json",
+        "validation/syntax_v40_1/final_v40_7/MEASUREMENTS.json",
+        "validation/syntax_v40_1/FINAL_COMPARISON.json",
+        "research/syntax/LONG_SPLIT_CENSUS.json",
+        "validation/syntax_v40_1/final_v40_7/LONG_SPLIT_CENSUS.json",
+        "validation/syntax_v40_1/HUMAN_CORE_SENSITIVITY.json",
+        "research/syntax/INDEPENDENT_CODING_COMPARISON.json",
+        "research/syntax/ACTUAL_SPLIT_EXPERIMENTS.json",
+        "research/syntax/CODING_SCHEMA.json",
+        "research/audit/V39_6_SENTENCE_UNITS.json",
+        "research/audit/V39_CORE_LOSS_SENSITIVITY.json",
+        "research/syntax/REPORT.md",
+        "validation/syntax_v40_1/FINAL_REPORT.md",
+        "research/syntax/measure_syntax.py",
+        "research/syntax/segment_units.py",
+        "validation/syntax_v40_1/recompute_validation.py"
+      ],
+      "operation": "기존자료의 방법·분모·한계·검사 결과를 원문 없이 전달하는 설명/도구. 새로운 의미 주석 없음.",
+      "unit": "주석/집계/방법",
+      "sha256": "b2d0e2d141709a1e8c732e7bd07efd1be577dfa5b666d845cc56f5e039eda2f7"
+    },
+    "../../방법/구문/syntax_statistics.py": {
+      "source_relative_paths": [
+        "research/syntax/AUTHOR_A_ANNOTATED.json",
+        "research/syntax/TRANSFER_ANNOTATED.json",
+        "validation/syntax_v40_1/final_v40_7/ANNOTATED.json",
+        "validation/syntax_v40_1/ANNOTATED.json",
+        "validation/syntax_v40_1/final_v40_5/ANNOTATED.json",
+        "research/syntax/AUTHOR_A_ANNOTATED_FIRST_PASS.json",
+        "research/syntax/MEASUREMENTS.json",
+        "research/syntax/PARAGRAPH_SEQUENCES.json",
+        "validation/syntax_v40_1/final_v40_7/MEASUREMENTS.json",
+        "validation/syntax_v40_1/FINAL_COMPARISON.json",
+        "research/syntax/LONG_SPLIT_CENSUS.json",
+        "validation/syntax_v40_1/final_v40_7/LONG_SPLIT_CENSUS.json",
+        "validation/syntax_v40_1/HUMAN_CORE_SENSITIVITY.json",
+        "research/syntax/INDEPENDENT_CODING_COMPARISON.json",
+        "research/syntax/ACTUAL_SPLIT_EXPERIMENTS.json",
+        "research/syntax/CODING_SCHEMA.json",
+        "research/audit/V39_6_SENTENCE_UNITS.json",
+        "research/audit/V39_CORE_LOSS_SENSITIVITY.json",
+        "research/syntax/REPORT.md",
+        "validation/syntax_v40_1/FINAL_REPORT.md",
+        "research/syntax/measure_syntax.py",
+        "research/syntax/segment_units.py",
+        "validation/syntax_v40_1/recompute_validation.py"
+      ],
+      "operation": "기존자료의 방법·분모·한계·검사 결과를 원문 없이 전달하는 설명/도구. 새로운 의미 주석 없음.",
+      "unit": "주석/집계/방법",
+      "sha256": "e2a6456dda30e8ebe83f6fac656eaccd7749c0c65bf3a93117b72ea44d2713b3"
+    }
+  },
+  "omissions": [
+    "모든 소설 원문 문자열",
+    "실제 분할 대안의 전문",
+    "장면별 원문 인용 및 자유서술 메모",
+    "주석이 이루어지지 않은 모집단 수치"
+  ],
+  "reproducibility": "숫자 재집계는 가능하나 삭제된 원문 없이 의미 주석의 타당성 자체를 재검증할 수는 없다.",
+  "validation": {
+    "recalculation_pass": true,
+    "checks": 27,
+    "source_overlap_40chars_hits": 0,
+    "original_fiction_included": false,
+    "candidate_coverage_tests": {
+      "unreviewed_boundary_rejected": true,
+      "unannotated_sentences_rejected": true,
+      "complete_synthetic_envelope_accepted": true,
+      "omitted_row_rejected": true,
+      "changed_text_after_seal_rejected": true,
+      "invalid_structure_rejected": true,
+      "inconsistent_paragraph_position_rejected": true,
+      "empty_rows_rejected": true
+    }
+  }
+}

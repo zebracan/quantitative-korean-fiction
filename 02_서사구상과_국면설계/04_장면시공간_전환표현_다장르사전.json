@@ -1,0 +1,462 @@
+{
+  "schema": "v63_spacetime_transition_taxonomy_v2",
+  "title": "장면·시공간 전환 표현 다장르 사전 (인간 단편 110편 정식 전수 코딩 귀납)",
+  "plagiarism_policy": "원문 문장 발췌 및 작가·작품명 기재 없이 15자 이하 순수 문법 틀과 추상 [슬롯]·정량 전이 확률만 수록",
+  "human_short_n": 110,
+  "spacetime_transition_distributions": {
+    "work_n": 110,
+    "present_story_span_counts": {
+      "hours_single": 21,
+      "years": 16,
+      "weeks_to_months": 48,
+      "day_to_week": 25
+    },
+    "spatial_archetype_counts": {
+      "M3_multistratum_weave": 70,
+      "M2_multiday_orbit": 35,
+      "M1_ambulatory": 4,
+      "M4_highstakes_chamber": 1
+    },
+    "m4_chamber_trigger_counts": {
+      "with_trigger": 1
+    },
+    "primary_tie_counts": {
+      "nonkin_peer": 48,
+      "kin": 26,
+      "nonkin_work": 29,
+      "stranger": 5,
+      "solo": 2
+    },
+    "delta_T_counts": {
+      "T0_realtime": 350,
+      "T4_analepsis_in": 413,
+      "T5_analepsis_out_advanced": 232,
+      "T3_season_year": 119,
+      "T2_day_week": 450,
+      "T5_analepsis_out_frozen": 138,
+      "T1_ellipsis_hr": 432
+    },
+    "delta_S_counts": {
+      "S1_adj_subspace": 280,
+      "S3_new_macro_locus": 792,
+      "S4_revisit_macro_locus": 677,
+      "S0_same_spot": 269,
+      "S2_transit_road": 116
+    },
+    "cut_form_counts": {
+      "shoe_leather_glue": 404,
+      "hard_ellipsis_lead": 1073,
+      "sensory_hinge": 337,
+      "explicit_break": 320
+    },
+    "cut_strength_counts": {
+      "medium": 870,
+      "strong": 1123,
+      "weak": 141
+    },
+    "quintile_mean_frag_chars_median": {
+      "Q1": 855.5,
+      "Q2": 943.5,
+      "Q3": 992,
+      "Q4": 1047,
+      "Q5": 852.2
+    }
+  },
+  "by_archetype": {
+    "M1_ambulatory": {
+      "work_n": 4,
+      "present_story_span_counts": {
+        "hours_single": 3,
+        "day_to_week": 1
+      },
+      "spatial_archetype_counts": {
+        "M1_ambulatory": 4
+      },
+      "m4_chamber_trigger_counts": {},
+      "primary_tie_counts": {
+        "stranger": 1,
+        "nonkin_work": 1,
+        "nonkin_peer": 1,
+        "kin": 1
+      },
+      "delta_T_counts": {
+        "T1_ellipsis_hr": 15,
+        "T0_realtime": 23,
+        "T4_analepsis_in": 6,
+        "T5_analepsis_out_advanced": 4,
+        "T5_analepsis_out_frozen": 2
+      },
+      "delta_S_counts": {
+        "S2_transit_road": 11,
+        "S3_new_macro_locus": 23,
+        "S4_revisit_macro_locus": 7,
+        "S0_same_spot": 3,
+        "S1_adj_subspace": 6
+      },
+      "cut_form_counts": {
+        "shoe_leather_glue": 24,
+        "sensory_hinge": 8,
+        "hard_ellipsis_lead": 13,
+        "explicit_break": 5
+      },
+      "cut_strength_counts": {
+        "medium": 30,
+        "strong": 16,
+        "weak": 4
+      },
+      "quintile_mean_frag_chars_median": {
+        "Q1": 992.8,
+        "Q2": 1592.5,
+        "Q3": 2046.5,
+        "Q4": 1845.0,
+        "Q5": 980.6
+      }
+    },
+    "M2_multiday_orbit": {
+      "work_n": 35,
+      "present_story_span_counts": {
+        "years": 3,
+        "weeks_to_months": 21,
+        "day_to_week": 11
+      },
+      "spatial_archetype_counts": {
+        "M2_multiday_orbit": 35
+      },
+      "m4_chamber_trigger_counts": {},
+      "primary_tie_counts": {
+        "kin": 8,
+        "nonkin_peer": 15,
+        "nonkin_work": 11,
+        "stranger": 1
+      },
+      "delta_T_counts": {
+        "T0_realtime": 116,
+        "T3_season_year": 18,
+        "T4_analepsis_in": 75,
+        "T5_analepsis_out_frozen": 35,
+        "T2_day_week": 196,
+        "T1_ellipsis_hr": 200,
+        "T5_analepsis_out_advanced": 36
+      },
+      "delta_S_counts": {
+        "S3_new_macro_locus": 207,
+        "S4_revisit_macro_locus": 199,
+        "S0_same_spot": 113,
+        "S2_transit_road": 44,
+        "S1_adj_subspace": 113
+      },
+      "cut_form_counts": {
+        "explicit_break": 93,
+        "hard_ellipsis_lead": 367,
+        "sensory_hinge": 71,
+        "shoe_leather_glue": 145
+      },
+      "cut_strength_counts": {
+        "strong": 334,
+        "medium": 289,
+        "weak": 53
+      },
+      "quintile_mean_frag_chars_median": {
+        "Q1": 840.8,
+        "Q2": 859.6,
+        "Q3": 893.0,
+        "Q4": 852.2,
+        "Q5": 895.4
+      }
+    },
+    "M3_multistratum_weave": {
+      "work_n": 70,
+      "present_story_span_counts": {
+        "hours_single": 18,
+        "years": 13,
+        "weeks_to_months": 27,
+        "day_to_week": 12
+      },
+      "spatial_archetype_counts": {
+        "M3_multistratum_weave": 70
+      },
+      "m4_chamber_trigger_counts": {},
+      "primary_tie_counts": {
+        "nonkin_peer": 31,
+        "nonkin_work": 17,
+        "kin": 17,
+        "stranger": 3,
+        "solo": 2
+      },
+      "delta_T_counts": {
+        "T0_realtime": 202,
+        "T4_analepsis_in": 332,
+        "T5_analepsis_out_advanced": 192,
+        "T3_season_year": 101,
+        "T2_day_week": 253,
+        "T5_analepsis_out_frozen": 101,
+        "T1_ellipsis_hr": 210
+      },
+      "delta_S_counts": {
+        "S1_adj_subspace": 157,
+        "S3_new_macro_locus": 558,
+        "S4_revisit_macro_locus": 469,
+        "S0_same_spot": 147,
+        "S2_transit_road": 60
+      },
+      "cut_form_counts": {
+        "shoe_leather_glue": 228,
+        "hard_ellipsis_lead": 687,
+        "sensory_hinge": 257,
+        "explicit_break": 219
+      },
+      "cut_strength_counts": {
+        "medium": 541,
+        "strong": 768,
+        "weak": 82
+      },
+      "quintile_mean_frag_chars_median": {
+        "Q1": 831.1,
+        "Q2": 935.4,
+        "Q3": 1005.5,
+        "Q4": 1094.6,
+        "Q5": 790.7
+      }
+    },
+    "M4_highstakes_chamber": {
+      "work_n": 1,
+      "present_story_span_counts": {
+        "day_to_week": 1
+      },
+      "spatial_archetype_counts": {
+        "M4_highstakes_chamber": 1
+      },
+      "m4_chamber_trigger_counts": {
+        "with_trigger": 1
+      },
+      "primary_tie_counts": {
+        "nonkin_peer": 1
+      },
+      "delta_T_counts": {
+        "T0_realtime": 9,
+        "T1_ellipsis_hr": 7,
+        "T2_day_week": 1
+      },
+      "delta_S_counts": {
+        "S3_new_macro_locus": 4,
+        "S4_revisit_macro_locus": 2,
+        "S0_same_spot": 6,
+        "S2_transit_road": 1,
+        "S1_adj_subspace": 4
+      },
+      "cut_form_counts": {
+        "shoe_leather_glue": 7,
+        "explicit_break": 3,
+        "hard_ellipsis_lead": 6,
+        "sensory_hinge": 1
+      },
+      "cut_strength_counts": {
+        "medium": 10,
+        "strong": 5,
+        "weak": 2
+      },
+      "quintile_mean_frag_chars_median": {
+        "Q1": 1026.5,
+        "Q2": 1238.2,
+        "Q3": 1454.3,
+        "Q4": 1011,
+        "Q5": 1566
+      }
+    }
+  },
+  "design_implications": {
+    "true_frag_per_10k_p10_p50_p90": [
+      6.4,
+      9.88,
+      15.46
+    ],
+    "max_single_frag_char_pct_p50_p90": [
+      14.5,
+      23.9
+    ],
+    "post_analepsis_immediate_shift_pct_median": 66.7,
+    "post_analepsis_within_3p_shift_pct_median": 83.3,
+    "ellipsis_cut_pct_p10_p50_p90": [
+      23.8,
+      45.5,
+      71.4
+    ],
+    "shoe_leather_glue_pct_p50_p90": [
+      18.2,
+      36.4
+    ],
+    "distinct_macro_loci_per_10k_p10_p50_p90": [
+      2.57,
+      4.41,
+      7.08
+    ],
+    "non_return_ratio_p50": 0.545
+  },
+  "categories": {
+    "PAST_ENTRY": {
+      "description": "과거 시층(T4_analepsis_in) 진입용 추상 문법 틀 (달력 스탬프 단문 회피)",
+      "subgroups": {
+        "E1_event_subordinate": {
+          "note": "단독 명사구 연도 대신 사건·생활 상태 종속절로 진입",
+          "frames": [
+            "[행위]기 전(에/까지만 해도)",
+            "[동작]고 나서부터(는)",
+            "[인물/사물]이 [상태]던 해",
+            "[동작]하던 무렵(에)",
+            "[사건]하던 그해 [계절]",
+            "[행위]었을 때(쯤)",
+            "[동작]기 직전까지"
+          ]
+        },
+        "E2_deictic_scene_landing": {
+          "note": "지시 시간어 뒤에 '~이었다.'로 끊지 않고 동작·공기·풍경에 즉시 착지",
+          "frames": [
+            "그날 밤 [주어]는",
+            "그날 오후 [공간]에는",
+            "그해 [계절] [공간]은",
+            "그 시절 [주어]는",
+            "그 무렵(에/부터)",
+            "당시(만 해도)",
+            "한때 [주어]는",
+            "그때는 미처"
+          ]
+        },
+        "E3_sensory_object_hinge": {
+          "note": "현재 공간의 소리·냄새·빛·물성을 경첩(sensory_hinge)으로 과거 현장에 침투",
+          "frames": [
+            "[감각/소리]가 [과거공간]을 불러왔다",
+            "[현재사물]을 보니 [그날장소]가 겹쳤다",
+            "[냄새/온도] 끝에서 [그해계절]이 떠올랐다",
+            "마지막으로 그 [감각]을 맡은 건",
+            "[상대습관]은 [시절] 그대로였다"
+          ]
+        },
+        "E4_habit_associative": {
+          "note": "반복 습관·연상이나 회고 반추로 시층 이동",
+          "frames": [
+            "[대상]을 볼 때면",
+            "[행위]할 때마다",
+            "돌이켜 보면(은)",
+            "지금 생각해 보면",
+            "기억 속의 [대상/장소]는"
+          ]
+        },
+        "E5_milestone_nominal": {
+          "note": "관계의 첫·끝 사건 기점으로 명사절 진입",
+          "frames": [
+            "처음 [인물/장소]을 본 것은",
+            "마지막으로 [인물]을 만난 건",
+            "[사건]을 알게 된 건",
+            "[인물]이 달라진 건"
+          ]
+        },
+        "E6_ANTI_PATTERN_CALENDAR_STAMP": {
+          "note": "경계 대상: 회상마다 반복하는 단독 달력 스탬프 단문",
+          "avoid_frames": [
+            "[수사] 년 전 [월/계절]이었다.",
+            "[수사] 해 전 [월/계절] 말이었다.",
+            "[수사] 달 전이었다."
+          ],
+          "replacement_rule": "정확한 시기가 필요할 때도 '~이었다.' 단문 종결 대신 구체 사건·동작 술어와 결합한다."
+        }
+      }
+    },
+    "PRESENT_RETURN": {
+      "description": "과거 회상에서 현재로 복귀(T5_analepsis_out) — 기성 110편의 66.7%가 즉시, 83.3%가 3문단 이내 새 시공간으로 전진",
+      "subgroups": {
+        "R5_post_analepsis_advanced_landing": {
+          "note": "핵심 기성 패턴(66.7% 즉시 / 83.3% 3문단 내): 회상 전 멈춘 의자·작업으로 되돌아가지 않고, 이미 시간이 흐르거나 다음 장소로 옮겨진 현재에 착지",
+          "frames": [
+            "[새 장소]에 들어섰을 때는 이미",
+            "이튿날 [공간]에서 [주어]는",
+            "[행위]를 마치고 나와 보니",
+            "[시간경과] 뒤 [새 공간]에는",
+            "문을 열고 나서자 [다른 날씨/빛]이"
+          ]
+        },
+        "R1_sensory_interrupt": {
+          "note": "감상 브리지 없이 현재 공간의 소리·빛·상대 행동으로 즉시 복귀 (복귀 후 1~3문단 내 국면/공간 이동 권장)",
+          "frames": [
+            "[현재소리]에 고개를 들었다",
+            "[물건/빛]이 시야를 끊었다",
+            "[상대이름]이 [현재동작]을 했다",
+            "어느새 [현재대상]이 식어 있었다"
+          ]
+        },
+        "R2_temporal_contrast": {
+          "note": "시차 대비 부사·관형절로 현재 조건 직결",
+          "frames": [
+            "지금은 [현재상태]",
+            "지금 내 앞의 [인물/사물]은",
+            "이제는 [현재변화]",
+            "여기까지 오고 나서야"
+          ]
+        },
+        "R3_gaze_reanchor": {
+          "note": "시선 재고정 동작으로 현재 인물·사물 복귀",
+          "frames": [
+            "다시 눈앞의 [대상]을 보았다",
+            "맞은편에 앉은 [인물]은",
+            "창밖에는 여전히"
+          ]
+        }
+      }
+    },
+    "SCENE_SHIFT": {
+      "description": "현재 시간축 내부의 공간·시간 도약(hard_ellipsis_lead 45.5%, shoe_leather_glue 억제 <=36.4%)",
+      "subgroups": {
+        "S1_spatial_action_entry": {
+          "note": "이동 과정 생략 후 도착·진입 동작으로 다음 거시 장소(S3/S4) 즉시 착지",
+          "frames": [
+            "[장소]에 도착했을 때",
+            "[장소]로 들어서자",
+            "문을 밀고 들어가자",
+            "[장소]에서 내렸을 때",
+            "밖으로 빠져나오자"
+          ]
+        },
+        "S2_prior_action_completion": {
+          "note": "직전 행위 마무리로 다음 국면 연결",
+          "frames": [
+            "[행위]가 끝난 뒤",
+            "[일]을 마치고 나서",
+            "전화를 끊고 나서",
+            "[인물]과 헤어진 뒤"
+          ]
+        },
+        "S3_natural_time_elapsed": {
+          "note": "분 단위 시계 대신 생활 단위 생략 도약(T1/T2/T3)",
+          "frames": [
+            "이튿날 [아침/낮/밤]",
+            "다음 날이 되자",
+            "며칠 뒤 [공간]에서",
+            "얼마 지나지 않아",
+            "그날 밤 [인물]은"
+          ]
+        },
+        "S4_light_weather_shift": {
+          "note": "빛·날씨·영업시간 변화로 경과 암시",
+          "frames": [
+            "해가 질 무렵",
+            "어스름이 깔릴 무렵",
+            "밤이 깊어지자",
+            "밖은 이미 어두웠다",
+            "거리에 불이 하나둘 켜졌다"
+          ]
+        },
+        "S5_section_cold_open": {
+          "note": "구획·빈줄 전환 직후 시간·위치 안내 문장 없이 인물 동작·사물·대사로 바로 열기",
+          "frames": [
+            "[구획 직후 시간표지 없이 즉시 물리 동작 개시]",
+            "[구획 직후 인물 한 마디 대사 직투입]",
+            "[구획 직후 새 공간의 온도·소리·조명 직투입]"
+          ]
+        },
+        "S6_ANTI_PATTERN_SHOE_LEATHER_GLUE": {
+          "note": "경계 대상(기성 중앙 18.2% vs AI 실패 43.5~70.6%): 문 잠그기→계단 내려가기→길 건너기→도착까지 실시간 이동을 전부 따라가는 접착 서술",
+          "replacement_rule": "이동 중 실제 사건·대화·인식 변화가 없다면 이동 과정을 과감히 도려내고 다음 장소의 행위·감각으로 바로 자른다(hard_ellipsis_lead)."
+        }
+      }
+    }
+  }
+}

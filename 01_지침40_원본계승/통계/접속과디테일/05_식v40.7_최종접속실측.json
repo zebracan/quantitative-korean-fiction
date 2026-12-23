@@ -1,0 +1,284 @@
+{
+  "source_sha256": "eee1c90abae917fd1d7c61539464079add6c4793235f678fe488817441dc41c9",
+  "metrics": {
+    "v39_6": {
+      "n_sentence_scanner": 529,
+      "chars_without_inline_footnote_markup": 16021,
+      "sentence_link": 34,
+      "sentence_link_conservative": 24,
+      "sentence_initial_link": 32,
+      "links_per100_sentence": 6.427221172022684,
+      "links_per1000_chars": 2.122214593346233,
+      "conservative_per100_sentence": 4.536862003780718,
+      "conservative_per1000_chars": 1.498033830597341,
+      "types": {
+        "그러자": 5,
+        "마찬가지였다": 1,
+        "그래서": 1,
+        "그러나": 4,
+        "그리하여": 1,
+        "그래도": 3,
+        "대신": 1,
+        "그리고": 1,
+        "그렇다면": 1,
+        "그런데도": 1,
+        "하지만": 3,
+        "그런데": 6,
+        "다만": 1,
+        "그럼": 2,
+        "그래서였다": 1,
+        "그러면서도": 1,
+        "그러다가": 1
+      },
+      "category_candidates": {
+        "anaphoric_reference": 25,
+        "internal": 6,
+        "temporal": 39,
+        "sentence_link": 34,
+        "stance": 4
+      },
+      "inventory_hit_top20": [
+        [
+          "다시",
+          27
+        ],
+        [
+          "그런",
+          7
+        ],
+        [
+          "그렇게",
+          7
+        ],
+        [
+          "그런데",
+          6
+        ],
+        [
+          "그러자",
+          5
+        ],
+        [
+          "그는",
+          5
+        ],
+        [
+          "이번에는",
+          4
+        ],
+        [
+          "대신",
+          4
+        ],
+        [
+          "그러나",
+          4
+        ],
+        [
+          "그래도",
+          3
+        ],
+        [
+          "하지만",
+          3
+        ],
+        [
+          "그러고는",
+          3
+        ],
+        [
+          "우선",
+          2
+        ],
+        [
+          "또",
+          2
+        ],
+        [
+          "때문에",
+          2
+        ],
+        [
+          "그럼",
+          2
+        ],
+        [
+          "하나는",
+          1
+        ],
+        [
+          "그 바람에",
+          1
+        ],
+        [
+          "마찬가지였다",
+          1
+        ],
+        [
+          "그래서",
+          1
+        ]
+      ],
+      "fixed_human_inventory_sentence_link_n": 33,
+      "narrow_ending_candidates": {
+        "within_sentence_connective_go_myeo": 80,
+        "quoted_complement_or_quotative": 83,
+        "auxiliary_or_aspect_modal": 52,
+        "lexical_particle_or_grammaticalized_phrase": 5,
+        "purpose_ending": 5
+      },
+      "narrow_within_sentence_connective_count": 80,
+      "narrow_within_sentence_per100_sentence": 15.122873345935728,
+      "narrow_within_sentence_per1000chars": 4.993446101991137,
+      "geujeya_temporal_only": 0,
+      "footnote_removed_before_split_sentence_n": 529,
+      "footnote_removed_before_split_link_per100": 6.427221172022684
+    },
+    "v40_7": {
+      "n_sentence_scanner": 482,
+      "chars_without_inline_footnote_markup": 14940,
+      "sentence_link": 34,
+      "sentence_link_conservative": 32,
+      "sentence_initial_link": 34,
+      "links_per100_sentence": 7.053941908713693,
+      "links_per1000_chars": 2.2757697456492636,
+      "conservative_per100_sentence": 6.639004149377594,
+      "conservative_per1000_chars": 2.14190093708166,
+      "types": {
+        "그렇다고": 1,
+        "반면": 1,
+        "그러나": 7,
+        "그런데도": 2,
+        "그리하여": 1,
+        "그러면": 3,
+        "그렇지만": 1,
+        "하지만": 4,
+        "그래서": 1,
+        "그런데": 7,
+        "그렇다면": 1,
+        "그래도": 3,
+        "그러니": 1,
+        "대신": 1
+      },
+      "category_candidates": {
+        "temporal": 31,
+        "sentence_link": 34,
+        "anaphoric_reference": 26,
+        "other": 6,
+        "internal": 5,
+        "response": 2,
+        "stance": 2
+      },
+      "inventory_hit_top20": [
+        [
+          "다시",
+          20
+        ],
+        [
+          "그런",
+          8
+        ],
+        [
+          "그는",
+          8
+        ],
+        [
+          "그러나",
+          7
+        ],
+        [
+          "그런데",
+          7
+        ],
+        [
+          "그렇게",
+          5
+        ],
+        [
+          "하지만",
+          4
+        ],
+        [
+          "그렇다고",
+          3
+        ],
+        [
+          "그러면",
+          3
+        ],
+        [
+          "우선",
+          3
+        ],
+        [
+          "그래도",
+          3
+        ],
+        [
+          "이제는",
+          2
+        ],
+        [
+          "이런",
+          2
+        ],
+        [
+          "그러고는",
+          2
+        ],
+        [
+          "그런데도",
+          2
+        ],
+        [
+          "오히려",
+          2
+        ],
+        [
+          "이번에는",
+          2
+        ],
+        [
+          "대신",
+          2
+        ],
+        [
+          "여기까지",
+          2
+        ],
+        [
+          "정작",
+          2
+        ]
+      ],
+      "fixed_human_inventory_sentence_link_n": 34,
+      "narrow_ending_candidates": {
+        "within_sentence_connective_go_myeo": 51,
+        "quoted_complement_or_quotative": 70,
+        "auxiliary_or_aspect_modal": 53,
+        "lexical_particle_or_grammaticalized_phrase": 2,
+        "purpose_ending": 6
+      },
+      "narrow_within_sentence_connective_count": 51,
+      "narrow_within_sentence_per100_sentence": 10.58091286307054,
+      "narrow_within_sentence_per1000chars": 3.4136546184738954,
+      "geujeya_temporal_only": 1,
+      "footnote_removed_before_split_sentence_n": 483,
+      "footnote_removed_before_split_link_per100": 7.0393374741200825
+    }
+  },
+  "limits": [
+    "원고에 따라 장면 역할과 문단 밀도가 달라 동일 빈도가 목표가 아니다.",
+    "v39 주석은 역사적 문맥 판단을 재사용하고 v40은 실제 현재 문맥을 새 판정했다. 동일 작업자/동일 구절의 무작위 신뢰도 실험은 아니다.",
+    "294개 인간 원문 발견표현과 v39 실제 추가3형태만 사용. 새 희귀어를 임의 추가하지 않았다. 전체 한국어 접속 표현의 완전목록은 아니다.",
+    "정작/다시/그제야/인칭대명사 및 ~고/~며를 독립 접속사 합계에 더하지 않았다.",
+    "고/며 좁은 어미 보조 감사는 해당 두 표면 계열만이다. 인용·보조양태·목적어미·어휘/조사를 따로 분리했다. -서/-지만/-니까 등을 망라하는 전체 연결어미 빈도라고 부르지 않는다.",
+    "범주와 분포는 문학성의 승인 조건이 아니다.",
+    "공통분절에서 문장 끝 바로 붙은 [^1]은 그 다음 공백 전 문장부호 판정에 영향을 준다. 각주표지를 먼저 제거한 분절 민감도도 함께 제시한다."
+  ],
+  "formula": {
+    "link_per100": "독립 sentence_link 용례수 / 공통 scanner 문장수 ×100",
+    "link_per1000": "독립 sentence_link 용례수 / 문장 문자열 공백·문장부호 포함, 각주 표지 제외 글자수 ×1000",
+    "conservative": "classification_uncertainty가 있는 링크만 제외하는 분류 민감도. 신뢰구간 아님."
+  }
+}

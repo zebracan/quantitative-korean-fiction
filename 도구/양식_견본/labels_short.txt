@@ -1,0 +1,5 @@
+# 형식: STRUCT subtypes PRIMARY secondary ds | 문장_첫머리
+# S/E/J/M/F , subtypes=- 또는 e/a/q 등 , ds=y/n
+S - EV - n | 첫 번째 서술 문장의 앞머리.
+E q IN - n | 두 번째 문장의 앞머리.
+S - DI - y | “대사 문장의 앞머리.”

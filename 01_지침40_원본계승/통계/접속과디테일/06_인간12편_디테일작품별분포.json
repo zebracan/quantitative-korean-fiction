@@ -1,0 +1,858 @@
+{
+  "human12_per_work": [
+    {
+      "work": "W01",
+      "title": "기준단편_W01",
+      "author": "기준작가_B",
+      "body_chars": 16583,
+      "family_n": 65,
+      "family_per10k": 39.196767774226615,
+      "occurrence_n": 95,
+      "single_occurrence_family_n": 44,
+      "repeated_property_family_n": 21,
+      "multi_episode_family_n": 21,
+      "single_fraction": 0.676923076923077,
+      "type_family_n_multilabel": {
+        "E": 10,
+        "H": 8,
+        "V": 11,
+        "B": 15,
+        "T": 14,
+        "O": 7
+      },
+      "plot_relation_n": {
+        "주변병행": 6,
+        "관계조건": 27,
+        "정보갱신": 22,
+        "인과고리": 10
+      },
+      "function_occurrence_tuple_n": {
+        "LIFE": 11,
+        "RELATION": 25,
+        "EVIDENCE": 42,
+        "ORIENTATION": 4,
+        "ASSOCIATION": 12,
+        "ANALOGY": 10,
+        "TASK": 2
+      },
+      "reuse_occurrence_tuple_n": {
+        "first": 72,
+        "reinterpret": 15,
+        "repurpose": 5,
+        "separated_repeat": 14
+      },
+      "attention_union_chars": 11447,
+      "attention_union_fraction": 0.6902852318639571,
+      "family_attention_sum_not_union": 11556,
+      "property_recurrence_gap_fraction": {
+        "n": 30,
+        "min": 0.0,
+        "p10": 0.0006633299161792197,
+        "median": 0.0871374298980884,
+        "p90": 0.3582584574564313,
+        "max": 0.8252427184466019,
+        "mean": 0.14945828056845364
+      },
+      "late_first_family_fraction": 0.16923076923076924,
+      "last20_return_family_n": 9,
+      "ambiguous_A_joint_use_n": 4
+    },
+    {
+      "work": "W02",
+      "title": "기준단편_W02",
+      "author": "기준작가_A",
+      "body_chars": 22232,
+      "family_n": 90,
+      "family_per10k": 40.48218783735157,
+      "occurrence_n": 143,
+      "single_occurrence_family_n": 54,
+      "repeated_property_family_n": 36,
+      "multi_episode_family_n": 36,
+      "single_fraction": 0.6,
+      "type_family_n_multilabel": {
+        "V": 15,
+        "H": 15,
+        "B": 20,
+        "E": 17,
+        "O": 15,
+        "T": 8
+      },
+      "plot_relation_n": {
+        "정보갱신": 25,
+        "관계조건": 40,
+        "주변병행": 21,
+        "인과고리": 4
+      },
+      "function_occurrence_tuple_n": {
+        "ASSOCIATION": 15,
+        "EVIDENCE": 49,
+        "RELATION": 23,
+        "ANALOGY": 35,
+        "TASK": 5,
+        "ORIENTATION": 22,
+        "LIFE": 19
+      },
+      "reuse_occurrence_tuple_n": {
+        "first": 109,
+        "separated_repeat": 35,
+        "repurpose": 6,
+        "reinterpret": 18
+      },
+      "attention_union_chars": 16479,
+      "attention_union_fraction": 0.7412288593019072,
+      "family_attention_sum_not_union": 16720,
+      "property_recurrence_gap_fraction": {
+        "n": 53,
+        "min": 0.0,
+        "p10": 0.011694854264123786,
+        "median": 0.12823857502698813,
+        "p90": 0.529372076286434,
+        "max": 0.8236775818639799,
+        "mean": 0.19952711373033602
+      },
+      "late_first_family_fraction": 0.14444444444444443,
+      "last20_return_family_n": 16,
+      "ambiguous_A_joint_use_n": 5
+    },
+    {
+      "work": "W04",
+      "title": "기준단편_W04",
+      "author": "기준작가_A",
+      "body_chars": 21219,
+      "family_n": 164,
+      "family_per10k": 77.28922192374759,
+      "occurrence_n": 183,
+      "single_occurrence_family_n": 149,
+      "repeated_property_family_n": 15,
+      "multi_episode_family_n": 15,
+      "single_fraction": 0.9085365853658537,
+      "type_family_n_multilabel": {
+        "E": 13,
+        "H": 45,
+        "V": 33,
+        "T": 19,
+        "B": 36,
+        "O": 18
+      },
+      "plot_relation_n": {
+        "주변병행": 15,
+        "정보갱신": 29,
+        "관계조건": 70,
+        "인과고리": 50
+      },
+      "function_occurrence_tuple_n": {
+        "ORIENTATION": 19,
+        "EVIDENCE": 28,
+        "RELATION": 59,
+        "ASSOCIATION": 28,
+        "TASK": 13,
+        "LIFE": 31,
+        "ANALOGY": 5
+      },
+      "reuse_occurrence_tuple_n": {
+        "first": 164,
+        "separated_repeat": 11,
+        "reinterpret": 6,
+        "repurpose": 2
+      },
+      "attention_union_chars": 13860,
+      "attention_union_fraction": 0.6531881804043546,
+      "family_attention_sum_not_union": 15246,
+      "property_recurrence_gap_fraction": {
+        "n": 19,
+        "min": 0.00895423912531222,
+        "p10": 0.01795560582496819,
+        "median": 0.22960554220274282,
+        "p90": 0.7070078703049154,
+        "max": 0.8857627597907536,
+        "mean": 0.28005685073705044
+      },
+      "late_first_family_fraction": 0.18902439024390244,
+      "last20_return_family_n": 4,
+      "ambiguous_A_joint_use_n": 0
+    },
+    {
+      "work": "W05",
+      "title": "기준단편_W05",
+      "author": "기준작가_C",
+      "body_chars": 30428,
+      "family_n": 140,
+      "family_per10k": 46.01025371368477,
+      "occurrence_n": 252,
+      "single_occurrence_family_n": 89,
+      "repeated_property_family_n": 51,
+      "multi_episode_family_n": 51,
+      "single_fraction": 0.6357142857142857,
+      "type_family_n_multilabel": {
+        "V": 27,
+        "E": 7,
+        "B": 33,
+        "H": 15,
+        "O": 40,
+        "T": 18
+      },
+      "plot_relation_n": {
+        "인과고리": 63,
+        "관계조건": 42,
+        "주변병행": 12,
+        "정보갱신": 23
+      },
+      "function_occurrence_tuple_n": {
+        "RELATION": 56,
+        "EVIDENCE": 114,
+        "ORIENTATION": 5,
+        "TASK": 97,
+        "LIFE": 15,
+        "ANALOGY": 7,
+        "ASSOCIATION": 6
+      },
+      "reuse_occurrence_tuple_n": {
+        "first": 140,
+        "separated_repeat": 89,
+        "reinterpret": 6,
+        "local_continue": 48,
+        "residue": 11,
+        "repurpose": 6
+      },
+      "attention_union_chars": 21307,
+      "attention_union_fraction": 0.7002431970553438,
+      "family_attention_sum_not_union": 23747,
+      "property_recurrence_gap_fraction": {
+        "n": 112,
+        "min": 0.0,
+        "p10": 0.010089391350072302,
+        "median": 0.08413303536216643,
+        "p90": 0.3831996845011174,
+        "max": 0.8839555672406993,
+        "mean": 0.16045577146988677
+      },
+      "late_first_family_fraction": 0.1357142857142857,
+      "last20_return_family_n": 21,
+      "ambiguous_A_joint_use_n": 26
+    },
+    {
+      "work": "W06",
+      "title": "기준단편_W06",
+      "author": "기준작가_C",
+      "body_chars": 23774,
+      "family_n": 146,
+      "family_per10k": 61.41162614621014,
+      "occurrence_n": 178,
+      "single_occurrence_family_n": 128,
+      "repeated_property_family_n": 18,
+      "multi_episode_family_n": 18,
+      "single_fraction": 0.8767123287671232,
+      "type_family_n_multilabel": {
+        "V": 34,
+        "H": 23,
+        "B": 18,
+        "T": 27,
+        "E": 14,
+        "O": 30
+      },
+      "plot_relation_n": {
+        "정보갱신": 21,
+        "관계조건": 43,
+        "주변병행": 5,
+        "인과고리": 77
+      },
+      "function_occurrence_tuple_n": {
+        "EVIDENCE": 56,
+        "ASSOCIATION": 15,
+        "RELATION": 34,
+        "ORIENTATION": 6,
+        "ANALOGY": 12,
+        "TASK": 40,
+        "LIFE": 19
+      },
+      "reuse_occurrence_tuple_n": {
+        "first": 146,
+        "separated_repeat": 22,
+        "reinterpret": 3,
+        "local_continue": 4,
+        "residue": 4,
+        "repurpose": 3
+      },
+      "attention_union_chars": 15246,
+      "attention_union_fraction": 0.6412888028939178,
+      "family_attention_sum_not_union": 15654,
+      "property_recurrence_gap_fraction": {
+        "n": 32,
+        "min": 0.005131656431395642,
+        "p10": 0.011314881803651047,
+        "median": 0.10092958694372003,
+        "p90": 0.604273576175654,
+        "max": 0.8595103895011357,
+        "mean": 0.21705171616051147
+      },
+      "late_first_family_fraction": 0.1643835616438356,
+      "last20_return_family_n": 10,
+      "ambiguous_A_joint_use_n": 1
+    },
+    {
+      "work": "W07",
+      "title": "기준단편_W07",
+      "author": "기준작가_E",
+      "body_chars": 14623,
+      "family_n": 102,
+      "family_per10k": 69.75312863297545,
+      "occurrence_n": 112,
+      "single_occurrence_family_n": 93,
+      "repeated_property_family_n": 9,
+      "multi_episode_family_n": 9,
+      "single_fraction": 0.9117647058823529,
+      "type_family_n_multilabel": {
+        "T": 5,
+        "E": 6,
+        "V": 27,
+        "B": 20,
+        "H": 33,
+        "O": 11
+      },
+      "plot_relation_n": {
+        "인과고리": 41,
+        "관계조건": 40,
+        "정보갱신": 20,
+        "주변병행": 1
+      },
+      "function_occurrence_tuple_n": {
+        "ASSOCIATION": 16,
+        "ORIENTATION": 12,
+        "ANALOGY": 1,
+        "EVIDENCE": 16,
+        "RELATION": 53,
+        "LIFE": 6,
+        "TASK": 8
+      },
+      "reuse_occurrence_tuple_n": {
+        "first": 102,
+        "separated_repeat": 5,
+        "reinterpret": 3,
+        "residue": 2
+      },
+      "attention_union_chars": 8703,
+      "attention_union_fraction": 0.5951583122478288,
+      "family_attention_sum_not_union": 8778,
+      "property_recurrence_gap_fraction": {
+        "n": 10,
+        "min": 0.0984066197086781,
+        "p10": 0.0984066197086781,
+        "median": 0.3155987143540997,
+        "p90": 0.4981194009437188,
+        "max": 0.8258223346782466,
+        "mean": 0.3484373931477809
+      },
+      "late_first_family_fraction": 0.23529411764705882,
+      "last20_return_family_n": 6,
+      "ambiguous_A_joint_use_n": 0
+    },
+    {
+      "work": "W08",
+      "title": "기준단편_W08",
+      "author": "기준작가_E",
+      "body_chars": 19702,
+      "family_n": 138,
+      "family_per10k": 70.04365039082327,
+      "occurrence_n": 150,
+      "single_occurrence_family_n": 126,
+      "repeated_property_family_n": 12,
+      "multi_episode_family_n": 12,
+      "single_fraction": 0.9130434782608695,
+      "type_family_n_multilabel": {
+        "H": 52,
+        "V": 30,
+        "T": 11,
+        "B": 19,
+        "E": 13,
+        "O": 13
+      },
+      "plot_relation_n": {
+        "인과고리": 49,
+        "정보갱신": 6,
+        "관계조건": 76,
+        "주변병행": 7
+      },
+      "function_occurrence_tuple_n": {
+        "RELATION": 68,
+        "EVIDENCE": 15,
+        "LIFE": 16,
+        "ASSOCIATION": 23,
+        "ORIENTATION": 13,
+        "TASK": 14,
+        "ANALOGY": 1
+      },
+      "reuse_occurrence_tuple_n": {
+        "first": 138,
+        "repurpose": 1,
+        "separated_repeat": 10,
+        "reinterpret": 1
+      },
+      "attention_union_chars": 12452,
+      "attention_union_fraction": 0.6320170541061821,
+      "family_attention_sum_not_union": 12743,
+      "property_recurrence_gap_fraction": {
+        "n": 12,
+        "min": 0.03715358846817582,
+        "p10": 0.07750482184549792,
+        "median": 0.23956958684397522,
+        "p90": 0.3095624809663993,
+        "max": 0.48857983961019186,
+        "mean": 0.2356825026224072
+      },
+      "late_first_family_fraction": 0.14492753623188406,
+      "last20_return_family_n": 7,
+      "ambiguous_A_joint_use_n": 0
+    },
+    {
+      "work": "W09",
+      "title": "기준단편_W09",
+      "author": "기준작가_F",
+      "body_chars": 17309,
+      "family_n": 117,
+      "family_per10k": 67.5948928303195,
+      "occurrence_n": 131,
+      "single_occurrence_family_n": 106,
+      "repeated_property_family_n": 11,
+      "multi_episode_family_n": 11,
+      "single_fraction": 0.905982905982906,
+      "type_family_n_multilabel": {
+        "E": 14,
+        "T": 11,
+        "O": 24,
+        "B": 38,
+        "H": 20,
+        "V": 10
+      },
+      "plot_relation_n": {
+        "정보갱신": 32,
+        "주변병행": 11,
+        "관계조건": 60,
+        "인과고리": 14
+      },
+      "function_occurrence_tuple_n": {
+        "ORIENTATION": 10,
+        "LIFE": 18,
+        "TASK": 8,
+        "EVIDENCE": 46,
+        "RELATION": 45,
+        "ASSOCIATION": 2,
+        "ANALOGY": 8
+      },
+      "reuse_occurrence_tuple_n": {
+        "first": 117,
+        "separated_repeat": 8,
+        "local_continue": 6,
+        "repurpose": 3,
+        "residue": 3
+      },
+      "attention_union_chars": 10126,
+      "attention_union_fraction": 0.5850135767519787,
+      "family_attention_sum_not_union": 10164,
+      "property_recurrence_gap_fraction": {
+        "n": 14,
+        "min": 0.004101912299959559,
+        "p10": 0.01721647697729505,
+        "median": 0.06256860592755215,
+        "p90": 0.3406320411346698,
+        "max": 0.8534288520422901,
+        "mean": 0.2139927205500029
+      },
+      "late_first_family_fraction": 0.20512820512820512,
+      "last20_return_family_n": 4,
+      "ambiguous_A_joint_use_n": 0
+    },
+    {
+      "work": "W11",
+      "title": "기준단편_W11",
+      "author": "기준작가_A",
+      "body_chars": 20122,
+      "family_n": 138,
+      "family_per10k": 68.58165192326807,
+      "occurrence_n": 159,
+      "single_occurrence_family_n": 122,
+      "repeated_property_family_n": 16,
+      "multi_episode_family_n": 16,
+      "single_fraction": 0.8840579710144928,
+      "type_family_n_multilabel": {
+        "T": 19,
+        "O": 17,
+        "V": 34,
+        "E": 10,
+        "B": 23,
+        "H": 35
+      },
+      "plot_relation_n": {
+        "관계조건": 114,
+        "주변병행": 15,
+        "인과고리": 7,
+        "정보갱신": 2
+      },
+      "function_occurrence_tuple_n": {
+        "ASSOCIATION": 19,
+        "TASK": 13,
+        "EVIDENCE": 57,
+        "ORIENTATION": 15,
+        "LIFE": 9,
+        "RELATION": 40,
+        "ANALOGY": 6
+      },
+      "reuse_occurrence_tuple_n": {
+        "first": 138,
+        "separated_repeat": 16,
+        "reinterpret": 2,
+        "repurpose": 2,
+        "residue": 1
+      },
+      "attention_union_chars": 12406,
+      "attention_union_fraction": 0.6165391114203359,
+      "family_attention_sum_not_union": 12876,
+      "property_recurrence_gap_fraction": {
+        "n": 21,
+        "min": 0.01023755093927045,
+        "p10": 0.01590299175032303,
+        "median": 0.0616737898817215,
+        "p90": 0.972120067587715,
+        "max": 0.9916012324818606,
+        "mean": 0.26237333219740533
+      },
+      "late_first_family_fraction": 0.2391304347826087,
+      "last20_return_family_n": 7,
+      "ambiguous_A_joint_use_n": 0
+    },
+    {
+      "work": "W12",
+      "title": "기준단편_W12",
+      "author": "기준작가_G",
+      "body_chars": 28799,
+      "family_n": 175,
+      "family_per10k": 60.76599881940345,
+      "occurrence_n": 220,
+      "single_occurrence_family_n": 143,
+      "repeated_property_family_n": 32,
+      "multi_episode_family_n": 32,
+      "single_fraction": 0.8171428571428572,
+      "type_family_n_multilabel": {
+        "V": 44,
+        "B": 29,
+        "O": 25,
+        "H": 44,
+        "E": 19,
+        "T": 14
+      },
+      "plot_relation_n": {
+        "주변병행": 29,
+        "관계조건": 72,
+        "정보갱신": 11,
+        "인과고리": 63
+      },
+      "function_occurrence_tuple_n": {
+        "ORIENTATION": 16,
+        "ASSOCIATION": 18,
+        "TASK": 50,
+        "LIFE": 23,
+        "EVIDENCE": 69,
+        "ANALOGY": 13,
+        "RELATION": 42
+      },
+      "reuse_occurrence_tuple_n": {
+        "first": 175,
+        "separated_repeat": 18,
+        "local_continue": 11,
+        "residue": 8,
+        "reinterpret": 14,
+        "repurpose": 5
+      },
+      "attention_union_chars": 17145,
+      "attention_union_fraction": 0.5953331712906698,
+      "family_attention_sum_not_union": 17631,
+      "property_recurrence_gap_fraction": {
+        "n": 45,
+        "min": 0.005069620472933088,
+        "p10": 0.010000347234278967,
+        "median": 0.19667349560748637,
+        "p90": 0.6062363276502656,
+        "max": 0.7980832667800966,
+        "mean": 0.26431704804564976
+      },
+      "late_first_family_fraction": 0.18285714285714286,
+      "last20_return_family_n": 16,
+      "ambiguous_A_joint_use_n": 7
+    },
+    {
+      "work": "W13",
+      "title": "기준단편_W13",
+      "author": "기준작가_H",
+      "body_chars": 17107,
+      "family_n": 109,
+      "family_per10k": 63.716607236803654,
+      "occurrence_n": 132,
+      "single_occurrence_family_n": 92,
+      "repeated_property_family_n": 17,
+      "multi_episode_family_n": 17,
+      "single_fraction": 0.8440366972477065,
+      "type_family_n_multilabel": {
+        "V": 40,
+        "B": 11,
+        "E": 5,
+        "H": 18,
+        "O": 18,
+        "T": 17
+      },
+      "plot_relation_n": {
+        "인과고리": 37,
+        "정보갱신": 31,
+        "관계조건": 36,
+        "주변병행": 5
+      },
+      "function_occurrence_tuple_n": {
+        "EVIDENCE": 55,
+        "RELATION": 40,
+        "ORIENTATION": 3,
+        "TASK": 12,
+        "LIFE": 3,
+        "ASSOCIATION": 20,
+        "ANALOGY": 5
+      },
+      "reuse_occurrence_tuple_n": {
+        "first": 109,
+        "separated_repeat": 17,
+        "local_continue": 6,
+        "reinterpret": 4,
+        "repurpose": 2
+      },
+      "attention_union_chars": 11256,
+      "attention_union_fraction": 0.6579762670251944,
+      "family_attention_sum_not_union": 11431,
+      "property_recurrence_gap_fraction": {
+        "n": 23,
+        "min": 0.0,
+        "p10": 0.02145320628982288,
+        "median": 0.2097971590576957,
+        "p90": 0.6563395101420472,
+        "max": 0.6811831414041036,
+        "mean": 0.28309794363354945
+      },
+      "late_first_family_fraction": 0.23853211009174313,
+      "last20_return_family_n": 9,
+      "ambiguous_A_joint_use_n": 0
+    },
+    {
+      "work": "W14",
+      "title": "기준단편_W14",
+      "author": "기준작가_E",
+      "body_chars": 45765,
+      "family_n": 263,
+      "family_per10k": 57.46749699552059,
+      "occurrence_n": 304,
+      "single_occurrence_family_n": 233,
+      "repeated_property_family_n": 30,
+      "multi_episode_family_n": 30,
+      "single_fraction": 0.8859315589353612,
+      "type_family_n_multilabel": {
+        "V": 60,
+        "H": 78,
+        "T": 14,
+        "E": 31,
+        "B": 39,
+        "O": 41
+      },
+      "plot_relation_n": {
+        "관계조건": 118,
+        "주변병행": 30,
+        "정보갱신": 20,
+        "인과고리": 95
+      },
+      "function_occurrence_tuple_n": {
+        "RELATION": 118,
+        "ASSOCIATION": 32,
+        "ORIENTATION": 61,
+        "ANALOGY": 3,
+        "TASK": 40,
+        "EVIDENCE": 28,
+        "LIFE": 22
+      },
+      "reuse_occurrence_tuple_n": {
+        "first": 263,
+        "reinterpret": 12,
+        "separated_repeat": 19,
+        "residue": 2,
+        "repurpose": 2,
+        "local_continue": 6
+      },
+      "attention_union_chars": 25636,
+      "attention_union_fraction": 0.5601660657707855,
+      "family_attention_sum_not_union": 26165,
+      "property_recurrence_gap_fraction": {
+        "n": 41,
+        "min": 0.0,
+        "p10": 0.0028405987108052005,
+        "median": 0.03126843657817109,
+        "p90": 0.43638151425762045,
+        "max": 0.5689719217742817,
+        "mean": 0.1143045196430332
+      },
+      "late_first_family_fraction": 0.17110266159695817,
+      "last20_return_family_n": 7,
+      "ambiguous_A_joint_use_n": 0
+    }
+  ],
+  "human12_comparison": {
+    "family_per10k": {
+      "candidate": 68.4889622699199,
+      "twelve_equal_work_distribution": {
+        "n": 12,
+        "min": 39.196767774226615,
+        "p10": 40.48218783735157,
+        "median": 62.5641166915069,
+        "p90": 69.75312863297545,
+        "max": 77.28922192374759,
+        "mean": 60.192790352027885
+      },
+      "equal_author_distribution": {
+        "n": 7,
+        "min": 39.196767774226615,
+        "p10": 39.196767774226615,
+        "median": 62.117687228122406,
+        "p90": 65.75475867310644,
+        "max": 67.5948928303195,
+        "mean": 58.97966464170422
+      }
+    },
+    "single_fraction": {
+      "candidate": 0.7589285714285714,
+      "twelve_equal_work_distribution": {
+        "n": 12,
+        "min": 0.6,
+        "p10": 0.6357142857142857,
+        "median": 0.880385149890808,
+        "p90": 0.9085365853658537,
+        "max": 0.9130434782608695,
+        "mean": 0.8216538709364072
+      },
+      "equal_author_distribution": {
+        "n": 7,
+        "min": 0.676923076923077,
+        "p10": 0.676923076923077,
+        "median": 0.8171428571428572,
+        "p90": 0.9035799143595279,
+        "max": 0.905982905982906,
+        "mean": 0.8144871825271754
+      }
+    },
+    "attention_union_fraction": {
+      "candidate": 0.792148229682627,
+      "twelve_equal_work_distribution": {
+        "n": 12,
+        "min": 0.5601660657707855,
+        "p10": 0.5850135767519787,
+        "median": 0.63665292850005,
+        "p90": 0.6902852318639571,
+        "max": 0.7412288593019072,
+        "mean": 0.6390364858443713
+      },
+      "equal_author_distribution": {
+        "n": 7,
+        "min": 0.5850135767519787,
+        "p10": 0.5850135767519787,
+        "median": 0.6579762670251944,
+        "p90": 0.6707659999746307,
+        "max": 0.6902852318639571,
+        "mean": 0.6379247773319374
+      }
+    },
+    "late_first_family_fraction": {
+      "candidate": 0.16071428571428573,
+      "twelve_equal_work_distribution": {
+        "n": 12,
+        "min": 0.1357142857142857,
+        "p10": 0.14444444444444443,
+        "median": 0.1769799022270505,
+        "p90": 0.23529411764705882,
+        "max": 0.2391304347826087,
+        "mean": 0.18498080496773653
+      },
+      "equal_author_distribution": {
+        "n": 7,
+        "min": 0.15004892367906064,
+        "p10": 0.15004892367906064,
+        "median": 0.18377477182530036,
+        "p90": 0.20512820512820512,
+        "max": 0.23853211009174313,
+        "mean": 0.18863404942417236
+      }
+    },
+    "mean_normalized_gap": {
+      "candidate": 0.17656918592526738,
+      "twelve_equal_work_distribution": {
+        "n": 12,
+        "min": 0.1143045196430332,
+        "p10": 0.14945828056845364,
+        "median": 0.22636710939145932,
+        "p90": 0.28005685073705044,
+        "max": 0.3484373931477809,
+        "mean": 0.22739626604217225
+      }
+    }
+  },
+  "historical_v39_review_limits_not_all_human12_limits": [
+    "전편 한 명 수동 주석의 유한 조작적 census. 모든 가능한 독해의 완전 목록이라는 뜻이 아니다.",
+    "같은 명사의 재출현을 가족 재관여로 세지 않음. 주체·구체속성·시간층을 고려.",
+    "독립 story A 분절은 수행하지 않았다. 정보/관계/핵심사건 범주는 서열거리 아니며 intervening_A_units는 null.",
+    "관심범위는 실제 완결 문장/절 최소 범위. 일부 복합 행동은 문장 전체에 해당. 인간12/v37/v38과 명목 프로토콜은 같지만 속성 입도와 폭은 독립 재보정 안 됨.",
+    "v38 수치를 이미 읽은 비맹검 재사용 검토. 목표 수치를 정하지 않았고 이번 수치는 주석 봉인 후 계산.",
+    "인간12는 기존 기록 재사용이며 새 인간 작품 완독 0. 수치로 몰입·여운·문장력 승인 불가.",
+    "observed_joint의 a는 해당 occurrence의 선두형으로 기록. a_types 전체와 U 전체의 모든 가능한 조합을 관찰했다고 추론하지 않음.",
+    "episode_id는 주석 식별자이며 동일 과거 사건의 회수는 modality로 표시; 별개 현실 사건 수로 사용하지 않음.",
+    "No paragraph F reannotation here. Sentence role review is a separate reviewers output.",
+    "Human12 reused verbatim from v38 metric file with chained hashes, not freshly counted or reread."
+  ],
+  "candidate_v39_6_only": {
+    "body_chars": 16353,
+    "body_p_n": 201,
+    "family_n": 112,
+    "family_per10k": 68.4889622699199,
+    "occurrence_n": 151,
+    "single_occurrence_family_n": 85,
+    "repeated_property_family_n": 27,
+    "single_fraction": 0.7589285714285714,
+    "attention_union_chars": 12954,
+    "attention_union_fraction": 0.792148229682627,
+    "family_attention_sum_not_union": 13277,
+    "type_family_n_multilabel": {
+      "H": 78,
+      "O": 52,
+      "E": 21,
+      "B": 26,
+      "V": 28,
+      "T": 31
+    },
+    "function_occurrence_n_multilabel": {
+      "ORIENTATION": 12,
+      "RELATION": 117,
+      "LIFE": 61,
+      "TASK": 51,
+      "EVIDENCE": 21,
+      "ASSOCIATION": 7
+    },
+    "reuse_occurrence_n_multilabel": {
+      "first": 112,
+      "reinterpret": 9,
+      "separated_repeat": 17,
+      "residue": 8,
+      "local_repeat": 3,
+      "repurpose": 2
+    },
+    "property_recurrence_gap_fraction": {
+      "n": 39,
+      "min": 0.006298538494465847,
+      "p10": 0.011312908946370697,
+      "median": 0.09802482724882285,
+      "p90": 0.49899101082370206,
+      "max": 0.6610407876230661,
+      "mean": 0.17656918592526738
+    },
+    "late_first_family_fraction": 0.16071428571428573,
+    "last20_return_family_n": 12
+  },
+  "warning": "v39.6 candidate values are NOT final v40.7 measurements. v40.7 has only selected detail continuity audit. Within human12_comparison, candidate fields refer only to v39.6. Historical no-A-segmentation limits describe that candidate audit; human12 A units are retained separately in file07."
+}

@@ -1,0 +1,4 @@
+MAIN 핵심 사건 한 줄 요약
+FAM F01 | O | 구체 사물 속성 | 동일성 기준 | 관계조건 | 장면 내 작동 이유
+- LIFE #0001
+- EVIDENCE:separated_repeat #0015[앞말~뒷말]

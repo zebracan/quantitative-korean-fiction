@@ -1,0 +1,24 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Secrets & local environment
+.env
+.env.*
+*.key
+*.pem
+
+# Local drafts, volatile research downloads, and personal outputs
+작업실/*
+!작업실/.gitkeep
+05_자료수집지침/도구/_tmp_sessions/
+*.tmp
+*.log
+
+# OS / Editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

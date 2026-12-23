@@ -1,0 +1,212 @@
+{
+  "sha256": "eee1c90abae917fd1d7c61539464079add6c4793235f678fe488817441dc41c9",
+  "scope": "eight deliberately selected continuity/detail groups from root whole reading, NOT exhaustive all-detail frequency census or new human genre baseline",
+  "position_denominator": "narrative source text before footnote, including title/separators/newlines, normalized identically within this manuscript only",
+  "chronology": "narrative presentation distance, not elapsed fictional time",
+  "judgment": "checks preparation, use, recurrence/expansion and independent character purpose; does not certify optimal detail ratios",
+  "groups": [
+    {
+      "id": "D01",
+      "detail": "천문표의 개정·펼치는 도판",
+      "type": "연구 산출물/감각적 사용",
+      "plot_distance_qualitative": "본줄거리와 밀접",
+      "grouping_note": "같은 연구·판본 계열. 각 장소의 실제 책 한 권이 모두 동일 개체라는 뜻은 아님",
+      "appearances": [
+        {
+          "offset": 878,
+          "fraction_of_narrative_characters": 0.0562,
+          "line": 29
+        },
+        {
+          "offset": 3339,
+          "fraction_of_narrative_characters": 0.2136,
+          "line": 67
+        },
+        {
+          "offset": 13233,
+          "fraction_of_narrative_characters": 0.8467,
+          "line": 321
+        },
+        {
+          "offset": 14406,
+          "fraction_of_narrative_characters": 0.9217,
+          "line": 353
+        }
+      ],
+      "narrative_gap_first_to_last_chars": 13528,
+      "function_change": "성과의 자부심→다른 사람에게 실제 필요한 일→파손 위험→퇴장 때 아이작의 관심 회상"
+    },
+    {
+      "id": "D02",
+      "detail": "모렐의 시력과 글씨 크기",
+      "type": "몸/작업 습관",
+      "plot_distance_qualitative": "본줄거리와 인접",
+      "grouping_note": "서로를 배려하는 같은 특성의 재등장",
+      "appearances": [
+        {
+          "offset": 190,
+          "fraction_of_narrative_characters": 0.0122,
+          "line": 9
+        },
+        {
+          "offset": 2084,
+          "fraction_of_narrative_characters": 0.1333,
+          "line": 47
+        },
+        {
+          "offset": 3802,
+          "fraction_of_narrative_characters": 0.2433,
+          "line": 73
+        }
+      ],
+      "narrative_gap_first_to_last_chars": 3612,
+      "function_change": "고트프리트의 배려→협업의 마찰→친구에게 자랑하고 싶은 마음"
+    },
+    {
+      "id": "D03",
+      "detail": "손님방에서 이어지는 독서와 고친 창",
+      "type": "공유 생활/계속되는 주변 일화",
+      "plot_distance_qualitative": "연구와 관련되나 주사건 밖의 생활",
+      "grouping_note": "하나의 일화 묶음으로 셈. 마지막 반복 읽기는 동일 행위의 재등장이 아니라 앞 일화의 새 구체화",
+      "appearances": [
+        {
+          "offset": 3921,
+          "fraction_of_narrative_characters": 0.2509,
+          "line": 77
+        },
+        {
+          "offset": 7469,
+          "fraction_of_narrative_characters": 0.4779,
+          "line": 171
+        },
+        {
+          "offset": 7821,
+          "fraction_of_narrative_characters": 0.5004,
+          "line": 175
+        },
+        {
+          "offset": 15343,
+          "fraction_of_narrative_characters": 0.9817,
+          "line": 365
+        },
+        {
+          "offset": 15454,
+          "fraction_of_narrative_characters": 0.9888,
+          "line": 367
+        }
+      ],
+      "narrative_gap_first_to_last_chars": 11533,
+      "function_change": "방문 습관→둘이 머무는 밤→다음 방문 약속→현재에 떠오른 과거 기억→함께 돌아가고 싶은 마음"
+    },
+    {
+      "id": "D04",
+      "detail": "피에르의 연구와 루카스의 읽기",
+      "type": "조연의 독립 목적/관계",
+      "plot_distance_qualitative": "본줄거리와 인접",
+      "grouping_note": "원고는 두 교수 천문표 및 아이작 방법 종이와 구분",
+      "appearances": [
+        {
+          "offset": 8132,
+          "fraction_of_narrative_characters": 0.5203,
+          "line": 183
+        },
+        {
+          "offset": 8213,
+          "fraction_of_narrative_characters": 0.5255,
+          "line": 187
+        },
+        {
+          "offset": 11995,
+          "fraction_of_narrative_characters": 0.7675,
+          "line": 287
+        }
+      ],
+      "narrative_gap_first_to_last_chars": 3863,
+      "function_change": "옛 동료의 관심을 얻고 싶음→알아주는 관계→기계 앞에서 자기 연구를 계속함"
+    },
+    {
+      "id": "D05",
+      "detail": "관측자가 남긴 기록",
+      "type": "조연의 물음/누락된 정보",
+      "plot_distance_qualitative": "새 계산의 쓰임과 직접 관련",
+      "grouping_note": "후반에 등장한 물음의 짧은 지연 회상. 앞부분 복선이었다고 주장하지 않음",
+      "appearances": [
+        {
+          "offset": 12186,
+          "fraction_of_narrative_characters": 0.7797,
+          "line": 289
+        },
+        {
+          "offset": 12328,
+          "fraction_of_narrative_characters": 0.7888,
+          "line": 291
+        },
+        {
+          "offset": 15020,
+          "fraction_of_narrative_characters": 0.961,
+          "line": 363
+        }
+      ],
+      "narrative_gap_first_to_last_chars": 2834,
+      "function_change": "계산을 청함→미셸의 과거 선별 습관→기계가 돌려줄 관측 시간을 상상"
+    },
+    {
+      "id": "D06",
+      "detail": "성명을 고칠 때 건넨 펜",
+      "type": "작은 협조 행위",
+      "plot_distance_qualitative": "주사건과 직접 관련",
+      "grouping_note": "같은 행동의 명시 회상. 중간 편지의 펜과 동일 물건이라고 강제하지 않음",
+      "appearances": [
+        {
+          "offset": 9066,
+          "fraction_of_narrative_characters": 0.5801,
+          "line": 213
+        },
+        {
+          "offset": 14824,
+          "fraction_of_narrative_characters": 0.9485,
+          "line": 359
+        }
+      ],
+      "narrative_gap_first_to_last_chars": 5758,
+      "function_change": "말의 동조가 협조로 남음→사후 책임"
+    },
+    {
+      "id": "D07",
+      "detail": "창틀로 옮긴 빵 접시",
+      "type": "일회적 생활 사물",
+      "plot_distance_qualitative": "공동 작업과 인접",
+      "grouping_note": "끝에서 다시 회수하지 않음",
+      "appearances": [
+        {
+          "offset": 3206,
+          "fraction_of_narrative_characters": 0.2051,
+          "line": 63
+        },
+        {
+          "offset": 3654,
+          "fraction_of_narrative_characters": 0.2338,
+          "line": 73
+        }
+      ],
+      "narrative_gap_first_to_last_chars": 448,
+      "function_change": "대화·연구에 자리를 내주고 더 머물고 싶게 함"
+    },
+    {
+      "id": "D08",
+      "detail": "루카스 몫의 음식",
+      "type": "일회적 기다림",
+      "plot_distance_qualitative": "조연 생활",
+      "grouping_note": "끝의 다른 기다림과 주제상 연결될 수 있으나 같은 디테일의 회수로 세지 않음",
+      "appearances": [
+        {
+          "offset": 8502,
+          "fraction_of_narrative_characters": 0.544,
+          "line": 195
+        }
+      ],
+      "narrative_gap_first_to_last_chars": 0,
+      "function_change": "피에르가 상대와의 약속을 기다림"
+    }
+  ]
+}

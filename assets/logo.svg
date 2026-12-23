@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" fill="none">
+  <!-- Outer badge with ~10% transparent margin (26px) for Light & Dark theme legibility -->
+  <rect x="26" y="26" width="204" height="204" rx="46" fill="#234237" stroke="#4D7A69" stroke-width="4" />
+
+  <!-- Fountain pen nib (literary craft) -->
+  <path d="M128 56 L166 118 L149 154 L107 154 L90 118 Z" fill="#F6F2E9" />
+  <path d="M128 56 L128 113" stroke="#234237" stroke-width="5" stroke-linecap="round" />
+  <circle cx="128" cy="118" r="8" fill="#234237" />
+  <rect x="103" y="159" width="50" height="10" rx="5" fill="#D9B978" />
+
+  <!-- Quantitative stylometry rhythm bars -->
+  <rect x="78" y="189" width="16" height="15" rx="4" fill="#A9C7B9" />
+  <rect x="102" y="180" width="16" height="24" rx="4" fill="#D9B978" />
+  <rect x="126" y="185" width="16" height="19" rx="4" fill="#F6F2E9" />
+  <rect x="150" y="176" width="16" height="28" rx="4" fill="#D9B978" />
+</svg>

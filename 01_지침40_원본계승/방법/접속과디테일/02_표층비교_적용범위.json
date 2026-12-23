@@ -1,0 +1,41 @@
+{
+  "version": "surface_v36_1",
+  "candidate_exists_at_freeze": false,
+  "source": "unchanged scan_without_profiles; original raw body paragraphs incl in-body typography",
+  "length": "len(scanner_sentence.text): Unicode characters including internal spaces and punctuation; no tokens or syllable claim",
+  "bins": [
+    15,
+    30,
+    50,
+    80
+  ],
+  "primary_exclusions": [
+    {
+      "work": "ALL",
+      "rule": "no Unicode alphanumeric character",
+      "reason": "인용부호/문장부호만 별도 분절된 찌꺼기; 문장으로 세지 않음"
+    },
+    {
+      "work": "W03",
+      "sid": 488,
+      "reason": "원문 몰랐.으로 끊긴 문장; 임의 복원하지 않고 primary 분모 제외"
+    },
+    {
+      "work": "W10",
+      "sid": 155,
+      "reason": "원문 조수석에에서 문장 중단; 임의 복원하지 않고 primary 분모 제외"
+    }
+  ],
+  "sensitivity": "all original scanner units retained as companion profile",
+  "F": "paragraph coarse manual lead form, not exact sentence information; quote mode not dialogue truth",
+  "A": "manual meaning spans, allow multi-label; overlap-weighted sentence joins. Whole sentence spans crossing A boundary marked mixed; no forced assignment by first word.",
+  "connectors": "Common CONTEXT_RULES sentence_link primary. Single-word and multiword expressions separately reported. temporal/anaphoric/stance/response/internal/reporting/other excluded from primary but retained. Reviewed resolved spans override candidate lexical spans. Discovery-only lists are never frequencies.",
+  "supports": "at least 4 independent works and 80 usable scanner units for conditional inferential warning; smaller cells exploratory examples, not fit targets",
+  "work_weight": "equal work within cell; pooled counts secondary; per-work distributions and leave-one-work-out sensitivity retained",
+  "fit": "range membership or high frequency does not prove literary value. Conditioned reference patterns are proposal/review aids.",
+  "pre_measurement_amendments": [
+    "Previous independent_discourse labels included stance, references, predicates and type lists. All14 shared occurrence-context recoding precedes any new rates.",
+    "Primary body exclusions now equal manually reviewed A paratext_P including W12 end references; original paragraphs remain intact.",
+    "Exclusions of damaged W03 P247 몰랐. and W10 P39 조수석에 are addressed by source paragraph/text so SID shifts do not change rule."
+  ]
+}

@@ -1,0 +1,574 @@
+{
+  "selection": "purposeful contrasting 18author_a+3transfer cases, not random long-sentence census; original read before selection; variants actually written; no global split-resistant percentage inferred",
+  "n": 21,
+  "cases": [
+    {
+      "id": "K011",
+      "work": "기준단편_W11",
+      "chars": 101,
+      "structure": "M",
+      "function": "HY",
+      "axes": [
+        "information",
+        "relation",
+        "focalization",
+        "rhythm"
+      ],
+      "loss_plain": {
+        "information": 0,
+        "relation": 1,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "loss_connected": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "pattern": "source_destination_shared_transition",
+      "claim": "effect hypothesis from close reading, not measured human literary response"
+    },
+    {
+      "id": "K012",
+      "work": "기준단편_W11",
+      "chars": 47,
+      "structure": "M",
+      "function": "VO",
+      "axes": [
+        "information",
+        "relation",
+        "focalization",
+        "rhythm"
+      ],
+      "loss_plain": {
+        "information": 0,
+        "relation": 2,
+        "focalization": 1,
+        "rhythm": 2
+      },
+      "loss_connected": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 1,
+        "rhythm": 2
+      },
+      "pattern": "reason_with_self_qualification",
+      "claim": "effect hypothesis from close reading, not measured human literary response"
+    },
+    {
+      "id": "K015",
+      "work": "기준단편_W11",
+      "chars": 39,
+      "structure": "J",
+      "function": "PE",
+      "axes": [
+        "information",
+        "relation",
+        "focalization",
+        "rhythm"
+      ],
+      "loss_plain": {
+        "information": 0,
+        "relation": 1,
+        "focalization": 0,
+        "rhythm": 1
+      },
+      "loss_connected": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 0,
+        "rhythm": 1
+      },
+      "pattern": "parallel_contrast_valid",
+      "claim": "effect hypothesis from close reading, not measured human literary response"
+    },
+    {
+      "id": "K045",
+      "work": "기준단편_W11",
+      "chars": 72,
+      "structure": "M",
+      "function": "PE",
+      "axes": [
+        "information",
+        "relation",
+        "focalization",
+        "rhythm"
+      ],
+      "loss_plain": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 1,
+        "rhythm": 1
+      },
+      "loss_connected": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 1,
+        "rhythm": 1
+      },
+      "pattern": "perceptual_zoom_valid",
+      "claim": "effect hypothesis from close reading, not measured human literary response"
+    },
+    {
+      "id": "K055",
+      "work": "기준단편_W11",
+      "chars": 84,
+      "structure": "M",
+      "function": "PE",
+      "axes": [
+        "information",
+        "relation",
+        "focalization",
+        "rhythm"
+      ],
+      "loss_plain": {
+        "information": 0,
+        "relation": 1,
+        "focalization": 2,
+        "rhythm": 1
+      },
+      "loss_connected": {
+        "information": 0,
+        "relation": 1,
+        "focalization": 2,
+        "rhythm": 1
+      },
+      "pattern": "one_stimulus_two_responses_valid",
+      "claim": "effect hypothesis from close reading, not measured human literary response"
+    },
+    {
+      "id": "K186",
+      "work": "기준단편_W11",
+      "chars": 79,
+      "structure": "M",
+      "function": "BG",
+      "axes": [
+        "information",
+        "relation",
+        "focalization",
+        "rhythm"
+      ],
+      "loss_plain": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 0,
+        "rhythm": 2
+      },
+      "loss_connected": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 0,
+        "rhythm": 2
+      },
+      "pattern": "cumulative_biography_valid",
+      "claim": "effect hypothesis from close reading, not measured human literary response"
+    },
+    {
+      "id": "K234",
+      "work": "기준단편_W11",
+      "chars": 98,
+      "structure": "E",
+      "function": "IN",
+      "axes": [
+        "information",
+        "relation",
+        "focalization",
+        "rhythm"
+      ],
+      "loss_plain": {
+        "information": 0,
+        "relation": 1,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "loss_connected": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "pattern": "self_correction_inside_object_scope",
+      "claim": "effect hypothesis from close reading, not measured human literary response"
+    },
+    {
+      "id": "K333",
+      "work": "기준단편_W11",
+      "chars": 38,
+      "structure": "M",
+      "function": "PE",
+      "axes": [
+        "information",
+        "relation",
+        "focalization",
+        "rhythm"
+      ],
+      "loss_plain": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 0,
+        "rhythm": 1
+      },
+      "loss_connected": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 0,
+        "rhythm": 1
+      },
+      "pattern": "co_present_sensory_listing_valid",
+      "claim": "effect hypothesis from close reading, not measured human literary response"
+    },
+    {
+      "id": "K385",
+      "work": "기준단편_W11",
+      "chars": 119,
+      "structure": "E",
+      "function": "BG",
+      "axes": [
+        "information",
+        "relation",
+        "focalization",
+        "rhythm"
+      ],
+      "loss_plain": {
+        "information": 0,
+        "relation": 1,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "loss_connected": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 1,
+        "rhythm": 2
+      },
+      "pattern": "embedded_comparative_cause_in_actor",
+      "claim": "effect hypothesis from close reading, not measured human literary response"
+    },
+    {
+      "id": "K422",
+      "work": "기준단편_W11",
+      "chars": 104,
+      "structure": "M",
+      "function": "DI",
+      "axes": [
+        "information",
+        "relation",
+        "focalization",
+        "rhythm"
+      ],
+      "loss_plain": {
+        "information": 0,
+        "relation": 1,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "loss_connected": {
+        "information": 0,
+        "relation": 1,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "pattern": "spoken_qualification_chain",
+      "claim": "effect hypothesis from close reading, not measured human literary response"
+    },
+    {
+      "id": "K604",
+      "work": "기준단편_W11",
+      "chars": 40,
+      "structure": "J",
+      "function": "AF",
+      "axes": [
+        "information",
+        "relation",
+        "focalization",
+        "rhythm"
+      ],
+      "loss_plain": {
+        "information": 0,
+        "relation": 1,
+        "focalization": 1,
+        "rhythm": 2
+      },
+      "loss_connected": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 1,
+        "rhythm": 1
+      },
+      "pattern": "double_time_comparison_valid",
+      "claim": "effect hypothesis from close reading, not measured human literary response"
+    },
+    {
+      "id": "K605",
+      "work": "기준단편_W11",
+      "chars": 45,
+      "structure": "M",
+      "function": "VO",
+      "axes": [
+        "information",
+        "relation",
+        "focalization",
+        "rhythm"
+      ],
+      "loss_plain": {
+        "information": 1,
+        "relation": 2,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "loss_connected": {
+        "information": 1,
+        "relation": 1,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "pattern": "conditional_intention_scope",
+      "claim": "effect hypothesis from close reading, not measured human literary response"
+    },
+    {
+      "id": "K608",
+      "work": "기준단편_W11",
+      "chars": 94,
+      "structure": "M",
+      "function": "IN",
+      "axes": [
+        "information",
+        "relation",
+        "focalization",
+        "rhythm"
+      ],
+      "loss_plain": {
+        "information": 0,
+        "relation": 1,
+        "focalization": 1,
+        "rhythm": 1
+      },
+      "loss_connected": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 0,
+        "rhythm": 1
+      },
+      "pattern": "past_present_role_reversal",
+      "claim": "effect hypothesis from close reading, not measured human literary response"
+    },
+    {
+      "id": "K612",
+      "work": "기준단편_W11",
+      "chars": 44,
+      "structure": "M",
+      "function": "IN",
+      "axes": [
+        "information",
+        "relation",
+        "focalization",
+        "rhythm"
+      ],
+      "loss_plain": {
+        "information": 0,
+        "relation": 1,
+        "focalization": 1,
+        "rhythm": 2
+      },
+      "loss_connected": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 1,
+        "rhythm": 1
+      },
+      "pattern": "self_exculpating_paradox",
+      "claim": "effect hypothesis from close reading, not measured human literary response"
+    },
+    {
+      "id": "K618",
+      "work": "기준단편_W11",
+      "chars": 24,
+      "structure": "J",
+      "function": "PE",
+      "axes": [
+        "information",
+        "relation",
+        "focalization",
+        "rhythm"
+      ],
+      "loss_plain": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 0,
+        "rhythm": 1
+      },
+      "loss_connected": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 0,
+        "rhythm": 1
+      },
+      "pattern": "side_by_side_tableau_valid",
+      "claim": "effect hypothesis from close reading, not measured human literary response"
+    },
+    {
+      "id": "K691",
+      "work": "기준단편_W11",
+      "chars": 65,
+      "structure": "E",
+      "function": "VO",
+      "axes": [
+        "information",
+        "relation",
+        "focalization",
+        "rhythm"
+      ],
+      "loss_plain": {
+        "information": 0,
+        "relation": 1,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "loss_connected": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "pattern": "nested_fantasy_under_thought",
+      "claim": "effect hypothesis from close reading, not measured human literary response"
+    },
+    {
+      "id": "K694",
+      "work": "기준단편_W11",
+      "chars": 59,
+      "structure": "M",
+      "function": "FR",
+      "axes": [
+        "information",
+        "relation",
+        "focalization",
+        "rhythm"
+      ],
+      "loss_plain": {
+        "information": 1,
+        "relation": 2,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "loss_connected": {
+        "information": 1,
+        "relation": 1,
+        "focalization": 2,
+        "rhythm": 2
+      },
+      "pattern": "uncertainty_over_time_of_memory",
+      "claim": "effect hypothesis from close reading, not measured human literary response"
+    },
+    {
+      "id": "K700",
+      "work": "기준단편_W11",
+      "chars": 60,
+      "structure": "M",
+      "function": "BG",
+      "axes": [
+        "information",
+        "relation",
+        "focalization",
+        "rhythm"
+      ],
+      "loss_plain": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 1,
+        "rhythm": 1
+      },
+      "loss_connected": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 1,
+        "rhythm": 1
+      },
+      "pattern": "biographical_noncausal_adjacency",
+      "claim": "effect hypothesis from close reading, not measured human literary response"
+    },
+    {
+      "id": "KI022",
+      "work": "기준단편_W01",
+      "chars": 25,
+      "structure": "J",
+      "function": "HY",
+      "axes": [
+        "information",
+        "relation",
+        "focalization",
+        "rhythm"
+      ],
+      "loss_plain": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 0,
+        "rhythm": 1
+      },
+      "loss_connected": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 0,
+        "rhythm": 1
+      },
+      "pattern": "fear_escalation_simple_chain_valid",
+      "claim": "effect hypothesis from close reading, not measured human literary response"
+    },
+    {
+      "id": "PH014",
+      "work": "기준단편_W06",
+      "chars": 125,
+      "structure": "M",
+      "function": "BG",
+      "axes": [
+        "information",
+        "relation",
+        "focalization",
+        "rhythm"
+      ],
+      "loss_plain": {
+        "information": 0,
+        "relation": 1,
+        "focalization": 1,
+        "rhythm": 2
+      },
+      "loss_connected": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 0,
+        "rhythm": 1
+      },
+      "pattern": "comparison_method_result_summary",
+      "claim": "effect hypothesis from close reading, not measured human literary response"
+    },
+    {
+      "id": "PS004",
+      "work": "전이표본_T04",
+      "chars": 51,
+      "structure": "M",
+      "function": "EV",
+      "axes": [
+        "information",
+        "relation",
+        "focalization",
+        "rhythm"
+      ],
+      "loss_plain": {
+        "information": 0,
+        "relation": 1,
+        "focalization": 0,
+        "rhythm": 1
+      },
+      "loss_connected": {
+        "information": 0,
+        "relation": 0,
+        "focalization": 0,
+        "rhythm": 1
+      },
+      "pattern": "bimanual_simultaneity_valid",
+      "claim": "effect hypothesis from close reading, not measured human literary response"
+    }
+  ],
+  "frequency_status": "의도적 사례 21개. 유형별 전편 발생률을 조사한 목록이 아님."
+}

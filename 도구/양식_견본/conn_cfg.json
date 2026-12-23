@@ -1,0 +1,28 @@
+{
+  "SUM": [
+    1
+  ],
+  "REF": [
+    2
+  ],
+  "DES": [],
+  "EMB": [],
+  "SP_N": [],
+  "M": [
+    2
+  ],
+  "I": [],
+  "scenes": [
+    [
+      1,
+      10
+    ]
+  ],
+  "disc": [],
+  "axes": [
+    "world_realist",
+    "engine_relationship"
+  ],
+  "exc": {},
+  "surf": {}
+}

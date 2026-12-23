@@ -1,0 +1,106 @@
+{
+  "scanner_parity": [
+    {
+      "work": "W01",
+      "scanner_units": 534,
+      "usable_units": 534,
+      "all_sentence_strings_equal_to_historical_prepared": true,
+      "source_sha256": "c79420a0f10babc1bce96bb0f3b9cfe950ec655d995eedeff99f1ee25454ae09"
+    },
+    {
+      "work": "W02",
+      "scanner_units": 713,
+      "usable_units": 698,
+      "all_sentence_strings_equal_to_historical_prepared": true,
+      "source_sha256": "a824bb37f2e49f573e2a002ac97997897f1cff98e65b065e775f8adf123df779"
+    },
+    {
+      "work": "W04",
+      "scanner_units": 508,
+      "usable_units": 508,
+      "all_sentence_strings_equal_to_historical_prepared": true,
+      "source_sha256": "de7e26172887b6ed4a37b144e6fb313dd81cffa4bba1df60bd147ede72c19886"
+    },
+    {
+      "work": "W05",
+      "scanner_units": 920,
+      "usable_units": 919,
+      "all_sentence_strings_equal_to_historical_prepared": true,
+      "source_sha256": "f737b9f1e58dcb65a22bb937ff9da17e1db08ddbc5fc9fcda8f964f4ec11a67c"
+    },
+    {
+      "work": "W06",
+      "scanner_units": 558,
+      "usable_units": 558,
+      "all_sentence_strings_equal_to_historical_prepared": true,
+      "source_sha256": "66c8e921b54f9cd43e447c48141f91b4629ca669b18793befd6c9ab3342fe557"
+    },
+    {
+      "work": "W07",
+      "scanner_units": 463,
+      "usable_units": 463,
+      "all_sentence_strings_equal_to_historical_prepared": true,
+      "source_sha256": "00535be953eb8061e244736360b5058401681bb10b4d051ad58d263587dcf602"
+    },
+    {
+      "work": "W08",
+      "scanner_units": 556,
+      "usable_units": 556,
+      "all_sentence_strings_equal_to_historical_prepared": true,
+      "source_sha256": "a7aef8b2c6e8baedf42d5b5c9bba202cf248882c926afb93e97f521fc64c77cf"
+    },
+    {
+      "work": "W09",
+      "scanner_units": 583,
+      "usable_units": 583,
+      "all_sentence_strings_equal_to_historical_prepared": true,
+      "source_sha256": "03a783ff7af953e805daa4b2d9263691d9ba9b994ded6b67278b99a54cff044a"
+    },
+    {
+      "work": "W11",
+      "scanner_units": 712,
+      "usable_units": 712,
+      "all_sentence_strings_equal_to_historical_prepared": true,
+      "source_sha256": "a9847748dd4a7e7b109d5e8a96a1dd74e095a705f78ee63c4d0572ba0bae63d0"
+    },
+    {
+      "work": "W12",
+      "scanner_units": 762,
+      "usable_units": 762,
+      "all_sentence_strings_equal_to_historical_prepared": true,
+      "source_sha256": "a0cc3b5bff4ecb31be89451336849ab727b9411a702acfbc0e6bb2070a68fedf"
+    },
+    {
+      "work": "W13",
+      "scanner_units": 447,
+      "usable_units": 446,
+      "all_sentence_strings_equal_to_historical_prepared": true,
+      "source_sha256": "451e27600eec6e41b21e4ec993ae51c34a66d259e58bbc9042eaecc13e02ffd1"
+    },
+    {
+      "work": "W14",
+      "scanner_units": 1151,
+      "usable_units": 1146,
+      "all_sentence_strings_equal_to_historical_prepared": true,
+      "source_sha256": "35dfe418c4ce1d8f07f5dc2e2f1aa6faa8188cc7e0457279a96e6bad6c595336"
+    }
+  ],
+  "strict12_usable_total": 7885,
+  "all_parity_passed": true,
+  "invented_prepare_manual_measure_test": {
+    "sentences": 3,
+    "links": 1,
+    "passed": true
+  },
+  "not_semantic_validation": "Exact segmentation parity and arithmetic only; no new original reading claimed.",
+  "tool_sha256": "4482783b8b9a5e7ca4d134c69ab139a08beb758ba228101dea4778ea8711f52c",
+  "invented_tool_tests": {
+    "incomplete_surface_rejected": true,
+    "surface_manual_measurement_correct": true,
+    "detail_single_use_measurement_correct": true,
+    "bad_detail_span_rejected": true,
+    "locked_sentence_deletion_rejected": true,
+    "absent_F_groups_handled": true
+  },
+  "detail_tool_sha256": "851edf5740fa2f4b294ec7fc3172f224fdd1c54b5f357c330e5afc01a1610a56"
+}

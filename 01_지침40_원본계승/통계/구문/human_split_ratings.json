@@ -1,0 +1,2695 @@
+{
+  "stage": "후보 열람 전 최초 잠금",
+  "rows": [
+    {
+      "id": "K001",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 54,
+      "structure": "E",
+      "function_primary": "IN",
+      "source_paragraph": 1,
+      "source_line": 13,
+      "source_quartile": 1,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K011",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 101,
+      "structure": "M",
+      "function_primary": "HY",
+      "source_paragraph": 3,
+      "source_line": 17,
+      "source_quartile": 1,
+      "split_class": "core_loss",
+      "selected_actual_variant": 1,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 1,
+            "focalization": 2,
+            "rhythm": 2
+          }
+        },
+        {
+          "index": 1,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 2,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "K020",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 66,
+      "structure": "M",
+      "function_primary": "EV",
+      "source_paragraph": 5,
+      "source_line": 23,
+      "source_quartile": 1,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K023",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 78,
+      "structure": "M",
+      "function_primary": "PE",
+      "source_paragraph": 5,
+      "source_line": 23,
+      "source_quartile": 1,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 1,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K024",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 99,
+      "structure": "M",
+      "function_primary": "AF",
+      "source_paragraph": 5,
+      "source_line": 23,
+      "source_quartile": 1,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "K026",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 52,
+      "structure": "M",
+      "function_primary": "BG",
+      "source_paragraph": 6,
+      "source_line": 25,
+      "source_quartile": 1,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K029",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 53,
+      "structure": "E",
+      "function_primary": "IN",
+      "source_paragraph": 6,
+      "source_line": 25,
+      "source_quartile": 1,
+      "split_class": "core_loss",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 2,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "K034",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 88,
+      "structure": "M",
+      "function_primary": "PE",
+      "source_paragraph": 7,
+      "source_line": 27,
+      "source_quartile": 1,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K037",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 53,
+      "structure": "E",
+      "function_primary": "AF",
+      "source_paragraph": 7,
+      "source_line": 27,
+      "source_quartile": 1,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K044",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 60,
+      "structure": "M",
+      "function_primary": "EV",
+      "source_paragraph": 12,
+      "source_line": 37,
+      "source_quartile": 1,
+      "split_class": "core_loss",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 2,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "K045",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 72,
+      "structure": "M",
+      "function_primary": "PE",
+      "source_paragraph": 12,
+      "source_line": 37,
+      "source_quartile": 1,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        },
+        {
+          "index": 1,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K055",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 84,
+      "structure": "M",
+      "function_primary": "PE",
+      "source_paragraph": 19,
+      "source_line": 51,
+      "source_quartile": 1,
+      "split_class": "core_loss",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 1,
+            "focalization": 2,
+            "rhythm": 1
+          }
+        },
+        {
+          "index": 1,
+          "loss": {
+            "information": 0,
+            "relation": 1,
+            "focalization": 2,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K059",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 87,
+      "structure": "M",
+      "function_primary": "IN",
+      "source_paragraph": 21,
+      "source_line": 55,
+      "source_quartile": 1,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "K076",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 71,
+      "structure": "M",
+      "function_primary": "HY",
+      "source_paragraph": 33,
+      "source_line": 79,
+      "source_quartile": 1,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K078",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 77,
+      "structure": "M",
+      "function_primary": "KN",
+      "source_paragraph": 33,
+      "source_line": 79,
+      "source_quartile": 1,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K081",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 65,
+      "structure": "M",
+      "function_primary": "PE",
+      "source_paragraph": 35,
+      "source_line": 85,
+      "source_quartile": 1,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K087",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 58,
+      "structure": "M",
+      "function_primary": "PE",
+      "source_paragraph": 39,
+      "source_line": 93,
+      "source_quartile": 1,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K093",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 68,
+      "structure": "M",
+      "function_primary": "EV",
+      "source_paragraph": 42,
+      "source_line": 99,
+      "source_quartile": 1,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K099",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 53,
+      "structure": "M",
+      "function_primary": "EV",
+      "source_paragraph": 48,
+      "source_line": 111,
+      "source_quartile": 1,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "K101",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 62,
+      "structure": "M",
+      "function_primary": "EV",
+      "source_paragraph": 48,
+      "source_line": 111,
+      "source_quartile": 1,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K123",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 51,
+      "structure": "M",
+      "function_primary": "PE",
+      "source_paragraph": 64,
+      "source_line": 143,
+      "source_quartile": 1,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K128",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 52,
+      "structure": "E",
+      "function_primary": "IN",
+      "source_paragraph": 67,
+      "source_line": 149,
+      "source_quartile": 1,
+      "split_class": "boundary",
+      "selected_actual_variant": 1,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 2,
+            "rhythm": 2
+          }
+        },
+        {
+          "index": 1,
+          "loss": {
+            "information": 0,
+            "relation": 1,
+            "focalization": 1,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "K130",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 54,
+      "structure": "J",
+      "function_primary": "IN",
+      "source_paragraph": 67,
+      "source_line": 149,
+      "source_quartile": 1,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K145",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 74,
+      "structure": "M",
+      "function_primary": "IN",
+      "source_paragraph": 78,
+      "source_line": 171,
+      "source_quartile": 1,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K154",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 66,
+      "structure": "M",
+      "function_primary": "IN",
+      "source_paragraph": 83,
+      "source_line": 181,
+      "source_quartile": 1,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K155",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 73,
+      "structure": "M",
+      "function_primary": "EV",
+      "source_paragraph": 83,
+      "source_line": 181,
+      "source_quartile": 1,
+      "split_class": "core_loss",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 2,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "K162",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 61,
+      "structure": "E",
+      "function_primary": "PE",
+      "source_paragraph": 89,
+      "source_line": 193,
+      "source_quartile": 1,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K165",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 80,
+      "structure": "M",
+      "function_primary": "DI",
+      "source_paragraph": 90,
+      "source_line": 195,
+      "source_quartile": 2,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "K182",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 65,
+      "structure": "M",
+      "function_primary": "BG",
+      "source_paragraph": 100,
+      "source_line": 217,
+      "source_quartile": 2,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K183",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 60,
+      "structure": "M",
+      "function_primary": "BG",
+      "source_paragraph": 100,
+      "source_line": 217,
+      "source_quartile": 2,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K186",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 79,
+      "structure": "M",
+      "function_primary": "BG",
+      "source_paragraph": 100,
+      "source_line": 217,
+      "source_quartile": 2,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 2
+          }
+        },
+        {
+          "index": 1,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "K194",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 55,
+      "structure": "E",
+      "function_primary": "IN",
+      "source_paragraph": 105,
+      "source_line": 227,
+      "source_quartile": 2,
+      "split_class": "core_loss",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 2,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "K197",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 71,
+      "structure": "E",
+      "function_primary": "BG",
+      "source_paragraph": 105,
+      "source_line": 227,
+      "source_quartile": 2,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K204",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 63,
+      "structure": "J",
+      "function_primary": "PE",
+      "source_paragraph": 107,
+      "source_line": 231,
+      "source_quartile": 2,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K210",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 67,
+      "structure": "M",
+      "function_primary": "IN",
+      "source_paragraph": 110,
+      "source_line": 237,
+      "source_quartile": 2,
+      "split_class": "core_loss",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 2,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "K211",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 77,
+      "structure": "M",
+      "function_primary": "AF",
+      "source_paragraph": 110,
+      "source_line": 237,
+      "source_quartile": 2,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K223",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 58,
+      "structure": "M",
+      "function_primary": "PE",
+      "source_paragraph": 112,
+      "source_line": 241,
+      "source_quartile": 2,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K234",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 98,
+      "structure": "E",
+      "function_primary": "IN",
+      "source_paragraph": 116,
+      "source_line": 249,
+      "source_quartile": 2,
+      "split_class": "core_loss",
+      "selected_actual_variant": 1,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 1,
+            "focalization": 2,
+            "rhythm": 2
+          }
+        },
+        {
+          "index": 1,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 2,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "K240",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 75,
+      "structure": "E",
+      "function_primary": "EV",
+      "source_paragraph": 118,
+      "source_line": 253,
+      "source_quartile": 2,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K241",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 83,
+      "structure": "M",
+      "function_primary": "PE",
+      "source_paragraph": 118,
+      "source_line": 253,
+      "source_quartile": 2,
+      "split_class": "core_loss",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 2,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "K243",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 55,
+      "structure": "M",
+      "function_primary": "PE",
+      "source_paragraph": 120,
+      "source_line": 257,
+      "source_quartile": 2,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K261",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 52,
+      "structure": "M",
+      "function_primary": "VO",
+      "source_paragraph": 132,
+      "source_line": 281,
+      "source_quartile": 2,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K267",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 71,
+      "structure": "M",
+      "function_primary": "DI",
+      "source_paragraph": 136,
+      "source_line": 289,
+      "source_quartile": 2,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K268",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 59,
+      "structure": "J",
+      "function_primary": "DI",
+      "source_paragraph": 136,
+      "source_line": 289,
+      "source_quartile": 2,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K269",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 59,
+      "structure": "E",
+      "function_primary": "IN",
+      "source_paragraph": 137,
+      "source_line": 291,
+      "source_quartile": 2,
+      "split_class": "core_loss",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 2,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "K279",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 55,
+      "structure": "M",
+      "function_primary": "DI",
+      "source_paragraph": 142,
+      "source_line": 301,
+      "source_quartile": 2,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "K290",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 54,
+      "structure": "J",
+      "function_primary": "DI",
+      "source_paragraph": 149,
+      "source_line": 315,
+      "source_quartile": 2,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K291",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 62,
+      "structure": "M",
+      "function_primary": "AF",
+      "source_paragraph": 150,
+      "source_line": 317,
+      "source_quartile": 2,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K295",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 56,
+      "structure": "M",
+      "function_primary": "DI",
+      "source_paragraph": 151,
+      "source_line": 319,
+      "source_quartile": 2,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K297",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 90,
+      "structure": "M",
+      "function_primary": "EV",
+      "source_paragraph": 152,
+      "source_line": 321,
+      "source_quartile": 2,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K306",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 58,
+      "structure": "E",
+      "function_primary": "PE",
+      "source_paragraph": 154,
+      "source_line": 327,
+      "source_quartile": 2,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K340",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 56,
+      "structure": "M",
+      "function_primary": "BG",
+      "source_paragraph": 173,
+      "source_line": 365,
+      "source_quartile": 3,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K342",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 51,
+      "structure": "M",
+      "function_primary": "BG",
+      "source_paragraph": 173,
+      "source_line": 365,
+      "source_quartile": 3,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K349",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 56,
+      "structure": "M",
+      "function_primary": "DI",
+      "source_paragraph": 179,
+      "source_line": 377,
+      "source_quartile": 3,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K374",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 51,
+      "structure": "E",
+      "function_primary": "IN",
+      "source_paragraph": 193,
+      "source_line": 405,
+      "source_quartile": 3,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "K385",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 119,
+      "structure": "E",
+      "function_primary": "BG",
+      "source_paragraph": 195,
+      "source_line": 409,
+      "source_quartile": 3,
+      "split_class": "boundary",
+      "selected_actual_variant": 1,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 1,
+            "focalization": 2,
+            "rhythm": 2
+          }
+        },
+        {
+          "index": 1,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "K393",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 52,
+      "structure": "S",
+      "function_primary": "PE",
+      "source_paragraph": 198,
+      "source_line": 415,
+      "source_quartile": 3,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K400",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 61,
+      "structure": "M",
+      "function_primary": "IN",
+      "source_paragraph": 200,
+      "source_line": 419,
+      "source_quartile": 3,
+      "split_class": "core_loss",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 1,
+            "relation": 0,
+            "focalization": 2,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "K422",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 104,
+      "structure": "M",
+      "function_primary": "DI",
+      "source_paragraph": 213,
+      "source_line": 445,
+      "source_quartile": 3,
+      "split_class": "core_loss",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 1,
+            "focalization": 2,
+            "rhythm": 2
+          }
+        },
+        {
+          "index": 1,
+          "loss": {
+            "information": 0,
+            "relation": 1,
+            "focalization": 2,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "K425",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 67,
+      "structure": "E",
+      "function_primary": "HY",
+      "source_paragraph": 214,
+      "source_line": 447,
+      "source_quartile": 3,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "K463",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 76,
+      "structure": "M",
+      "function_primary": "IN",
+      "source_paragraph": 232,
+      "source_line": 483,
+      "source_quartile": 3,
+      "split_class": "core_loss",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 2,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "K491",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 88,
+      "structure": "M",
+      "function_primary": "DI",
+      "source_paragraph": 249,
+      "source_line": 517,
+      "source_quartile": 3,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K503",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 51,
+      "structure": "E",
+      "function_primary": "AF",
+      "source_paragraph": 254,
+      "source_line": 529,
+      "source_quartile": 3,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "K504",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 59,
+      "structure": "M",
+      "function_primary": "EV",
+      "source_paragraph": 255,
+      "source_line": 531,
+      "source_quartile": 3,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K505",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 126,
+      "structure": "E",
+      "function_primary": "EV",
+      "source_paragraph": 255,
+      "source_line": 531,
+      "source_quartile": 3,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "K574",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 57,
+      "structure": "M",
+      "function_primary": "IN",
+      "source_paragraph": 296,
+      "source_line": 613,
+      "source_quartile": 4,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K575",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 71,
+      "structure": "E",
+      "function_primary": "VO",
+      "source_paragraph": 296,
+      "source_line": 613,
+      "source_quartile": 4,
+      "split_class": "core_loss",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 2,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "K588",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 52,
+      "structure": "E",
+      "function_primary": "BG",
+      "source_paragraph": 302,
+      "source_line": 625,
+      "source_quartile": 4,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K590",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 63,
+      "structure": "E",
+      "function_primary": "BG",
+      "source_paragraph": 302,
+      "source_line": 625,
+      "source_quartile": 4,
+      "split_class": "core_loss",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 2,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "K607",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 55,
+      "structure": "M",
+      "function_primary": "HY",
+      "source_paragraph": 309,
+      "source_line": 639,
+      "source_quartile": 4,
+      "split_class": "core_loss",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 2,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "K608",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 94,
+      "structure": "M",
+      "function_primary": "IN",
+      "source_paragraph": 309,
+      "source_line": 639,
+      "source_quartile": 4,
+      "split_class": "easy",
+      "selected_actual_variant": 1,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 1,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        },
+        {
+          "index": 1,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K610",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 56,
+      "structure": "M",
+      "function_primary": "HY",
+      "source_paragraph": 309,
+      "source_line": 639,
+      "source_quartile": 4,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 1,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K614",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 55,
+      "structure": "M",
+      "function_primary": "EV",
+      "source_paragraph": 310,
+      "source_line": 643,
+      "source_quartile": 4,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K617",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 88,
+      "structure": "E",
+      "function_primary": "PE",
+      "source_paragraph": 310,
+      "source_line": 643,
+      "source_quartile": 4,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K627",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 69,
+      "structure": "M",
+      "function_primary": "HY",
+      "source_paragraph": 316,
+      "source_line": 655,
+      "source_quartile": 4,
+      "split_class": "core_loss",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 1,
+            "relation": 0,
+            "focalization": 2,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "K636",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 86,
+      "structure": "M",
+      "function_primary": "DI",
+      "source_paragraph": 320,
+      "source_line": 663,
+      "source_quartile": 4,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K645",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 102,
+      "structure": "M",
+      "function_primary": "EV",
+      "source_paragraph": 325,
+      "source_line": 673,
+      "source_quartile": 4,
+      "split_class": "core_loss",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 2,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "K662",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 71,
+      "structure": "E",
+      "function_primary": "PE",
+      "source_paragraph": 333,
+      "source_line": 691,
+      "source_quartile": 4,
+      "split_class": "core_loss",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 2,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "K665",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 79,
+      "structure": "M",
+      "function_primary": "EV",
+      "source_paragraph": 333,
+      "source_line": 691,
+      "source_quartile": 4,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K666",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 53,
+      "structure": "M",
+      "function_primary": "AF",
+      "source_paragraph": 334,
+      "source_line": 693,
+      "source_quartile": 4,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K677",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 51,
+      "structure": "E",
+      "function_primary": "PE",
+      "source_paragraph": 342,
+      "source_line": 709,
+      "source_quartile": 4,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K691",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 65,
+      "structure": "E",
+      "function_primary": "VO",
+      "source_paragraph": 343,
+      "source_line": 711,
+      "source_quartile": 4,
+      "split_class": "core_loss",
+      "selected_actual_variant": 1,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 1,
+            "focalization": 2,
+            "rhythm": 2
+          }
+        },
+        {
+          "index": 1,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 2,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "K692",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 60,
+      "structure": "E",
+      "function_primary": "IN",
+      "source_paragraph": 343,
+      "source_line": 711,
+      "source_quartile": 4,
+      "split_class": "core_loss",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 2,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "K694",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 59,
+      "structure": "M",
+      "function_primary": "FR",
+      "source_paragraph": 343,
+      "source_line": 711,
+      "source_quartile": 4,
+      "split_class": "boundary",
+      "selected_actual_variant": 2,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 1,
+            "relation": 2,
+            "focalization": 2,
+            "rhythm": 2
+          }
+        },
+        {
+          "index": 1,
+          "loss": {
+            "information": 1,
+            "relation": 1,
+            "focalization": 2,
+            "rhythm": 2
+          }
+        },
+        {
+          "index": 2,
+          "loss": {
+            "information": 0,
+            "relation": 1,
+            "focalization": 1,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "K700",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 60,
+      "structure": "M",
+      "function_primary": "BG",
+      "source_paragraph": 345,
+      "source_line": 715,
+      "source_quartile": 4,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        },
+        {
+          "index": 1,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "K705",
+      "work": "기준단편_W11",
+      "author": "기준작가_A",
+      "chars": 58,
+      "structure": "E",
+      "function_primary": "HY",
+      "source_paragraph": 346,
+      "source_line": 717,
+      "source_quartile": 4,
+      "split_class": "core_loss",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 2,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "KI008",
+      "work": "기준단편_W01",
+      "author": "기준작가_B",
+      "chars": 61,
+      "structure": "E",
+      "function_primary": "IN",
+      "source_paragraph": 5,
+      "source_line": 21,
+      "source_quartile": null,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "PH003",
+      "work": "기준단편_W06",
+      "author": "기준작가_C",
+      "chars": 73,
+      "structure": "M",
+      "function_primary": "BG",
+      "source_paragraph": 25,
+      "source_line": 61,
+      "source_quartile": null,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "PH005",
+      "work": "기준단편_W06",
+      "author": "기준작가_C",
+      "chars": 52,
+      "structure": "E",
+      "function_primary": "IN",
+      "source_paragraph": 25,
+      "source_line": 61,
+      "source_quartile": null,
+      "split_class": "core_loss",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 2,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PH009",
+      "work": "기준단편_W06",
+      "author": "기준작가_C",
+      "chars": 85,
+      "structure": "M",
+      "function_primary": "BG",
+      "source_paragraph": 25,
+      "source_line": 61,
+      "source_quartile": null,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "PH014",
+      "work": "기준단편_W06",
+      "author": "기준작가_C",
+      "chars": 125,
+      "structure": "M",
+      "function_primary": "BG",
+      "source_paragraph": 26,
+      "source_line": 63,
+      "source_quartile": null,
+      "split_class": "easy",
+      "selected_actual_variant": 1,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 1,
+            "focalization": 1,
+            "rhythm": 2
+          }
+        },
+        {
+          "index": 1,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "PH015",
+      "work": "기준단편_W06",
+      "author": "기준작가_C",
+      "chars": 56,
+      "structure": "J",
+      "function_primary": "EV",
+      "source_paragraph": 26,
+      "source_line": 63,
+      "source_quartile": null,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "PH021",
+      "work": "기준단편_W06",
+      "author": "기준작가_C",
+      "chars": 54,
+      "structure": "M",
+      "function_primary": "EV",
+      "source_paragraph": 26,
+      "source_line": 63,
+      "source_quartile": null,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "PH022",
+      "work": "기준단편_W06",
+      "author": "기준작가_C",
+      "chars": 62,
+      "structure": "E",
+      "function_primary": "BG",
+      "source_paragraph": 26,
+      "source_line": 63,
+      "source_quartile": null,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "PH023",
+      "work": "기준단편_W06",
+      "author": "기준작가_C",
+      "chars": 53,
+      "structure": "M",
+      "function_primary": "BG",
+      "source_paragraph": 27,
+      "source_line": 65,
+      "source_quartile": null,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "PH026",
+      "work": "기준단편_W06",
+      "author": "기준작가_C",
+      "chars": 153,
+      "structure": "M",
+      "function_primary": "IN",
+      "source_paragraph": 27,
+      "source_line": 65,
+      "source_quartile": null,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "PH028",
+      "work": "기준단편_W06",
+      "author": "기준작가_C",
+      "chars": 154,
+      "structure": "M",
+      "function_primary": "BG",
+      "source_paragraph": 27,
+      "source_line": 65,
+      "source_quartile": null,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PS002",
+      "work": "전이표본_T04",
+      "author": "기준작가_D",
+      "chars": 55,
+      "structure": "M",
+      "function_primary": "KN",
+      "source_paragraph": null,
+      "source_line": null,
+      "source_quartile": null,
+      "split_class": "boundary",
+      "selected_actual_variant": 1,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 2,
+            "rhythm": 2
+          }
+        },
+        {
+          "index": 1,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "PS004",
+      "work": "전이표본_T04",
+      "author": "기준작가_D",
+      "chars": 51,
+      "structure": "M",
+      "function_primary": "EV",
+      "source_paragraph": null,
+      "source_line": null,
+      "source_quartile": null,
+      "split_class": "easy",
+      "selected_actual_variant": 1,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 1,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        },
+        {
+          "index": 1,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "PS005",
+      "work": "전이표본_T04",
+      "author": "기준작가_D",
+      "chars": 51,
+      "structure": "M",
+      "function_primary": "PE",
+      "source_paragraph": null,
+      "source_line": null,
+      "source_quartile": null,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "PS013",
+      "work": "전이표본_T04",
+      "author": "기준작가_D",
+      "chars": 51,
+      "structure": "M",
+      "function_primary": "KN",
+      "source_paragraph": null,
+      "source_line": null,
+      "source_quartile": null,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "PS019",
+      "work": "전이표본_T04",
+      "author": "기준작가_D",
+      "chars": 59,
+      "structure": "F",
+      "function_primary": "FR",
+      "source_paragraph": null,
+      "source_line": null,
+      "source_quartile": null,
+      "split_class": "core_loss",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 2,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PS024",
+      "work": "전이표본_T04",
+      "author": "기준작가_D",
+      "chars": 60,
+      "structure": "E",
+      "function_primary": "BG",
+      "source_paragraph": null,
+      "source_line": null,
+      "source_quartile": null,
+      "split_class": "easy",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 0,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "PS025",
+      "work": "전이표본_T04",
+      "author": "기준작가_D",
+      "chars": 79,
+      "structure": "F",
+      "function_primary": "PE",
+      "source_paragraph": null,
+      "source_line": null,
+      "source_quartile": null,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PS028",
+      "work": "전이표본_T04",
+      "author": "기준작가_D",
+      "chars": 54,
+      "structure": "E",
+      "function_primary": "BG",
+      "source_paragraph": null,
+      "source_line": null,
+      "source_quartile": null,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "PS029",
+      "work": "전이표본_T04",
+      "author": "기준작가_D",
+      "chars": 104,
+      "structure": "M",
+      "function_primary": "BG",
+      "source_paragraph": null,
+      "source_line": null,
+      "source_quartile": null,
+      "split_class": "boundary",
+      "selected_actual_variant": 0,
+      "variants": [
+        {
+          "index": 0,
+          "loss": {
+            "information": 0,
+            "relation": 0,
+            "focalization": 1,
+            "rhythm": 1
+          }
+        }
+      ]
+    }
+  ],
+  "variant_text_included": false,
+  "note": "실제 대안 전체가 제거되어 손실 판단의 재독 판정은 불가. 평점과 분모만 재계산 가능."
+}

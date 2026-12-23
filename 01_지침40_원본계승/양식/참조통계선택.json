@@ -1,0 +1,39 @@
+{
+  "template_only": true,
+  "description": "집필 전에 실제 통계 파일에서 채운다. null은 미확인이지 0 또는 통과가 아니다.",
+  "novel": {"title": null, "genres": [], "narrative_person": null, "requirements_file": null},
+  "selected_metrics": [
+    {
+      "metric_id": "syntax_function_length",
+      "unit_definition": null,
+      "source_file_inside_package": null,
+      "json_pointer_or_table": null,
+      "included_work_ids": [],
+      "conditioning": {"function": null, "paragraph_position": null, "scene_role": null},
+      "scope": "choose: whole_work / selected_excerpt / mixed_not_poolable",
+      "numerator": null,
+      "denominator": null,
+      "observed_values_by_work": [],
+      "observed_range": null,
+      "range_type": "choose: descriptive_observed / user_required / not_established",
+      "why_comparable": null,
+      "known_limits": [],
+      "manuscript_value_after_writing": null,
+      "comparison_result": "not_checked",
+      "action_and_recheck": null
+    }
+  ],
+  "required_metric_groups_to_consider": [
+    "length_and_structure_separately",
+    "structure_subtype_by_information_function",
+    "paragraph_position_and_adjacent_structure_runs",
+    "independent_connectors_by_role_and_relation",
+    "missing_relation_markers_in_context",
+    "detail_types_and_occurrences",
+    "detail_reappearance_distance_and_changed_function",
+    "interior_scope_and_character_desire_knowledge_action",
+    "genre_effect_and_ending_in_whole_story_context"
+  ],
+  "unavailable_comparisons": [],
+  "rule": "검토가 필요한 그룹을 누락하지 않는다. 비교 자료가 없으면 그 이유와 대체 검수 또는 미검증 상태를 적는다."
+}

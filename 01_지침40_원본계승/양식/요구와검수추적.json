@@ -1,0 +1,38 @@
+{
+  "template_only": true,
+  "manuscript": {"path": null, "version_N_M": null, "sha256": null},
+  "boundary_definition": null,
+  "total_units": null,
+  "actual_annotated_units": null,
+  "annotation_coverage_verified": false,
+  "requirements": [
+    {
+      "id": "USER001",
+      "requirement": null,
+      "scope": "choose: common / genre / work_specific",
+      "latest_override_if_any": null,
+      "evidence_location_in_final_text": null,
+      "status": "not_checked",
+      "failure_reason": null,
+      "correction": null,
+      "final_recheck": null
+    }
+  ],
+  "style_review": {
+    "every_sentence_and_boundary_read": false,
+    "subject_reference_tense_agreement": "not_checked",
+    "lexical_collocation_and_unusual_nominalization": "not_checked",
+    "connector_overuse_and_omission_both": "not_checked",
+    "serial_short_sentence_or_subject_patterns": "not_checked",
+    "all_long_sentences_best_split_alternative": "not_checked",
+    "paragraph_ending_abrupt_closure": "not_checked",
+    "dialogue_register_response_motive": "not_checked",
+    "detail_motive_ownership_distance": "not_checked",
+    "opening_and_ending_whole_story_effect": "not_checked"
+  },
+  "statistics_comparison_file": null,
+  "unresolved_failures": [],
+  "unverified_items": [],
+  "human_quality_evaluation": "not_received",
+  "rule": "검수표 존재나 해시 일치는 의미 검증 완료가 아니다. 최종 원고를 고친 뒤에는 관련 측정과 앞뒤 문맥을 다시 검사한다."
+}

@@ -1,0 +1,26 @@
+{
+  "status": "frozen_before_frequency",
+  "primary": "sentence_link",
+  "categories": {
+    "sentence_link": "앞/뒤 독립 명제나 담화 진행 사이의 더함·반전·인과·대안·정정·요약·예시·화제 전환을 명시한다. 접속부사뿐 아니라 그 바람에/정확히 말하면처럼 독립적으로 앞 명제를 받아 잇는 구도 포함. 단순 전제 없는 문장내 수식·태도·응답 제외.",
+    "temporal": "사건 시점·순서·동시성 이동을 주로 표시. 관계 기능도 있으면 secondary 기록, primary 합산 제외.",
+    "anaphoric_reference": "앞 명사/사람/명제를 가리키지만 관계를 명시하지 않는 그 사람·그것은 등의 참조.",
+    "stance": "아마도·다행히·물론 등의 단순 확신/평가/정도·태도. 물론이 뒤 양보와 실제 담화관계를 여는 경우 sentence_link 가능.",
+    "response": "예/아니/그럼 등의 수신·부정·호명만. 아니가 앞 명제를 독립 수정하는 경우 sentence_link.",
+    "internal": "문장 내부 성분 연결/대체/조건/구성(그 대신·아니면 등도 실제 쓰임에 따라).",
+    "reported_or_meta": "표현 자체를 인용·되풀이하는 메타 언급.",
+    "other": "위 어느 관계에도 해당 안 되는 검출",
+    "overlap_excluded": "같은 기능의 긴 구와 짧은 구가 겹쳐 중복된 후보. 실제 하나의 표현만 유지. 복합구 안의 서로 다른 두 접속은 원자 두 개를 남기고 긴 합성구를 중복 제외."
+  },
+  "required": [
+    "candidate id",
+    "category",
+    "reason (짧은 문맥 판단 또는 명확범주 근거)",
+    "optional secondary",
+    "resolved span if split",
+    "source context reread receipt"
+  ],
+  "strict_lexical_secondary": "동일 sentence_link 중 한 단어 접속부사류와 다어절 구분표현을 분리 집계. 어미 및 단순태도는 접속사수로 합산금지.",
+  "review": "모든 후보의 현재문장 및 직전맥락을 읽고 판정. 앞뒤100자로 부족하면 원문단 재조회. 목록 종류수·후보수·실제토큰수 별도. 목록발견과 다시찾기는 중복완독이 아님.",
+  "not_all_language": "14편의 열린 발견에 근거한 합집합 범위. 한국어의 모든 접속 표현을 완전히 망라했다는 주장 아님."
+}

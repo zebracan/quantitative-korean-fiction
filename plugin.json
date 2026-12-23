@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "quantitative-korean-fiction",
+  "displayName": "한국 소설 생성기",
+  "version": "0.69.0",
+  "description": "Gemini에 최적화된 한국어 소설 생성 프레임워크. 122편 기성 소설의 계량 문체 통계와 4단계 교차 검증(정량 게이트·로컬 린터·독립 감사)으로 단편·중편·장편 소설을 집필하고 검수합니다.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "짧은 아이디어로 약 17,500자 한국어 단편소설 한 편을 전 절차로 작성해 줘",
+    "내가 적어 둔 줄거리와 결말을 유지한 채(PLOT_GIVEN) 장면 밀도와 문체를 살려 소설로 써 줘",
+    "기존에 작성한 한국어 소설 초고를 정량 게이트와 Pass A/B/C 독립 감사로 검수·윤문해 줘"
+  ],
+  "author": {
+    "name": "zebracan",
+    "url": "https://github.com/zebracan"
+  },
+  "homepage": "https://zebracan.github.io/quantitative-korean-fiction/",
+  "repository": "https://github.com/zebracan/quantitative-korean-fiction",
+  "license": "CC-BY-NC-4.0",
+  "keywords": [
+    "korean",
+    "fiction",
+    "creative-writing",
+    "stylometry",
+    "novel",
+    "editing"
+  ]
+}

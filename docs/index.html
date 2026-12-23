@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light" data-size="md">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>한국 소설 생성기</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="read-progress" class="read-progress" aria-hidden="true"></div>
+
+  <header class="top-bar">
+    <div class="wrap top-inner">
+      <a href="#home" class="site-name" id="site-home">한국 소설 생성기</a>
+      <div class="top-actions">
+        <button type="button" class="text-btn" id="theme-toggle" aria-label="배경 테마 전환">화이트</button>
+        <a id="repo-link" class="text-btn" href="https://github.com/zebracan/quantitative-korean-fiction" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-area">
+    <!-- 작품 썸네일 그리드 목록 -->
+    <section id="board-view" class="board-view wrap wrap-grid">
+      <div class="board-bar">
+        <span id="board-meta" class="board-meta"></span>
+        <input type="search" id="search-input" class="search-input" placeholder="제목 검색" aria-label="제목 검색" autocomplete="off" />
+      </div>
+
+      <div id="story-grid" class="story-grid" aria-label="소설 목록"></div>
+
+      <p id="board-empty" class="board-empty hidden"></p>
+      <nav id="pagination" class="pagination hidden" aria-label="페이지 이동"></nav>
+    </section>
+
+    <!-- 소설 읽기 -->
+    <article id="reader-view" class="reader-view wrap hidden">
+      <div class="reader-nav">
+        <button type="button" class="text-btn back-link" id="back-btn">← 목록</button>
+        <div class="reader-tools">
+          <button type="button" class="text-btn" id="size-dec" aria-label="글자 작게">가-</button>
+          <button type="button" class="text-btn" id="size-inc" aria-label="글자 크게">가+</button>
+        </div>
+      </div>
+
+      <h1 id="story-title" class="story-title"></h1>
+      <div id="story-body" class="story-body"></div>
+
+      <aside id="story-footnote" class="story-footnote hidden" aria-label="참고 문헌">
+        <p id="footnote-text" class="footnote-text"></p>
+      </aside>
+
+      <aside id="story-prompt" class="story-prompt hidden" aria-label="입력 프롬프트">
+        <span id="prompt-label" class="prompt-label">입력 프롬프트</span>
+        <p id="prompt-text" class="prompt-text"></p>
+      </aside>
+
+      <nav class="bottom-nav" aria-label="작품 이동">
+        <button type="button" class="text-btn" id="prev-btn"></button>
+        <button type="button" class="text-btn" id="list-btn">목록</button>
+        <button type="button" class="text-btn" id="next-btn"></button>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap wrap-grid footer-inner">
+      <span id="footer-author">@zebracan</span>
+      <span id="footer-model" class="footer-model"></span>
+    </div>
+  </footer>
+
+  <script src="archive-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
