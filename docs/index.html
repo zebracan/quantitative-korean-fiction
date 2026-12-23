@@ -3,7 +3,65 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>한국 소설 생성기</title>
+  <title>한국 소설 생성기 — 계량적 형식주의 생성 소설 아카이브</title>
+  <meta name="description" content="기성 한국어 소설 122편의 계량 문체 통계와 4단계 정량·독립 감사 파이프라인(한국 소설 생성기 · Google Antigravity 플러그인)으로 집필한 한국어 단편소설 9편과 입력 프롬프트 아카이브." />
+  <meta name="keywords" content="한국 소설 생성기, 계량적 형식주의, 계량문체학, AI 소설, 한국소설, 단편소설, 창작, 윤문, Google Antigravity, Gemini, Quantitative Korean Fiction, Stylometry" />
+  <meta name="author" content="zebracan" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://zebracan.github.io/quantitative-korean-fiction/" />
+  <link rel="icon" type="image/svg+xml" href="logo.svg" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:site_name" content="계량적 형식주의: 한국 소설 생성기" />
+  <meta property="og:title" content="계량적 형식주의: 한국 소설 생성기 — 생성 소설 아카이브" />
+  <meta property="og:description" content="기성 한국어 소설 122편의 형식 측정과 4단계 정량 검증 기반으로 집필한 단편소설 9편과 입력 프롬프트 수록." />
+  <meta property="og:url" content="https://zebracan.github.io/quantitative-korean-fiction/" />
+  <meta property="og:image" content="https://zebracan.github.io/quantitative-korean-fiction/og-image.png" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="640" />
+  <meta property="og:image:alt" content="계량적 형식주의: 한국 소설 생성기 — 생성 소설 아카이브 (단편 9편)" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="계량적 형식주의: 한국 소설 생성기 — 생성 소설 아카이브" />
+  <meta name="twitter:description" content="기성 한국어 소설 122편의 계량 문체 측정과 4단계 정량 검증 기반으로 집필한 한국어 단편소설 9편 및 입력 프롬프트." />
+  <meta name="twitter:image" content="https://zebracan.github.io/quantitative-korean-fiction/og-image.png" />
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "계량적 형식주의: 한국 소설 생성기 — 생성 소설 아카이브",
+    "alternateName": "Quantitative Formalism: Korean Fiction Generator Archive",
+    "url": "https://zebracan.github.io/quantitative-korean-fiction/",
+    "inLanguage": "ko",
+    "description": "기성 한국어 소설 122편의 계량 문체 통계와 4단계 정량·독립 감사 프레임워크(quantitative-korean-fiction)로 집필한 단편소설 9편과 입력 프롬프트 아카이브.",
+    "author": {
+      "@type": "Person",
+      "name": "zebracan",
+      "url": "https://github.com/zebracan"
+    },
+    "isBasedOn": "https://github.com/zebracan/quantitative-korean-fiction",
+    "mainEntity": {
+      "@type": "ItemList",
+      "numberOfItems": 9,
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "차선", "url": "https://zebracan.github.io/quantitative-korean-fiction/stories/second-best-lane.txt" },
+        { "@type": "ListItem", "position": 2, "name": "빈말", "url": "https://zebracan.github.io/quantitative-korean-fiction/stories/binmal.txt" },
+        { "@type": "ListItem", "position": 3, "name": "추쇄록", "url": "https://zebracan.github.io/quantitative-korean-fiction/stories/chusaerok.txt" },
+        { "@type": "ListItem", "position": 4, "name": "곡필", "url": "https://zebracan.github.io/quantitative-korean-fiction/stories/bent-brush.txt" },
+        { "@type": "ListItem", "position": 5, "name": "작자 미상", "url": "https://zebracan.github.io/quantitative-korean-fiction/stories/anonymous-work.txt" },
+        { "@type": "ListItem", "position": 6, "name": "단독 저자", "url": "https://zebracan.github.io/quantitative-korean-fiction/stories/sole-author.txt" },
+        { "@type": "ListItem", "position": 7, "name": "심역우지(心亦憂止)", "url": "https://zebracan.github.io/quantitative-korean-fiction/stories/simyeoguji.txt" },
+        { "@type": "ListItem", "position": 8, "name": "텃새", "url": "https://zebracan.github.io/quantitative-korean-fiction/stories/resident-birds.txt" },
+        { "@type": "ListItem", "position": 9, "name": "식구", "url": "https://zebracan.github.io/quantitative-korean-fiction/stories/sikgu.txt" }
+      ]
+    }
+  }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -31,6 +89,24 @@
       </div>
 
       <div id="story-grid" class="story-grid" aria-label="소설 목록"></div>
+
+      <noscript>
+        <section aria-label="수록 단편소설 목록">
+          <h2>계량적 형식주의: 한국 소설 생성기 — 수록 단편소설 9편</h2>
+          <p>기성 한국어 소설 122편의 계량 문체 통계와 4단계 정량 검증·독립 감사 프레임워크(<a href="https://github.com/zebracan/quantitative-korean-fiction">GitHub: zebracan/quantitative-korean-fiction</a>)로 집필한 단편소설 아카이브입니다.</p>
+          <ul>
+            <li><a href="stories/second-best-lane.txt">차선</a> — 새벽 6시 동네 구민체육센터 수영장 중급반 레인에서 한 마디도 나눈 적 없는 상대를 추월하려는 무언의 레이스.</li>
+            <li><a href="stories/binmal.txt">빈말</a> — 개정 해도에서 남태평양 유령섬 '사블섬'을 영구 삭제하던 편찬원이 원양선 무선 통신장이었던 아버지의 마지막 엽서와 단파 교신 일지의 비밀을 마주하는 이야기.</li>
+            <li><a href="stories/chusaerok.txt">추쇄록</a> — 흉년 늦가을, 몰락 양반과 마지막 늙은 노비가 겨우내 굶어 죽지 않기 위해 오십 보 간격으로 쫓고 쫓기는 연극을 벌이며 남쪽으로 내려가는 동행기.</li>
+            <li><a href="stories/bent-brush.txt">곡필</a> — 조선 후기 세책가 필사생이 병든 아내를 위해 비극 고전소설들의 마지막 다섯 장만 몰래 고쳐 쓰다 사대부 문장가의 추적을 받게 되는 이야기.</li>
+            <li><a href="stories/anonymous-work.txt">작자 미상</a> — 젊은 시절 남의 이름으로 그려 넘긴 위작이 국립미술관 회고전 대표 걸작이 된 노년 학원 강사가 자기 손을 증명하려 수장고 캔버스 앞에 서는 이야기.</li>
+            <li><a href="stories/sole-author.txt">단독 저자</a> — 평생의 학문적 앙숙이 은퇴한 뒤 무관심에 내몰린 사학과 노교수가 유령 필명 '강무영'으로 자작 반박 논문을 썼다가 누군가에게 그 필명을 가로채이는 이야기.</li>
+            <li><a href="stories/simyeoguji.txt">심역우지(心亦憂止)</a> — 밤샘 숙직 중 졸다가 조강 사초 말미에 기생 이름을 적어 넣은 예문관 말단 사관이 다음 날 경연에서 임금이 동음이의 고전 시구를 읊도록 유도하는 어전 작전.</li>
+            <li><a href="stories/resident-birds.txt">텃새</a> — 재건축 앞둔 신도시 아파트 단지와 경쟁 단지가 각각 조류학자를 비밀 고용해 한밤중 백로 떼를 상대 숲으로 떠넘기는 기괴한 철새 전쟁.</li>
+            <li><a href="stories/sikgu.txt">식구</a> — 협의이혼 숙려기간 중 납기에 쫓겨 자신과 아내의 얼굴 본으로 자연사박물관 구석기 동굴 부부 모형을 납품한 조형사의 이야기.</li>
+          </ul>
+        </section>
+      </noscript>
 
       <p id="board-empty" class="board-empty hidden"></p>
       <nav id="pagination" class="pagination hidden" aria-label="페이지 이동"></nav>

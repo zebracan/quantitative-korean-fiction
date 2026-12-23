@@ -3,13 +3,13 @@
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/title-mobile-dark.svg" />
     <source media="(max-width: 600px)" srcset="assets/title-mobile-light.svg" />
     <source media="(prefers-color-scheme: dark)" srcset="assets/title-dark.svg" />
-    <img src="assets/title-light.svg" alt="계량적 형식주의: 한국소설생성기" width="820" />
+    <img src="assets/title-light.svg" alt="계량적 형식주의: 한국소설생성기 (Quantitative Formalism: Korean Fiction Generator)" width="820" />
   </picture>
 </p>
 
 <p align="center">
   <a href="https://zebracan.github.io/quantitative-korean-fiction/">
-    <img src="assets/archive-preview.png" alt="생성 소설 아카이브" width="600" />
+    <img src="assets/archive-preview.png" alt="한국 소설 생성기 생성 소설 아카이브 — 단편 9편 및 입력 프롬프트" width="600" />
   </a>
   <br />
   <sub><a href="https://zebracan.github.io/quantitative-korean-fiction/">생성 소설 아카이브 (단편 9편 · 입력 프롬프트 수록)</a></sub>
@@ -20,7 +20,7 @@
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/essay-mobile-dark.svg" />
     <source media="(max-width: 600px)" srcset="assets/essay-mobile-light.svg" />
     <source media="(prefers-color-scheme: dark)" srcset="assets/essay-dark.svg" />
-    <img src="assets/essay-light.svg" alt="계량적 형식주의: 한국소설생성기 본문 및 각주" width="820" />
+    <img src="assets/essay-light.svg" alt="계량적 형식주의: 한국소설생성기 본문 에세이 및 각주 (기성 한국어 소설 122편 계량문체학·서사학 연구)" width="820" />
   </picture>
 </p>
 
@@ -100,5 +100,28 @@ https://github.com/zebracan/quantitative-korean-fiction 저장소를
 - [`도구/`](도구/) · [`docs/`](docs/) — 중·장편 분할 연속성 원장(`continuity_ledger.py`) 및 아카이브 웹 페이지
 
 **저작자 및 라이선스**: [@zebracan](https://github.com/zebracan) · [CC BY-NC 4.0](LICENSE) — 저장소의 글·지침·통계·코드에 적용(생성 소설 원고는 제한 없음).
+
+</details>
+
+<details>
+<summary><strong>Overview in English (AI-generated)</strong></summary>
+
+<br />
+
+*An AI-summarized overview of the repository for international readers and search indexing.*
+
+**Quantitative Formalism: Korean Fiction Generator (`quantitative-korean-fiction`)** is a Google Antigravity plugin and multi-stage agentic framework for writing, revising, and auditing Korean literary fiction (flash fiction, short stories, novellas, and full-length novels).
+
+- **Empirical Stylometric & Narratological Baselines**: Calibrated on **122 published Korean literary works** (110 short stories as the primary reference corpus plus multi-scale sub-corpora covering sentence-length distributions, syntactic transitions, interiority mixing, dialogue dynamics, spatial entropy, and detail ecosystems).
+- **6-Stage Generation & Verification Pipeline (`/korean-fiction`)**:
+  1. **Stage 0–1 (Research & Narrative Design)**: Stage-routed input decomposition (`SEED_OPEN`, `ANCHOR_PARTIAL`, `PLOT_GIVEN`), literature harvesting (`lit_harvest.py`), complexity budgeting (`check_complexity_budget.py`), and log-scaled multi-part continuity ledgers (`continuity_ledger.py`) for novellas and novels.
+  2. **Stage 2–3 (Drafting & Quantitative Gates)**: Distributional verification against human literary baselines (`syntax_statistics.py`, `check_v69_gate.py`, `loop10_lite_check.py`) and zero-tolerance Korean collocation/translationese linting (`check_local_prose_lint.py`).
+  3. **Stage 4–5 (Independent Subagent Audits & Naming)**: Read-only `macro-sanity-auditor` (Pass A/C: timeline, physics, epistemic ledger, plot inviolability) and `prose-craft-auditor` (Pass B: literary subtext, anti-AI clichés, natural Korean dialogue), followed by post-completion title verification (`check_title_lint.py`).
+- **Generated Story Archive**: Read 9 complete Korean short stories alongside their exact input prompts at https://zebracan.github.io/quantitative-korean-fiction/.
+- **Install in Google Antigravity**:
+  ```bash
+  agy plugin install https://github.com/zebracan/quantitative-korean-fiction
+  ```
+- **Author & License**: [@zebracan](https://github.com/zebracan) · [CC BY-NC 4.0](LICENSE) for essays, guidelines, statistics, and code (generated fiction manuscripts carry no license restrictions).
 
 </details>

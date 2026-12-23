@@ -303,6 +303,11 @@
       openPost(decodeURIComponent(h.slice(5)), false);
       return;
     }
+    const qp = new URLSearchParams(location.search || '').get('post');
+    if (qp) {
+      openPost(qp, false);
+      return;
+    }
     renderBoard();
   }
 

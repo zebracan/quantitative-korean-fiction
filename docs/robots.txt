@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zebracan.github.io/quantitative-korean-fiction/sitemap.xml

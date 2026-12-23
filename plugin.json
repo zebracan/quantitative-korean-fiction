@@ -3,7 +3,7 @@
   "name": "quantitative-korean-fiction",
   "displayName": "한국 소설 생성기",
   "version": "0.69.0",
-  "description": "Gemini에 최적화된 한국어 소설 생성 프레임워크. 122편 기성 소설의 계량 문체 통계와 4단계 교차 검증(정량 게이트·로컬 린터·독립 감사)으로 단편·중편·장편 소설을 집필하고 검수합니다.",
+  "description": "122편 기성 한국어 소설의 계량 문체 통계와 4단계 교차 검증(정량 게이트·로컬 린터·독립 감사)으로 단편·중편·장편 소설을 집필·윤문하는 창작 프레임워크. Quantitative Korean fiction & novel writing framework.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "짧은 아이디어로 약 17,500자 한국어 단편소설 한 편을 전 절차로 작성해 줘",
@@ -19,10 +19,22 @@
   "license": "CC-BY-NC-4.0",
   "keywords": [
     "korean",
+    "korean-fiction",
+    "korean-literature",
     "fiction",
+    "novel",
+    "short-story",
     "creative-writing",
     "stylometry",
-    "novel",
-    "editing"
+    "quantitative-literature",
+    "narratology",
+    "editing",
+    "prose",
+    "한국소설",
+    "소설생성기",
+    "소설쓰기",
+    "창작",
+    "윤문",
+    "계량문체학"
   ]
 }
