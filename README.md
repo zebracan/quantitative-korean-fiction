@@ -9,10 +9,10 @@
 
 <p align="center">
   <a href="https://zebracan.github.io/quantitative-korean-fiction/">
-    <img src="assets/archive-preview.png" alt="한국 소설 생성기 생성 소설 아카이브 — 단편 9편 및 입력 프롬프트" width="600" />
+    <img src="assets/archive-preview.png" alt="한국 소설 생성기 생성 소설 아카이브 — 단편 10편 및 입력 프롬프트" width="600" />
   </a>
   <br />
-  <sub><a href="https://zebracan.github.io/quantitative-korean-fiction/">생성 소설 아카이브 (단편 9편 · 입력 프롬프트 수록)</a></sub>
+  <sub><a href="https://zebracan.github.io/quantitative-korean-fiction/">생성 소설 아카이브 (단편 10편 · 입력 프롬프트 수록)</a></sub>
 </p>
 
 <p align="center">
@@ -99,7 +99,7 @@ https://github.com/zebracan/quantitative-korean-fiction 저장소를
 - [`05_자료수집지침/`](05_자료수집지침/00_자료수집지침_핵심.md) · [`06_제목지침/`](06_제목지침/00_제목지침_미학분석_및_생성규칙.md) — 사전 문헌 조사 도구(`lit_harvest.py`) 및 완고 후 표제 선정 규칙
 - [`도구/`](도구/) · [`docs/`](docs/) — 중·장편 분할 연속성 원장(`continuity_ledger.py`) 및 아카이브 웹 페이지
 
-**저작자 및 라이선스**: [@zebracan](https://github.com/zebracan) · 플러그인·지침·통계·코드 [MIT License](LICENSE) *(생성 소설 원고는 제한 없음)* / 수록 에세이(`assets/essay-*.svg`) 및 아카이브 예시 단편 9편·삽화(`docs/`)는 별도 [CC BY-NC-ND 4.0](docs/LICENSE-CONTENT.md) 적용.
+**저작자 및 라이선스**: [@zebracan](https://github.com/zebracan) · 플러그인·지침·통계·코드 [MIT License](LICENSE) *(생성 소설 원고는 제한 없음)* / 수록 에세이(`assets/essay-*.svg`) 및 아카이브 예시 단편 10편·삽화(`docs/`)는 별도 [CC BY-NC-ND 4.0](docs/LICENSE-CONTENT.md) 적용.
 
 </details>
 
@@ -117,11 +117,11 @@ https://github.com/zebracan/quantitative-korean-fiction 저장소를
   1. **Stage 0–1 (Research & Narrative Design)**: Stage-routed input decomposition (`SEED_OPEN`, `ANCHOR_PARTIAL`, `PLOT_GIVEN`), literature harvesting (`lit_harvest.py`), complexity budgeting (`check_complexity_budget.py`), and log-scaled multi-part continuity ledgers (`continuity_ledger.py`) for novellas and novels.
   2. **Stage 2–3 (Drafting & Quantitative Gates)**: Distributional verification against human literary baselines (`syntax_statistics.py`, `check_v69_gate.py`, `loop10_lite_check.py`) and zero-tolerance Korean collocation/translationese linting (`check_local_prose_lint.py`).
   3. **Stage 4–5 (Independent Subagent Audits & Naming)**: Read-only `macro-sanity-auditor` (Pass A/C: timeline, physics, epistemic ledger, plot inviolability) and `prose-craft-auditor` (Pass B: literary subtext, anti-AI clichés, natural Korean dialogue), followed by post-completion title verification (`check_title_lint.py`).
-- **Generated Story Archive**: Read 9 complete Korean short stories alongside their exact input prompts at https://zebracan.github.io/quantitative-korean-fiction/.
+- **Generated Story Archive**: Read 10 complete Korean short stories alongside their exact input prompts at https://zebracan.github.io/quantitative-korean-fiction/.
 - **Install in Google Antigravity**:
   ```bash
   agy plugin install https://github.com/zebracan/quantitative-korean-fiction
   ```
-- **Author & License**: [@zebracan](https://github.com/zebracan) · [MIT License](LICENSE) for the plugin, guidelines, anonymized statistics, and verification code (user-generated fiction manuscripts carry no license restrictions). The bundled research essay (`assets/essay-*.svg`) and the 9 archived example short stories & illustrations (`docs/`) are separately licensed under [CC BY-NC-ND 4.0](docs/LICENSE-CONTENT.md).
+- **Author & License**: [@zebracan](https://github.com/zebracan) · [MIT License](LICENSE) for the plugin, guidelines, anonymized statistics, and verification code (user-generated fiction manuscripts carry no license restrictions). The bundled research essay (`assets/essay-*.svg`) and the 10 archived example short stories & illustrations (`docs/`) are separately licensed under [CC BY-NC-ND 4.0](docs/LICENSE-CONTENT.md).
 
 </details>
