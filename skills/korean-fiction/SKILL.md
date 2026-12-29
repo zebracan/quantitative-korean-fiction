@@ -8,7 +8,7 @@ description: >-
   write a Korean novel or short story, develop a story idea or fixed plot
   (SEED_OPEN / PLOT_GIVEN), or audit and polish an existing Korean fiction
   draft.
-license: CC-BY-NC-4.0
+license: MIT
 compatibility: Requires Python 3.10+ (standard library only) for local verification scripts.
 ---
 

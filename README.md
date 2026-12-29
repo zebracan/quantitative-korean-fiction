@@ -99,7 +99,7 @@ https://github.com/zebracan/quantitative-korean-fiction 저장소를
 - [`05_자료수집지침/`](05_자료수집지침/00_자료수집지침_핵심.md) · [`06_제목지침/`](06_제목지침/00_제목지침_미학분석_및_생성규칙.md) — 사전 문헌 조사 도구(`lit_harvest.py`) 및 완고 후 표제 선정 규칙
 - [`도구/`](도구/) · [`docs/`](docs/) — 중·장편 분할 연속성 원장(`continuity_ledger.py`) 및 아카이브 웹 페이지
 
-**저작자 및 라이선스**: [@zebracan](https://github.com/zebracan) · [CC BY-NC 4.0](LICENSE) — 저장소의 글·지침·통계·코드에 적용(생성 소설 원고는 제한 없음).
+**저작자 및 라이선스**: [@zebracan](https://github.com/zebracan) · 플러그인·지침·통계·코드 [MIT License](LICENSE) *(생성 소설 원고는 제한 없음)* / 수록 에세이(`assets/essay-*.svg`) 및 아카이브 예시 단편 9편·삽화(`docs/`)는 별도 [CC BY-NC-ND 4.0](docs/LICENSE-CONTENT.md) 적용.
 
 </details>
 
@@ -122,6 +122,6 @@ https://github.com/zebracan/quantitative-korean-fiction 저장소를
   ```bash
   agy plugin install https://github.com/zebracan/quantitative-korean-fiction
   ```
-- **Author & License**: [@zebracan](https://github.com/zebracan) · [CC BY-NC 4.0](LICENSE) for essays, guidelines, statistics, and code (generated fiction manuscripts carry no license restrictions).
+- **Author & License**: [@zebracan](https://github.com/zebracan) · [MIT License](LICENSE) for the plugin, guidelines, anonymized statistics, and verification code (user-generated fiction manuscripts carry no license restrictions). The bundled research essay (`assets/essay-*.svg`) and the 9 archived example short stories & illustrations (`docs/`) are separately licensed under [CC BY-NC-ND 4.0](docs/LICENSE-CONTENT.md).
 
 </details>
